@@ -1,0 +1,22 @@
+{
+  "recordedAt": "2026-10-18T10:28:47.367629+00:00",
+  "nativeBeforeBytes": 12663404,
+  "nativeAfterBytes": 36124,
+  "retainedResponses": 128,
+  "bodyBytesEach": 65536,
+  "gateBytes": 524288,
+  "nativeScope": "Sum of Response metadata arena plus payload arena if present; Header arenas unchanged and excluded from both values; not whole-process RSS/footprint. Native Responses remain alive; no forced GC.",
+  "beforeSourceBase": "memory3 snapshots plus allocator seam returning the original metadata allocator; before-Response.zig.txt and before-Fetch.zig.txt overlay that source",
+  "afterSourceVersion": "1.1.0-agent-a1-memory4+44e378d",
+  "releaseApiBefore": {
+    "passed": 14,
+    "failed": 0,
+    "binarySha256": "9126db56dfc17a531918546a7e991f1017adaa6bdca674cb11ea936cbf8acd59",
+    "testSourceSha256": "f3843a73d1413e58fefe90230fd359992be7cc88289b55322d9c42c51de57287"
+  },
+  "note": "Release API baseline on memory3 is semantic compatibility control, not a native memory acceptance.",
+  "afterSourceTreeSha256": "bf0cc8cb59acf26061eaae2b16c2e7db66b0b57d190363a53d3cc89a76b4b3e8",
+  "afterPatchSha256": "ad74c7ff1da06b577d34613c03be7ecb0344afcf7ad78fd2b887a986130a24ba",
+  "afterNativeLogSha256": "9a5a711f40a3ed396dacbe50f32d3d4437db824da42efff9cbbbd3b47778646a",
+  "verifiedFinalNativeAt": "2026-10-18T10:37:44.931096+00:00"
+}

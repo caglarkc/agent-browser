@@ -1,0 +1,14 @@
+{
+  "startedAt": "2026-10-18T11:16:06.399732+00:00",
+  "workerPid": 10632,
+  "purpose": "Read-only late-state VM-region category snapshot. Pre-probe post-warmup memory slope already exceeded gate (~0.86 MiB/min at 1702 s); not a passing acceptance run. No GC/reload/debugger intervention.",
+  "command": [
+    "/usr/bin/vmmap",
+    "-summary",
+    "-forkCorpse",
+    "10632"
+  ],
+  "exitCode": 0,
+  "status": "RECORDED",
+  "milliseconds": 1590.029584000149
+}

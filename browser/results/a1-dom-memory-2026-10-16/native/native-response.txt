@@ -1,0 +1,9 @@
+TEST_FILTER="Response:" zig build -Dversion=1.1.0-agent-a1-memory3+44e378d test -freference-trace
+[0K
+private response headers arena growth: 0 bytes / 5000 responses
+[32m.[0m[32m.[0m[32m
+2 of 2 tests passed[0m
+
+Slowest 2 tests: 
+  35.07ms	Response: private fetch headers have bounded native storage
+  5.28ms	Response: headers and iterator retain independent ownership

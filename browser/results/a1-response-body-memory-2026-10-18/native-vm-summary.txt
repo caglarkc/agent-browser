@@ -1,0 +1,67 @@
+Process:         lightpanda [10632]
+Path:            /Users/USER/Desktop/*/lightpanda
+Load Address:    0x100200000
+Identifier:      lightpanda
+Version:         0
+Code Type:       ARM64
+Platform:        macOS
+Parent Process:  node [10616]
+Target Type:     corpse
+
+Date/Time:       2026-10-18 14:16:06.525 +0300
+Launch Time:     2026-10-18 13:46:54.573 +0300
+OS Version:      macOS 26.6.2 (25G83)
+Report Version:  7
+Analysis Tool:   /usr/bin/vmmap
+
+Physical footprint:         34.8M
+Physical footprint (peak):  49.8M
+Idle exit:                  untracked
+----
+
+ReadOnly portion of Libraries: Total=946.8M resident=260.1M(27%) swapped_out_or_unallocated=686.7M(73%)
+Writable regions: Total=264.0M written=625K(0%) resident=30.3M(11%) swapped_out=13.5M(5%) unallocated=220.2M(83%)
+
+                                VIRTUAL RESIDENT    DIRTY  SWAPPED VOLATILE   NONVOL    EMPTY   REGION 
+REGION TYPE                        SIZE     SIZE     SIZE     SIZE     SIZE     SIZE     SIZE    COUNT (non-coalesced) 
+===========                     ======= ========    =====  ======= ========   ======    =====  ======= 
+Activity Tracing                   256K      16K       0K      16K       0K      16K       0K        1 
+Kernel Alloc Once                   32K       0K       0K      16K       0K       0K       0K        1 
+MALLOC guard page                   32K       0K       0K       0K       0K       0K       0K        2 
+MALLOC metadata                    784K     288K     288K      96K       0K       0K       0K        4 
+MALLOC_NANO metadata                32K      32K      32K       0K       0K       0K       0K        1         see MALLOC ZONE table below
+MALLOC_SMALL                      36.0M    20.7M    9584K    5504K       0K       0K       0K        9         see MALLOC ZONE table below
+MALLOC_SMALL (empty)              4096K     896K       0K       0K       0K       0K       0K        1         see MALLOC ZONE table below
+MALLOC_TINY                       4096K     240K     240K     112K       0K       0K       0K        1         see MALLOC ZONE table below
+Memory Tag 22                     64.0M      16K      16K       0K       0K       0K       0K        1 
+Memory Tag 255                    21.9G    7904K    7904K    8480K       0K       0K       0K      121 
+Memory Tag 255 (reserved)          128K       0K       0K       0K       0K       0K       0K        2         reserved VM address space (unallocated)
+STACK GUARD                        224K       0K       0K       0K       0K       0K       0K       14 
+Stack                             73.9M     176K     176K     160K       0K       0K       0K       15 
+VM_ALLOCATE                       1096K      24K      24K       0K       0K       0K       0K       15 
+__AUTH                            1321K     746K       0K       0K       0K       0K       0K      149 
+__AUTH_CONST                      17.7M    8418K      31K    1123K       0K       0K       0K      340 
+__CTF                               824      824       0K       0K       0K       0K       0K        1 
+__DATA                            5853K    2494K     504K    1114K       0K       0K       0K      298 
+__DATA_CONST                      16.4M    7943K      72K       0K       0K       0K       0K      339 
+__DATA_DIRTY                      1320K     581K      90K     293K       0K       0K       0K      284 
+__FONT_DATA                        2352     2352       0K       0K       0K       0K       0K        1 
+__LINKEDIT                       595.5M   109.8M       0K       0K       0K       0K       0K        2 
+__OBJC_RO                         79.2M    54.2M       0K       0K       0K       0K       0K        1 
+__OBJC_RW                         2599K    2000K       0K      39K       0K       0K       0K        1 
+__TEXT                           351.3M   150.3M       0K       0K       0K       0K       0K      348 
+__TPRO_CONST                       128K      64K      16K      32K       0K       0K       0K        2 
+dyld private memory                 80K       0K       0K      80K       0K       0K       0K        2 
+mapped file                         96K      88K       8K       0K       0K       0K       0K        3 
+page table in kernel               449K     449K     449K       0K       0K       0K       0K        1 
+shared memory                       80K      80K      80K       0K       0K       0K       0K        4 
+unused but dirty shlib __DATA     38.9M    6683K      23K    6869K       0K       0K       0K     1110 
+===========                     ======= ========    =====  ======= ========   ======    =====  ======= 
+TOTAL                             23.2G   373.2M    19.1M    23.4M       0K      16K       0K     3074 
+TOTAL, minus reserved VM space    23.2G   373.2M    19.1M    23.4M       0K      16K       0K     3074 
+
+                                 VIRTUAL   RESIDENT      DIRTY    SWAPPED ALLOCATION      BYTES DIRTY+SWAP          REGION
+MALLOC ZONE                         SIZE       SIZE       SIZE       SIZE      COUNT  ALLOCATED  FRAG SIZE  % FRAG   COUNT
+===========                      =======  =========  =========  =========  =========  =========  =========  ======  ======
+DefaultMallocZone_0x105d60000      44.8M      22.1M       9.9M      5712K      19038      14.1M      1426K     10%      14
+

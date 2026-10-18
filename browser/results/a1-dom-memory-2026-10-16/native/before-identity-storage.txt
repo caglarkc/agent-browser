@@ -1,0 +1,26 @@
+TEST_FILTER="bounded native identity" zig build -Dversion=1.1.0-agent-a1-memory3+44e378d test -freference-trace
+[0K
+finalized wrapper arena growth: 319692 bytes / 10000 wrappers
+[31m
+================================================================================
+"Local: finalized wrappers have bounded native identity storage" - TestUnexpectedResult[0m
+[31m================================================================================[0m
+(empty stack trace)
+[31m.[0m[31m
+0 of 1 test passed[0m
+
+Slowest 1 test: 
+  4491.72ms	Local: finalized wrappers have bounded native identity storage
+[31m
+Failed Test Summary: [0m
+[31m- Local: finalized wrappers have bounded native identity storage[0m
+test
++- run test failure
+error: process exited with code 1
+failed command: ./.zig-cache/o/4e74f83b5529030ed24261ee07992948/test
+
+Build Summary: 62/64 steps succeeded (1 failed)
+test transitive failure
++- run test failure
+
+make: *** [test] Error 1

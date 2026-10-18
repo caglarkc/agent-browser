@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "checkedAt": "2026-10-18T10:46:41.678616+00:00",
+  "counts": {
+    "samples": 4,
+    "checks": 10,
+    "heap": 1
+  },
+  "seconds": 3.0011257089999996,
+  "binary": {
+    "sha256": "495da1ec3cb1fe739b2f70c761df2e875a937b958cac0404f2190b72bb9867f9"
+  },
+  "note": "Exact final JSON/live JSONL equality after streaming reconstruction; smoke is not long-run acceptance."
+}

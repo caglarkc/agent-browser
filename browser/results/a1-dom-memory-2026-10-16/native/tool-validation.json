@@ -1,0 +1,174 @@
+{
+  "recordedAt": "2026-10-16T20:17:14.717794+00:00",
+  "positive": {
+    "status": "PASS",
+    "recordedAt": "2026-10-16T20:16:42.792757+00:00",
+    "source": {
+      "schemaVersion": 1,
+      "upstream": "https://github.com/lightpanda-io/browser",
+      "commit": "44e378d6113d40a6ef1e66ff8b27e1da34ef1647",
+      "archiveSha256": "cc2cfafcc8b9e39c738b10c6a701b8df54f978581f979f2e4ff157effaf15f0a",
+      "patchSha256": "3920fc739a0776906340f044106e38210bb8d923e3092d1025f2a602382cbb24",
+      "patchedSourceHashes": {
+        "src/App.zig": "9a6ec53c3b94cb8ac9a192aa0c0212622cdc5d66c2db8f16bf62d5d349d8f110",
+        "src/NodeRegistry.zig": "109f196a9a01661a79d28ef165de405d527249dd8b1ddf05fcfbbc04e019500b",
+        "src/Notification.zig": "64267c1b5bb418a8234b8820e44ec560500590d555cdc2736f348c3fda63139a",
+        "src/browser/Browser.zig": "d0c127caf83a734da9f4495243df32c22003ba7d572b39a5885e80169532b573",
+        "src/browser/Frame.zig": "9e595c51dd103785ccf199b01df1dcf0044b2e60663d6cb7619fc5a3dfb3286e",
+        "src/browser/Page.zig": "3c8e2385547e093ac0c47f93ad40b39a1ba93d75c55ad3ae0ea12271dfcb4154",
+        "src/browser/Session.zig": "9c081ca48baf18eca8a047e5e26113807cea740040765ed665cebaf414f5fa7d",
+        "src/browser/js/Local.zig": "3090fb3e6afc76dc0133dfc120e927b9d48baf1b9c10db2c81c49616bb547b51",
+        "src/browser/js/js.zig": "54215d47371171ec7b1ff94d4943bd0d7f672526499baa774896bf592b4d72c1",
+        "src/browser/parser/Parser.zig": "47b2538d89757ff6df65bc53f5fb0d3b20adeb7bf0479ed5fe0f3b6accb15354",
+        "src/browser/webapi/CData.zig": "44e606359f65532f1177cdbba358f499ebacc8184d473c3f06f2f92bb5aad1ee",
+        "src/browser/webapi/Console.zig": "141363d7221a55abc289a24ca209c928426a68f321ffd599a5a3a3e2bb64a099",
+        "src/browser/webapi/DOMNodeIterator.zig": "ef7173b4aa1baa75fa5d6b89e41a6db90b2108c0840a88d6f1a82687e39c1fcb",
+        "src/browser/webapi/DOMTreeWalker.zig": "613abab6b77285a094851a55b707ac225330c0d80a76f43f46a84770ab69b6ef",
+        "src/browser/webapi/History.zig": "da435f24a326db087c4e028fa4a2411aa93aa26eca346d19b7c1af12376b2fab",
+        "src/browser/webapi/MutationObserver.zig": "b8d6112e0666f1cd648fac4f40c45423ae6c15011ba26620e81705c548bc3554",
+        "src/browser/webapi/Node.zig": "91ef255951c60ff16a7f8834c1c9e4529e97c95d3a333bc6d7c8fd45a306f30a",
+        "src/browser/webapi/Range.zig": "5575ed3d21698703b4941a3ff73a0c9f04343a13d160fac1ad487475fa5c2306",
+        "src/browser/webapi/Sanitizer.zig": "411a988557b315dba5e5227e29975d05d8539a56367be597469531118bb3d5cb",
+        "src/browser/webapi/StaticRange.zig": "64341c1df2be27b3357990504fa66e910ccfc18630f5742c0e6890dd41bf866f",
+        "src/browser/webapi/Window.zig": "fdd407d4a88003dc31e70b264ccf2c7443daaf8900948c36e06db4d1013e2569",
+        "src/browser/webapi/XPathExpression.zig": "a15c7840686d4c72c6f9cdccd6a12439d00e1df02634c69e92629298bc0bf1ae",
+        "src/browser/webapi/XPathResult.zig": "940024ada2f278e56ae5979030e8292ed37c489d58d16e2ead5d28da0ae1fc86",
+        "src/browser/webapi/cache/Cache.zig": "c4ca7fc12eda56c12fd3fd822536e09e38c0c79e8bb9b106e478c3d2087aaa51",
+        "src/browser/webapi/navigation/NavigationHistoryEntry.zig": "9355fc846a704d287153ad58923f83459fb1bd1f6d78aa3d1670d267f6322ba0",
+        "src/browser/webapi/net/Fetch.zig": "1df16229dfd83e2df5f10cd4df84ecbe81d856905918b2c4cccf93a673ffb5a4",
+        "src/browser/webapi/net/Headers.zig": "fd7251c6c3139dbbd0f78284159eb3d26350b832ffc5f75c7404057c1b0b11c0",
+        "src/browser/webapi/net/Request.zig": "1b8e139abbdcba3777227f4f4566c39994f58bd514fafe895fa1a680607b9c23",
+        "src/browser/webapi/net/Response.zig": "a586f232dee13e68439b0ad66eb01f51b2e2121228d274d54d1b3f1019768735",
+        "src/browser/webapi/net/XMLHttpRequest.zig": "3c771f61dade2860e3bc63d6bb50bb2a68210f6b706034976d0a8713f27e7203",
+        "src/browser/xpath/Evaluator.zig": "85f35006937b47e669f28f4de7bac2cce25fe659c004d9e6708d8a1c76fb7926",
+        "src/server/Driver.zig": "a946f62cc6ed03e04c557870494831d10e55668c74675c700ef75ec588f802d8",
+        "src/server/bidi/browsing_context.zig": "d989e86c8d83798e57f4c9cd1fd42d9dbd09fd9075f233c179239011c9f930a1",
+        "src/server/cdp/CDP.zig": "09c7cc3c511eaf316c33262b2e2d0fed1cd1d2848948780de53a8d043ec584bf",
+        "src/server/cdp/domains/browser.zig": "43424d0eef122f68e528657ac006d5df5ef6740c2a73035931df986b7d37032a",
+        "src/server/cdp/domains/network.zig": "b66321c4fb5f1836c03a5b0391eccc80bb05b493fae7fc3bf5573b2d364d0860",
+        "src/server/cdp/domains/page.zig": "6de881430c7439f1e50d8c37c807e588f4a7ed9669e6cb973446cc51d346dce0",
+        "src/server/cdp/domains/target.zig": "96748697a6e03e7337ae47dcc8e87bccf17e19c75dc6181c9e71e64bf4731075"
+      },
+      "zigVersion": "0.17.0",
+      "rustVersion": "1.99.0",
+      "version": "1.1.0-agent-a1-memory3+44e378d",
+      "license": "AGPL-3.0-or-later",
+      "prebuiltV8": {
+        "darwin-arm64": {
+          "path": ".lp-cache/prebuilt-v8/v0.5.9/libc_v8_15.5.35.13_macos_aarch64.a",
+          "sha256": "dc14027e53df891399522f6089296acfdf37207afaca1e49dd05c446d3fc475f"
+        }
+      },
+      "sourceTreeSha256": "7a71762578719107c5061577f44c64dde2df1f048bf5ecf73568f4e74962dd26",
+      "sourceFileCount": 1262
+    },
+    "buildMode": "Debug",
+    "toolSha256": "f27ea75e04cf113497b4e597a06c7f1fccd3a2adb10f2779a9917e8ca288eb34",
+    "groups": [
+      {
+        "name": "selected",
+        "filter": "Node: text chain slot size",
+        "command": [
+          "make",
+          "test",
+          "F=Node: text chain slot size",
+          "ZIGFLAGS=-Dversion=1.1.0-agent-a1-memory3+44e378d"
+        ],
+        "exitCode": 0,
+        "passed": 1,
+        "total": 1,
+        "accepted": true,
+        "logFile": "native-selected.txt",
+        "logSha256": "e25082d89f88592677e159a87f11bf308c4d496d628c281ff1538bd06ec89203"
+      }
+    ],
+    "passed": 1,
+    "total": 1
+  },
+  "zeroRejected": {
+    "status": "FAIL",
+    "recordedAt": "2026-10-16T20:16:43.763129+00:00",
+    "source": {
+      "schemaVersion": 1,
+      "upstream": "https://github.com/lightpanda-io/browser",
+      "commit": "44e378d6113d40a6ef1e66ff8b27e1da34ef1647",
+      "archiveSha256": "cc2cfafcc8b9e39c738b10c6a701b8df54f978581f979f2e4ff157effaf15f0a",
+      "patchSha256": "3920fc739a0776906340f044106e38210bb8d923e3092d1025f2a602382cbb24",
+      "patchedSourceHashes": {
+        "src/App.zig": "9a6ec53c3b94cb8ac9a192aa0c0212622cdc5d66c2db8f16bf62d5d349d8f110",
+        "src/NodeRegistry.zig": "109f196a9a01661a79d28ef165de405d527249dd8b1ddf05fcfbbc04e019500b",
+        "src/Notification.zig": "64267c1b5bb418a8234b8820e44ec560500590d555cdc2736f348c3fda63139a",
+        "src/browser/Browser.zig": "d0c127caf83a734da9f4495243df32c22003ba7d572b39a5885e80169532b573",
+        "src/browser/Frame.zig": "9e595c51dd103785ccf199b01df1dcf0044b2e60663d6cb7619fc5a3dfb3286e",
+        "src/browser/Page.zig": "3c8e2385547e093ac0c47f93ad40b39a1ba93d75c55ad3ae0ea12271dfcb4154",
+        "src/browser/Session.zig": "9c081ca48baf18eca8a047e5e26113807cea740040765ed665cebaf414f5fa7d",
+        "src/browser/js/Local.zig": "3090fb3e6afc76dc0133dfc120e927b9d48baf1b9c10db2c81c49616bb547b51",
+        "src/browser/js/js.zig": "54215d47371171ec7b1ff94d4943bd0d7f672526499baa774896bf592b4d72c1",
+        "src/browser/parser/Parser.zig": "47b2538d89757ff6df65bc53f5fb0d3b20adeb7bf0479ed5fe0f3b6accb15354",
+        "src/browser/webapi/CData.zig": "44e606359f65532f1177cdbba358f499ebacc8184d473c3f06f2f92bb5aad1ee",
+        "src/browser/webapi/Console.zig": "141363d7221a55abc289a24ca209c928426a68f321ffd599a5a3a3e2bb64a099",
+        "src/browser/webapi/DOMNodeIterator.zig": "ef7173b4aa1baa75fa5d6b89e41a6db90b2108c0840a88d6f1a82687e39c1fcb",
+        "src/browser/webapi/DOMTreeWalker.zig": "613abab6b77285a094851a55b707ac225330c0d80a76f43f46a84770ab69b6ef",
+        "src/browser/webapi/History.zig": "da435f24a326db087c4e028fa4a2411aa93aa26eca346d19b7c1af12376b2fab",
+        "src/browser/webapi/MutationObserver.zig": "b8d6112e0666f1cd648fac4f40c45423ae6c15011ba26620e81705c548bc3554",
+        "src/browser/webapi/Node.zig": "91ef255951c60ff16a7f8834c1c9e4529e97c95d3a333bc6d7c8fd45a306f30a",
+        "src/browser/webapi/Range.zig": "5575ed3d21698703b4941a3ff73a0c9f04343a13d160fac1ad487475fa5c2306",
+        "src/browser/webapi/Sanitizer.zig": "411a988557b315dba5e5227e29975d05d8539a56367be597469531118bb3d5cb",
+        "src/browser/webapi/StaticRange.zig": "64341c1df2be27b3357990504fa66e910ccfc18630f5742c0e6890dd41bf866f",
+        "src/browser/webapi/Window.zig": "fdd407d4a88003dc31e70b264ccf2c7443daaf8900948c36e06db4d1013e2569",
+        "src/browser/webapi/XPathExpression.zig": "a15c7840686d4c72c6f9cdccd6a12439d00e1df02634c69e92629298bc0bf1ae",
+        "src/browser/webapi/XPathResult.zig": "940024ada2f278e56ae5979030e8292ed37c489d58d16e2ead5d28da0ae1fc86",
+        "src/browser/webapi/cache/Cache.zig": "c4ca7fc12eda56c12fd3fd822536e09e38c0c79e8bb9b106e478c3d2087aaa51",
+        "src/browser/webapi/navigation/NavigationHistoryEntry.zig": "9355fc846a704d287153ad58923f83459fb1bd1f6d78aa3d1670d267f6322ba0",
+        "src/browser/webapi/net/Fetch.zig": "1df16229dfd83e2df5f10cd4df84ecbe81d856905918b2c4cccf93a673ffb5a4",
+        "src/browser/webapi/net/Headers.zig": "fd7251c6c3139dbbd0f78284159eb3d26350b832ffc5f75c7404057c1b0b11c0",
+        "src/browser/webapi/net/Request.zig": "1b8e139abbdcba3777227f4f4566c39994f58bd514fafe895fa1a680607b9c23",
+        "src/browser/webapi/net/Response.zig": "a586f232dee13e68439b0ad66eb01f51b2e2121228d274d54d1b3f1019768735",
+        "src/browser/webapi/net/XMLHttpRequest.zig": "3c771f61dade2860e3bc63d6bb50bb2a68210f6b706034976d0a8713f27e7203",
+        "src/browser/xpath/Evaluator.zig": "85f35006937b47e669f28f4de7bac2cce25fe659c004d9e6708d8a1c76fb7926",
+        "src/server/Driver.zig": "a946f62cc6ed03e04c557870494831d10e55668c74675c700ef75ec588f802d8",
+        "src/server/bidi/browsing_context.zig": "d989e86c8d83798e57f4c9cd1fd42d9dbd09fd9075f233c179239011c9f930a1",
+        "src/server/cdp/CDP.zig": "09c7cc3c511eaf316c33262b2e2d0fed1cd1d2848948780de53a8d043ec584bf",
+        "src/server/cdp/domains/browser.zig": "43424d0eef122f68e528657ac006d5df5ef6740c2a73035931df986b7d37032a",
+        "src/server/cdp/domains/network.zig": "b66321c4fb5f1836c03a5b0391eccc80bb05b493fae7fc3bf5573b2d364d0860",
+        "src/server/cdp/domains/page.zig": "6de881430c7439f1e50d8c37c807e588f4a7ed9669e6cb973446cc51d346dce0",
+        "src/server/cdp/domains/target.zig": "96748697a6e03e7337ae47dcc8e87bccf17e19c75dc6181c9e71e64bf4731075"
+      },
+      "zigVersion": "0.17.0",
+      "rustVersion": "1.99.0",
+      "version": "1.1.0-agent-a1-memory3+44e378d",
+      "license": "AGPL-3.0-or-later",
+      "prebuiltV8": {
+        "darwin-arm64": {
+          "path": ".lp-cache/prebuilt-v8/v0.5.9/libc_v8_15.5.35.13_macos_aarch64.a",
+          "sha256": "dc14027e53df891399522f6089296acfdf37207afaca1e49dd05c446d3fc475f"
+        }
+      },
+      "sourceTreeSha256": "7a71762578719107c5061577f44c64dde2df1f048bf5ecf73568f4e74962dd26",
+      "sourceFileCount": 1262
+    },
+    "buildMode": "Debug",
+    "toolSha256": "f27ea75e04cf113497b4e597a06c7f1fccd3a2adb10f2779a9917e8ca288eb34",
+    "groups": [
+      {
+        "name": "selected",
+        "filter": "A1 deliberately unmatched filter",
+        "command": [
+          "make",
+          "test",
+          "F=A1 deliberately unmatched filter",
+          "ZIGFLAGS=-Dversion=1.1.0-agent-a1-memory3+44e378d"
+        ],
+        "exitCode": 0,
+        "passed": 0,
+        "total": 0,
+        "accepted": false,
+        "logFile": "native-selected.txt",
+        "logSha256": "018c9435423efdf601f7c74b65c5f9bfef55e9dda3826f2aa09b44c9dd5c996a"
+      }
+    ],
+    "passed": 0,
+    "total": 0
+  },
+  "note": "Same published recorder; nonempty selection passes, zero-test make success is rejected by recorder."
+}

@@ -1,0 +1,3423 @@
+{
+  "status": "PASS",
+  "analyzedAt": "2026-10-18T11:26:21.512Z",
+  "binarySha256": "495da1ec3cb1fe739b2f70c761df2e875a937b958cac0404f2190b72bb9867f9",
+  "observations": 356,
+  "ranges": {
+    "footprintMiB": {
+      "first": 24.266220092773438,
+      "last": 34.95374298095703,
+      "min": 24.266220092773438,
+      "max": 49.84436798095703,
+      "first120Median": 32.18811798095703,
+      "last120Median": 34.95374298095703
+    },
+    "usedMiB": {
+      "first": 7.775768280029297,
+      "last": 10.118156433105469,
+      "min": 7.239349365234375,
+      "max": 10.378849029541016,
+      "first120Median": 7.7218017578125,
+      "last120Median": 9.417095184326172
+    },
+    "totalMiB": {
+      "first": 10.25,
+      "last": 13.5,
+      "min": 10.25,
+      "max": 13.5,
+      "first120Median": 10.25,
+      "last120Median": 13.5
+    },
+    "embedderMiB": {
+      "first": 0.36893463134765625,
+      "last": 1.9676513671875,
+      "min": 0.36893463134765625,
+      "max": 1.9676513671875,
+      "first120Median": 0.36893463134765625,
+      "last120Median": 1.9676513671875
+    },
+    "backingMiB": {
+      "first": 0,
+      "last": 0,
+      "min": 0,
+      "max": 0,
+      "first120Median": 0,
+      "last120Median": 0
+    }
+  },
+  "reclamations": [
+    {
+      "seconds": 171.967303667,
+      "usedDeltaMiB": -1.3708877563476562,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": 0
+    },
+    {
+      "seconds": 197.233845,
+      "usedDeltaMiB": -1.3092269897460938,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": 0.921875
+    },
+    {
+      "seconds": 212.417433458,
+      "usedDeltaMiB": -1.3075485229492188,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": 0
+    },
+    {
+      "seconds": 232.64750145800002,
+      "usedDeltaMiB": -1.2775955200195312,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": -7.046875
+    },
+    {
+      "seconds": 247.81581575,
+      "usedDeltaMiB": -1.2145652770996094,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": -1.9375
+    },
+    {
+      "seconds": 273.10236745799995,
+      "usedDeltaMiB": -1.3092269897460938,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": 0
+    },
+    {
+      "seconds": 298.37669420799995,
+      "usedDeltaMiB": -1.3708877563476562,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": 0
+    },
+    {
+      "seconds": 313.54731529199995,
+      "usedDeltaMiB": -1.3708877563476562,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": 0.015625
+    },
+    {
+      "seconds": 338.82301104199996,
+      "usedDeltaMiB": -1.3092269897460938,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": 0.328125
+    },
+    {
+      "seconds": 353.993801375,
+      "usedDeltaMiB": -1.2461967468261719,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": 0.03125
+    },
+    {
+      "seconds": 374.22227395799996,
+      "usedDeltaMiB": -1.2775955200195312,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": 0.15625
+    },
+    {
+      "seconds": 389.36113149999994,
+      "usedDeltaMiB": -1.3390274047851562,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": 0.09375
+    },
+    {
+      "seconds": 414.634882958,
+      "usedDeltaMiB": -1.3094825744628906,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": 0.015625
+    },
+    {
+      "seconds": 439.921810542,
+      "usedDeltaMiB": -1.3092269897460938,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": 0
+    },
+    {
+      "seconds": 455.09595649999994,
+      "usedDeltaMiB": -1.3092269897460938,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": -0.46875
+    },
+    {
+      "seconds": 465.21675233299993,
+      "usedDeltaMiB": -1.2464523315429688,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": 0
+    },
+    {
+      "seconds": 475.367712667,
+      "usedDeltaMiB": -1.2778244018554688,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": 0
+    },
+    {
+      "seconds": 500.659795542,
+      "usedDeltaMiB": -1.3390159606933594,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": 0.015625
+    },
+    {
+      "seconds": 515.830828125,
+      "usedDeltaMiB": -1.339019775390625,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": 0
+    },
+    {
+      "seconds": 541.1279184169999,
+      "usedDeltaMiB": -1.3092308044433594,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": -3.40625
+    },
+    {
+      "seconds": 566.4187770420001,
+      "usedDeltaMiB": -1.3092308044433594,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": 0
+    },
+    {
+      "seconds": 581.60061025,
+      "usedDeltaMiB": -1.3078575134277344,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": -3.65625
+    },
+    {
+      "seconds": 601.8249874580001,
+      "usedDeltaMiB": -1.2778282165527344,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": -1.1875
+    },
+    {
+      "seconds": 627.10905825,
+      "usedDeltaMiB": -1.339019775390625,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": 0.171875
+    },
+    {
+      "seconds": 642.284491417,
+      "usedDeltaMiB": -1.339019775390625,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": -0.8125
+    },
+    {
+      "seconds": 652.399388458,
+      "usedDeltaMiB": -1.3092308044433594,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": 0.015625
+    },
+    {
+      "seconds": 667.573316625,
+      "usedDeltaMiB": -1.3092308044433594,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": 0
+    },
+    {
+      "seconds": 692.85491,
+      "usedDeltaMiB": -1.3088874816894531,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": 0
+    },
+    {
+      "seconds": 708.028729208,
+      "usedDeltaMiB": -1.3094863891601562,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": 0.015625
+    },
+    {
+      "seconds": 728.251071375,
+      "usedDeltaMiB": -1.2778282165527344,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": 0
+    },
+    {
+      "seconds": 743.41912575,
+      "usedDeltaMiB": -1.2764549255371094,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": -0.078125
+    },
+    {
+      "seconds": 753.532862875,
+      "usedDeltaMiB": -1.339019775390625,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": -0.5
+    },
+    {
+      "seconds": 768.700675792,
+      "usedDeltaMiB": -1.339019775390625,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": 0.0625
+    },
+    {
+      "seconds": 793.974507917,
+      "usedDeltaMiB": -1.3092308044433594,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": 0
+    },
+    {
+      "seconds": 809.142669417,
+      "usedDeltaMiB": -1.3092308044433594,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": 0
+    },
+    {
+      "seconds": 819.2544567919999,
+      "usedDeltaMiB": -1.3092308044433594,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": -0.015625
+    },
+    {
+      "seconds": 834.418579375,
+      "usedDeltaMiB": -1.3092308044433594,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": 0
+    },
+    {
+      "seconds": 854.6493329580001,
+      "usedDeltaMiB": -1.2761116027832031,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": 0
+    },
+    {
+      "seconds": 869.820844333,
+      "usedDeltaMiB": -1.2778282165527344,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": 0
+    },
+    {
+      "seconds": 895.1015056670001,
+      "usedDeltaMiB": -1.339019775390625,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": 0.015625
+    },
+    {
+      "seconds": 910.270375917,
+      "usedDeltaMiB": -1.3386764526367188,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": 0
+    },
+    {
+      "seconds": 920.375463833,
+      "usedDeltaMiB": -1.3092308044433594,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": 0.078125
+    },
+    {
+      "seconds": 935.5421145,
+      "usedDeltaMiB": -1.3092308044433594,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": 0.015625
+    },
+    {
+      "seconds": 960.824217042,
+      "usedDeltaMiB": -1.2450790405273438,
+      "totalDeltaMiB": 0.25,
+      "footprintDeltaMiB": 0
+    },
+    {
+      "seconds": 970.935261667,
+      "usedDeltaMiB": -1.2778282165527344,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": 0
+    },
+    {
+      "seconds": 996.2087895000001,
+      "usedDeltaMiB": -1.339019775390625,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": 0
+    },
+    {
+      "seconds": 1011.372602,
+      "usedDeltaMiB": -1.339019775390625,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": 0.015625
+    },
+    {
+      "seconds": 1036.658471625,
+      "usedDeltaMiB": -1.3095741271972656,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": 0.015625
+    },
+    {
+      "seconds": 1061.977284875,
+      "usedDeltaMiB": -1.3092308044433594,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": 0
+    },
+    {
+      "seconds": 1082.207726292,
+      "usedDeltaMiB": -1.2778282165527344,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": 1.015625
+    },
+    {
+      "seconds": 1097.376082542,
+      "usedDeltaMiB": -1.2778282165527344,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": -1.28125
+    },
+    {
+      "seconds": 1122.649907625,
+      "usedDeltaMiB": -1.337646484375,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": 0.015625
+    },
+    {
+      "seconds": 1137.812967125,
+      "usedDeltaMiB": -1.339019775390625,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": -0.640625
+    },
+    {
+      "seconds": 1163.0999709999999,
+      "usedDeltaMiB": -1.3092308044433594,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": 0.03125
+    },
+    {
+      "seconds": 1188.385324083,
+      "usedDeltaMiB": -1.3092308044433594,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": -0.171875
+    },
+    {
+      "seconds": 1203.554415542,
+      "usedDeltaMiB": -1.3092308044433594,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": 0
+    },
+    {
+      "seconds": 1223.7863257499998,
+      "usedDeltaMiB": -1.2778282165527344,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": 0
+    },
+    {
+      "seconds": 1238.953897083,
+      "usedDeltaMiB": -1.2778282165527344,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": 0.03125
+    },
+    {
+      "seconds": 1249.0676394169998,
+      "usedDeltaMiB": -1.339019775390625,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": 5.859375
+    },
+    {
+      "seconds": 1264.25613925,
+      "usedDeltaMiB": -1.339019775390625,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": 0.015625
+    },
+    {
+      "seconds": 1289.545001,
+      "usedDeltaMiB": -1.3092308044433594,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": 0.109375
+    },
+    {
+      "seconds": 1314.856081333,
+      "usedDeltaMiB": -1.3092308044433594,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": 0
+    },
+    {
+      "seconds": 1330.028993708,
+      "usedDeltaMiB": -1.3092308044433594,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": 0.015625
+    },
+    {
+      "seconds": 1350.242506667,
+      "usedDeltaMiB": -1.2778282165527344,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": 0
+    },
+    {
+      "seconds": 1365.409106625,
+      "usedDeltaMiB": -1.2778282165527344,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": 0
+    },
+    {
+      "seconds": 1375.5240050829998,
+      "usedDeltaMiB": -1.3389930725097656,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": 0
+    },
+    {
+      "seconds": 1390.702520792,
+      "usedDeltaMiB": -1.3373031616210938,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": 0
+    },
+    {
+      "seconds": 1416.0010117919999,
+      "usedDeltaMiB": -1.3092308044433594,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": 0.03125
+    },
+    {
+      "seconds": 1441.290072542,
+      "usedDeltaMiB": -1.3075141906738281,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": 0
+    },
+    {
+      "seconds": 1456.4572409579998,
+      "usedDeltaMiB": -1.3092308044433594,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": 0
+    },
+    {
+      "seconds": 1476.686922833,
+      "usedDeltaMiB": -1.2778282165527344,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": 0
+    },
+    {
+      "seconds": 1491.8585292079997,
+      "usedDeltaMiB": -1.2764549255371094,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": 0
+    },
+    {
+      "seconds": 1501.965278708,
+      "usedDeltaMiB": -1.339019775390625,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": 0
+    },
+    {
+      "seconds": 1517.156128167,
+      "usedDeltaMiB": -1.339019775390625,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": 0
+    },
+    {
+      "seconds": 1542.4338801249999,
+      "usedDeltaMiB": -1.3092308044433594,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": 0
+    },
+    {
+      "seconds": 1567.7130661249998,
+      "usedDeltaMiB": -1.3092308044433594,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": 0.015625
+    },
+    {
+      "seconds": 1582.8842592499998,
+      "usedDeltaMiB": -1.3092308044433594,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": 0.015625
+    },
+    {
+      "seconds": 1603.103047375,
+      "usedDeltaMiB": -1.2778282165527344,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": 0.015625
+    },
+    {
+      "seconds": 1633.472549167,
+      "usedDeltaMiB": -1.2778282165527344,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": 0.046875
+    },
+    {
+      "seconds": 1658.811611958,
+      "usedDeltaMiB": -1.3389930725097656,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": 0
+    },
+    {
+      "seconds": 1684.1031377919999,
+      "usedDeltaMiB": -1.3092308044433594,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": 0.015625
+    },
+    {
+      "seconds": 1699.293721,
+      "usedDeltaMiB": -1.3090553283691406,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": 0.015625
+    },
+    {
+      "seconds": 1709.406227667,
+      "usedDeltaMiB": -1.3092308044433594,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": 0.015625
+    },
+    {
+      "seconds": 1724.6135810419999,
+      "usedDeltaMiB": -1.3092308044433594,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": 0.078125
+    },
+    {
+      "seconds": 1744.835040042,
+      "usedDeltaMiB": -1.2774848937988281,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": 0
+    },
+    {
+      "seconds": 1760.0465219999999,
+      "usedDeltaMiB": -1.2771415710449219,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": 0.015625
+    },
+    {
+      "seconds": 1785.3246096249998,
+      "usedDeltaMiB": -1.339019775390625,
+      "totalDeltaMiB": 0,
+      "footprintDeltaMiB": 0.078125
+    }
+  ],
+  "pairs": [
+    {
+      "seconds": 0.0020773330000001806,
+      "footprintMiB": 24.266220092773438,
+      "usedMiB": 7.775768280029297,
+      "totalMiB": 10.25,
+      "embedderMiB": 0.36893463134765625,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 5.0528006670000005,
+      "footprintMiB": 29.23499298095703,
+      "usedMiB": 7.826793670654297,
+      "totalMiB": 10.25,
+      "embedderMiB": 0.36893463134765625,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 10.104449042,
+      "footprintMiB": 29.39124298095703,
+      "usedMiB": 7.517242431640625,
+      "totalMiB": 10.25,
+      "embedderMiB": 0.36893463134765625,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 15.158248,
+      "footprintMiB": 29.46936798095703,
+      "usedMiB": 7.239349365234375,
+      "totalMiB": 10.25,
+      "embedderMiB": 0.36893463134765625,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 20.217870082999998,
+      "footprintMiB": 29.54749298095703,
+      "usedMiB": 7.836952209472656,
+      "totalMiB": 10.25,
+      "embedderMiB": 0.36893463134765625,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 25.277624667,
+      "footprintMiB": 29.82874298095703,
+      "usedMiB": 8.090408325195312,
+      "totalMiB": 10.25,
+      "embedderMiB": 0.36893463134765625,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 30.335886583,
+      "footprintMiB": 30.46936798095703,
+      "usedMiB": 8.031097412109375,
+      "totalMiB": 10.25,
+      "embedderMiB": 0.36893463134765625,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 35.392620583,
+      "footprintMiB": 30.84436798095703,
+      "usedMiB": 7.7218017578125,
+      "totalMiB": 10.25,
+      "embedderMiB": 0.36893463134765625,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 40.446528208000004,
+      "footprintMiB": 30.92249298095703,
+      "usedMiB": 7.382728576660156,
+      "totalMiB": 10.25,
+      "embedderMiB": 0.36893463134765625,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 45.505376958,
+      "footprintMiB": 31.07874298095703,
+      "usedMiB": 8.041511535644531,
+      "totalMiB": 10.25,
+      "embedderMiB": 0.36893463134765625,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 50.556283083000004,
+      "footprintMiB": 32.43811798095703,
+      "usedMiB": 7.733970642089844,
+      "totalMiB": 10.25,
+      "embedderMiB": 0.36893463134765625,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 55.612144708,
+      "footprintMiB": 32.67249298095703,
+      "usedMiB": 7.9856719970703125,
+      "totalMiB": 10.25,
+      "embedderMiB": 0.36893463134765625,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 60.673978208,
+      "footprintMiB": 32.68811798095703,
+      "usedMiB": 7.864723205566406,
+      "totalMiB": 10.25,
+      "embedderMiB": 0.36893463134765625,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 65.72879362500001,
+      "footprintMiB": 32.70374298095703,
+      "usedMiB": 7.555427551269531,
+      "totalMiB": 10.25,
+      "embedderMiB": 0.36893463134765625,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 70.78339854200001,
+      "footprintMiB": 32.09436798095703,
+      "usedMiB": 7.277534484863281,
+      "totalMiB": 10.25,
+      "embedderMiB": 0.36893463134765625,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 75.833213292,
+      "footprintMiB": 32.18811798095703,
+      "usedMiB": 7.8751373291015625,
+      "totalMiB": 10.25,
+      "embedderMiB": 0.36893463134765625,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 80.891174583,
+      "footprintMiB": 32.26624298095703,
+      "usedMiB": 7.5658416748046875,
+      "totalMiB": 10.25,
+      "embedderMiB": 0.491912841796875,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 85.946558917,
+      "footprintMiB": 32.59436798095703,
+      "usedMiB": 7.429195404052734,
+      "totalMiB": 10.5,
+      "embedderMiB": 0.491912841796875,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 91.005461542,
+      "footprintMiB": 32.60999298095703,
+      "usedMiB": 7.650791168212891,
+      "totalMiB": 10.5,
+      "embedderMiB": 0.491912841796875,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 96.099820667,
+      "footprintMiB": 37.21936798095703,
+      "usedMiB": 7.373134613037109,
+      "totalMiB": 10.5,
+      "embedderMiB": 0.491912841796875,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 101.16047054200001,
+      "footprintMiB": 37.70374298095703,
+      "usedMiB": 8.032154083251953,
+      "totalMiB": 10.5,
+      "embedderMiB": 0.491912841796875,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 106.217335917,
+      "footprintMiB": 38.18811798095703,
+      "usedMiB": 7.662883758544922,
+      "totalMiB": 10.5,
+      "embedderMiB": 0.491912841796875,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 111.274106333,
+      "footprintMiB": 38.21936798095703,
+      "usedMiB": 7.385227203369141,
+      "totalMiB": 10.5,
+      "embedderMiB": 0.491912841796875,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 116.33188566700001,
+      "footprintMiB": 38.25061798095703,
+      "usedMiB": 8.107276916503906,
+      "totalMiB": 10.5,
+      "embedderMiB": 0.491912841796875,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 121.391209083,
+      "footprintMiB": 38.28186798095703,
+      "usedMiB": 7.546070098876953,
+      "totalMiB": 10.5,
+      "embedderMiB": 0.491912841796875,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 126.453945917,
+      "footprintMiB": 40.76624298095703,
+      "usedMiB": 8.175060272216797,
+      "totalMiB": 10.5,
+      "embedderMiB": 0.491912841796875,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 131.5156605,
+      "footprintMiB": 43.20374298095703,
+      "usedMiB": 7.712261199951172,
+      "totalMiB": 10.5,
+      "embedderMiB": 0.491912841796875,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 136.57064920800002,
+      "footprintMiB": 43.34436798095703,
+      "usedMiB": 8.341251373291016,
+      "totalMiB": 10.5,
+      "embedderMiB": 0.491912841796875,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 141.623701333,
+      "footprintMiB": 43.37561798095703,
+      "usedMiB": 8.031963348388672,
+      "totalMiB": 10.5,
+      "embedderMiB": 0.491912841796875,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 146.6833985,
+      "footprintMiB": 37.92249298095703,
+      "usedMiB": 7.78570556640625,
+      "totalMiB": 10.5,
+      "embedderMiB": 0.491912841796875,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 151.74385287500002,
+      "footprintMiB": 38.10999298095703,
+      "usedMiB": 8.226116180419922,
+      "totalMiB": 10.5,
+      "embedderMiB": 0.491912841796875,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 156.80615641699998,
+      "footprintMiB": 38.14124298095703,
+      "usedMiB": 7.856845855712891,
+      "totalMiB": 10.5,
+      "embedderMiB": 0.491912841796875,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 161.864442375,
+      "footprintMiB": 38.21936798095703,
+      "usedMiB": 7.579189300537109,
+      "totalMiB": 10.5,
+      "embedderMiB": 0.491912841796875,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 166.912692292,
+      "footprintMiB": 35.23499298095703,
+      "usedMiB": 9.236469268798828,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.491912841796875,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 171.967303667,
+      "footprintMiB": 35.23499298095703,
+      "usedMiB": 7.865581512451172,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.491912841796875,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 177.023364708,
+      "footprintMiB": 35.23499298095703,
+      "usedMiB": 8.556232452392578,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.491912841796875,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 182.078814167,
+      "footprintMiB": 35.26624298095703,
+      "usedMiB": 9.309913635253906,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.491912841796875,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 187.134112292,
+      "footprintMiB": 34.45374298095703,
+      "usedMiB": 8.750385284423828,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.491912841796875,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 192.189559,
+      "footprintMiB": 34.54749298095703,
+      "usedMiB": 9.379375457763672,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.491912841796875,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 197.233845,
+      "footprintMiB": 35.46936798095703,
+      "usedMiB": 8.070148468017578,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.491912841796875,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 202.2908835,
+      "footprintMiB": 35.71936798095703,
+      "usedMiB": 8.760799407958984,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.491912841796875,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 207.35685437499998,
+      "footprintMiB": 36.04749298095703,
+      "usedMiB": 9.403675079345703,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.491912841796875,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 212.417433458,
+      "footprintMiB": 36.04749298095703,
+      "usedMiB": 8.096126556396484,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.491912841796875,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 217.475674875,
+      "footprintMiB": 36.06311798095703,
+      "usedMiB": 8.849807739257812,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.6148910522460938,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 222.526594083,
+      "footprintMiB": 36.95374298095703,
+      "usedMiB": 8.28860092163086,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.6148910522460938,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 227.588509125,
+      "footprintMiB": 37.18811798095703,
+      "usedMiB": 8.917591094970703,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.6148910522460938,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 232.64750145800002,
+      "footprintMiB": 30.14124298095703,
+      "usedMiB": 7.639995574951172,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.6148910522460938,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 237.709765667,
+      "footprintMiB": 30.14124298095703,
+      "usedMiB": 8.299015045166016,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.6148910522460938,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 242.75974358300002,
+      "footprintMiB": 30.15686798095703,
+      "usedMiB": 8.92800521850586,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.6148910522460938,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 247.81581575,
+      "footprintMiB": 28.21936798095703,
+      "usedMiB": 7.71343994140625,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.6148910522460938,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 252.872407625,
+      "footprintMiB": 28.21936798095703,
+      "usedMiB": 8.372459411621094,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.6148910522460938,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 257.93600654200003,
+      "footprintMiB": 28.21936798095703,
+      "usedMiB": 7.812931060791016,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.6148910522460938,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 262.988809083,
+      "footprintMiB": 28.23499298095703,
+      "usedMiB": 8.443599700927734,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.6148910522460938,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 268.045415625,
+      "footprintMiB": 28.25061798095703,
+      "usedMiB": 9.13425064086914,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.6148910522460938,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 273.10236745799995,
+      "footprintMiB": 28.25061798095703,
+      "usedMiB": 7.825023651123047,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.6148910522460938,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 278.15855058299996,
+      "footprintMiB": 28.25061798095703,
+      "usedMiB": 8.45401382446289,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.6148910522460938,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 283.21120166699995,
+      "footprintMiB": 28.26624298095703,
+      "usedMiB": 9.207695007324219,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.6148910522460938,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 288.26497829199997,
+      "footprintMiB": 28.28186798095703,
+      "usedMiB": 8.646488189697266,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.6148910522460938,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 293.3202045,
+      "footprintMiB": 28.28186798095703,
+      "usedMiB": 9.337139129638672,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.6148910522460938,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 298.37669420799995,
+      "footprintMiB": 28.28186798095703,
+      "usedMiB": 7.966251373291016,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.6148910522460938,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 303.431844667,
+      "footprintMiB": 28.29749298095703,
+      "usedMiB": 8.656902313232422,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.6148910522460938,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 308.49356141699997,
+      "footprintMiB": 28.29749298095703,
+      "usedMiB": 9.347553253173828,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.6148910522460938,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 313.54731529199995,
+      "footprintMiB": 28.31311798095703,
+      "usedMiB": 7.976665496826172,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.6148910522460938,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 318.61079699999993,
+      "footprintMiB": 28.32874298095703,
+      "usedMiB": 8.732025146484375,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.6148910522460938,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 323.668283417,
+      "footprintMiB": 28.32874298095703,
+      "usedMiB": 8.170818328857422,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.6148910522460938,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 328.71505983299994,
+      "footprintMiB": 28.20374298095703,
+      "usedMiB": 8.861469268798828,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.6148910522460938,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 333.772115,
+      "footprintMiB": 28.23499298095703,
+      "usedMiB": 9.490459442138672,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.6148910522460938,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 338.82301104199996,
+      "footprintMiB": 28.56311798095703,
+      "usedMiB": 8.181232452392578,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.6148910522460938,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 343.87993491699996,
+      "footprintMiB": 28.56311798095703,
+      "usedMiB": 8.871883392333984,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.6148910522460938,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 348.93540737499995,
+      "footprintMiB": 28.48499298095703,
+      "usedMiB": 9.500873565673828,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.6148910522460938,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 353.993801375,
+      "footprintMiB": 28.51624298095703,
+      "usedMiB": 8.254676818847656,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.7378692626953125,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 359.04826045799996,
+      "footprintMiB": 28.56311798095703,
+      "usedMiB": 7.726779937744141,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.7378692626953125,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 364.105171542,
+      "footprintMiB": 28.56311798095703,
+      "usedMiB": 8.385799407958984,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.7378692626953125,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 369.162833208,
+      "footprintMiB": 28.20374298095703,
+      "usedMiB": 9.016468048095703,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.7378692626953125,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 374.22227395799996,
+      "footprintMiB": 28.35999298095703,
+      "usedMiB": 7.738872528076172,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.7378692626953125,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 379.27674899999994,
+      "footprintMiB": 28.37561798095703,
+      "usedMiB": 8.46066665649414,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.7378692626953125,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 384.316158042,
+      "footprintMiB": 30.17249298095703,
+      "usedMiB": 9.151317596435547,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.7378692626953125,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 389.36113149999994,
+      "footprintMiB": 30.26624298095703,
+      "usedMiB": 7.812290191650391,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.7378692626953125,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 394.418127125,
+      "footprintMiB": 30.29749298095703,
+      "usedMiB": 8.469402313232422,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.7378692626953125,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 399.475272042,
+      "footprintMiB": 30.32874298095703,
+      "usedMiB": 7.692005157470703,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.7378692626953125,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 404.531476792,
+      "footprintMiB": 30.34436798095703,
+      "usedMiB": 8.663555145263672,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.7378692626953125,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 409.582419208,
+      "footprintMiB": 30.34436798095703,
+      "usedMiB": 9.292800903320312,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.7378692626953125,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 414.634882958,
+      "footprintMiB": 30.35999298095703,
+      "usedMiB": 7.983318328857422,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.7378692626953125,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 419.688132542,
+      "footprintMiB": 28.68811798095703,
+      "usedMiB": 8.673969268798828,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.7378692626953125,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 424.7484215,
+      "footprintMiB": 28.68811798095703,
+      "usedMiB": 9.302959442138672,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.7378692626953125,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 429.80608704199994,
+      "footprintMiB": 28.03186798095703,
+      "usedMiB": 8.806461334228516,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.7378692626953125,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 434.86535129199996,
+      "footprintMiB": 28.06311798095703,
+      "usedMiB": 9.497112274169922,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.7378692626953125,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 439.921810542,
+      "footprintMiB": 28.06311798095703,
+      "usedMiB": 8.187885284423828,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.7378692626953125,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 444.98366024999996,
+      "footprintMiB": 28.06311798095703,
+      "usedMiB": 8.816875457763672,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.7378692626953125,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 450.03843908299996,
+      "footprintMiB": 27.81311798095703,
+      "usedMiB": 9.507526397705078,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.7378692626953125,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 455.09595649999994,
+      "footprintMiB": 27.34436798095703,
+      "usedMiB": 8.198299407958984,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.7378692626953125,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 460.154813458,
+      "footprintMiB": 27.34436798095703,
+      "usedMiB": 9.57724380493164,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.7378692626953125,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 465.21675233299993,
+      "footprintMiB": 27.34436798095703,
+      "usedMiB": 8.330791473388672,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.7378692626953125,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 470.306013458,
+      "footprintMiB": 36.87561798095703,
+      "usedMiB": 9.021442413330078,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.7378692626953125,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 475.367712667,
+      "footprintMiB": 36.87561798095703,
+      "usedMiB": 7.743618011474609,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.7378692626953125,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 480.42227616699995,
+      "footprintMiB": 36.92249298095703,
+      "usedMiB": 8.342884063720703,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.7378692626953125,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 485.483482167,
+      "footprintMiB": 36.93811798095703,
+      "usedMiB": 9.03353500366211,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.8608474731445312,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 490.544179958,
+      "footprintMiB": 36.93811798095703,
+      "usedMiB": 8.535358428955078,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.8608474731445312,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 495.603581792,
+      "footprintMiB": 36.95374298095703,
+      "usedMiB": 9.226009368896484,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.8608474731445312,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 500.659795542,
+      "footprintMiB": 36.96936798095703,
+      "usedMiB": 7.886993408203125,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.8608474731445312,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 505.71448645799995,
+      "footprintMiB": 36.98499298095703,
+      "usedMiB": 8.545780181884766,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.8608474731445312,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 510.77468329199996,
+      "footprintMiB": 36.98499298095703,
+      "usedMiB": 9.236427307128906,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.8608474731445312,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 515.830828125,
+      "footprintMiB": 36.98499298095703,
+      "usedMiB": 7.897407531738281,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.8608474731445312,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 520.8887529579999,
+      "footprintMiB": 37.01624298095703,
+      "usedMiB": 8.556194305419922,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.8608474731445312,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 525.951911083,
+      "footprintMiB": 37.01624298095703,
+      "usedMiB": 8.059696197509766,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.8608474731445312,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 531.00832175,
+      "footprintMiB": 37.06311798095703,
+      "usedMiB": 8.752059936523438,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.8608474731445312,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 536.06813625,
+      "footprintMiB": 37.07874298095703,
+      "usedMiB": 9.381057739257812,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.8608474731445312,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 541.1279184169999,
+      "footprintMiB": 33.67249298095703,
+      "usedMiB": 8.071826934814453,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.8608474731445312,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 546.1875523750001,
+      "footprintMiB": 33.68811798095703,
+      "usedMiB": 8.762474060058594,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.8608474731445312,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 551.247203042,
+      "footprintMiB": 33.71936798095703,
+      "usedMiB": 9.391471862792969,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.8608474731445312,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 556.302456,
+      "footprintMiB": 33.71936798095703,
+      "usedMiB": 8.893257141113281,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.8608474731445312,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 561.3617920419999,
+      "footprintMiB": 33.78186798095703,
+      "usedMiB": 9.583904266357422,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.8608474731445312,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 566.4187770420001,
+      "footprintMiB": 33.78186798095703,
+      "usedMiB": 8.274673461914062,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.8608474731445312,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 571.480916542,
+      "footprintMiB": 33.85999298095703,
+      "usedMiB": 8.903671264648438,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.8608474731445312,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 576.54040125,
+      "footprintMiB": 33.85999298095703,
+      "usedMiB": 9.594318389892578,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.8608474731445312,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 581.60061025,
+      "footprintMiB": 30.20374298095703,
+      "usedMiB": 8.286460876464844,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.8608474731445312,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 586.6582641670001,
+      "footprintMiB": 30.21936798095703,
+      "usedMiB": 7.8199920654296875,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.8608474731445312,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 591.708988458,
+      "footprintMiB": 30.21936798095703,
+      "usedMiB": 8.417587280273438,
+      "totalMiB": 12.5,
+      "embedderMiB": 0.8608474731445312,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 596.7627294170001,
+      "footprintMiB": 30.31311798095703,
+      "usedMiB": 9.108234405517578,
+      "totalMiB": 12.75,
+      "embedderMiB": 0.8608474731445312,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 601.8249874580001,
+      "footprintMiB": 29.12561798095703,
+      "usedMiB": 7.830406188964844,
+      "totalMiB": 12.75,
+      "embedderMiB": 0.8608474731445312,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 606.8786177920001,
+      "footprintMiB": 29.14124298095703,
+      "usedMiB": 8.428001403808594,
+      "totalMiB": 12.75,
+      "embedderMiB": 0.8608474731445312,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 611.93895425,
+      "footprintMiB": 28.81311798095703,
+      "usedMiB": 7.9633636474609375,
+      "totalMiB": 12.75,
+      "embedderMiB": 0.8608474731445312,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 617.000675958,
+      "footprintMiB": 28.81311798095703,
+      "usedMiB": 8.622150421142578,
+      "totalMiB": 12.75,
+      "embedderMiB": 0.8608474731445312,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 622.056633292,
+      "footprintMiB": 29.18811798095703,
+      "usedMiB": 9.312797546386719,
+      "totalMiB": 12.75,
+      "embedderMiB": 0.98382568359375,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 627.10905825,
+      "footprintMiB": 29.35999298095703,
+      "usedMiB": 7.973777770996094,
+      "totalMiB": 12.75,
+      "embedderMiB": 0.98382568359375,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 632.170232583,
+      "footprintMiB": 29.10999298095703,
+      "usedMiB": 8.632564544677734,
+      "totalMiB": 12.75,
+      "embedderMiB": 0.98382568359375,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 637.229311917,
+      "footprintMiB": 29.15686798095703,
+      "usedMiB": 9.324928283691406,
+      "totalMiB": 12.75,
+      "embedderMiB": 0.98382568359375,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 642.284491417,
+      "footprintMiB": 28.34436798095703,
+      "usedMiB": 7.985908508300781,
+      "totalMiB": 12.75,
+      "embedderMiB": 0.98382568359375,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 647.341870625,
+      "footprintMiB": 28.34436798095703,
+      "usedMiB": 9.455711364746094,
+      "totalMiB": 12.75,
+      "embedderMiB": 0.98382568359375,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 652.399388458,
+      "footprintMiB": 28.35999298095703,
+      "usedMiB": 8.146480560302734,
+      "totalMiB": 12.75,
+      "embedderMiB": 0.98382568359375,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 657.456924208,
+      "footprintMiB": 28.35999298095703,
+      "usedMiB": 8.837127685546875,
+      "totalMiB": 12.75,
+      "embedderMiB": 0.98382568359375,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 662.513933708,
+      "footprintMiB": 28.37561798095703,
+      "usedMiB": 9.46612548828125,
+      "totalMiB": 12.75,
+      "embedderMiB": 0.98382568359375,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 667.573316625,
+      "footprintMiB": 28.37561798095703,
+      "usedMiB": 8.15689468383789,
+      "totalMiB": 12.75,
+      "embedderMiB": 0.98382568359375,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 672.6300408750001,
+      "footprintMiB": 28.39124298095703,
+      "usedMiB": 8.847541809082031,
+      "totalMiB": 12.75,
+      "embedderMiB": 0.98382568359375,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 677.689001167,
+      "footprintMiB": 28.39124298095703,
+      "usedMiB": 8.101058959960938,
+      "totalMiB": 12.75,
+      "embedderMiB": 0.98382568359375,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 682.7435493330001,
+      "footprintMiB": 27.85999298095703,
+      "usedMiB": 8.98004150390625,
+      "totalMiB": 12.75,
+      "embedderMiB": 0.98382568359375,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 687.795273625,
+      "footprintMiB": 27.89124298095703,
+      "usedMiB": 9.672061920166016,
+      "totalMiB": 12.75,
+      "embedderMiB": 0.98382568359375,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 692.85491,
+      "footprintMiB": 27.89124298095703,
+      "usedMiB": 8.363174438476562,
+      "totalMiB": 12.75,
+      "embedderMiB": 0.98382568359375,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 697.917906667,
+      "footprintMiB": 27.89124298095703,
+      "usedMiB": 8.992172241210938,
+      "totalMiB": 12.75,
+      "embedderMiB": 0.98382568359375,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 702.9726347500001,
+      "footprintMiB": 27.67249298095703,
+      "usedMiB": 9.683074951171875,
+      "totalMiB": 12.75,
+      "embedderMiB": 0.98382568359375,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 708.028729208,
+      "footprintMiB": 27.68811798095703,
+      "usedMiB": 8.373588562011719,
+      "totalMiB": 12.75,
+      "embedderMiB": 0.98382568359375,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 713.087621958,
+      "footprintMiB": 27.70374298095703,
+      "usedMiB": 7.906776428222656,
+      "totalMiB": 12.75,
+      "embedderMiB": 0.98382568359375,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 718.1380395000001,
+      "footprintMiB": 27.70374298095703,
+      "usedMiB": 8.504371643066406,
+      "totalMiB": 12.75,
+      "embedderMiB": 0.98382568359375,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 723.19392425,
+      "footprintMiB": 27.79749298095703,
+      "usedMiB": 9.195018768310547,
+      "totalMiB": 12.75,
+      "embedderMiB": 0.98382568359375,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 728.251071375,
+      "footprintMiB": 27.79749298095703,
+      "usedMiB": 7.9171905517578125,
+      "totalMiB": 12.75,
+      "embedderMiB": 0.98382568359375,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 733.3031530000001,
+      "footprintMiB": 27.81311798095703,
+      "usedMiB": 8.514785766601562,
+      "totalMiB": 12.75,
+      "embedderMiB": 0.98382568359375,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 738.359567042,
+      "footprintMiB": 27.82874298095703,
+      "usedMiB": 9.205432891845703,
+      "totalMiB": 12.75,
+      "embedderMiB": 0.98382568359375,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 743.41912575,
+      "footprintMiB": 27.75061798095703,
+      "usedMiB": 7.928977966308594,
+      "totalMiB": 12.75,
+      "embedderMiB": 0.98382568359375,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 748.47604075,
+      "footprintMiB": 27.81311798095703,
+      "usedMiB": 9.399581909179688,
+      "totalMiB": 12.75,
+      "embedderMiB": 0.98382568359375,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 753.532862875,
+      "footprintMiB": 27.31311798095703,
+      "usedMiB": 8.060562133789062,
+      "totalMiB": 12.75,
+      "embedderMiB": 0.98382568359375,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 758.586239417,
+      "footprintMiB": 27.32874298095703,
+      "usedMiB": 8.719348907470703,
+      "totalMiB": 12.75,
+      "embedderMiB": 1.1068038940429688,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 763.639527667,
+      "footprintMiB": 27.32874298095703,
+      "usedMiB": 9.409996032714844,
+      "totalMiB": 12.75,
+      "embedderMiB": 1.1068038940429688,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 768.700675792,
+      "footprintMiB": 27.39124298095703,
+      "usedMiB": 8.070976257324219,
+      "totalMiB": 12.75,
+      "embedderMiB": 1.1068038940429688,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 773.756379625,
+      "footprintMiB": 27.28186798095703,
+      "usedMiB": 8.72976303100586,
+      "totalMiB": 12.75,
+      "embedderMiB": 1.1068038940429688,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 778.8145711669999,
+      "footprintMiB": 27.28186798095703,
+      "usedMiB": 8.233264923095703,
+      "totalMiB": 12.75,
+      "embedderMiB": 1.1068038940429688,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 783.8660627500001,
+      "footprintMiB": 27.28186798095703,
+      "usedMiB": 8.923912048339844,
+      "totalMiB": 12.75,
+      "embedderMiB": 1.1068038940429688,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 788.91952275,
+      "footprintMiB": 27.29749298095703,
+      "usedMiB": 9.552909851074219,
+      "totalMiB": 12.75,
+      "embedderMiB": 1.1068038940429688,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 793.974507917,
+      "footprintMiB": 27.29749298095703,
+      "usedMiB": 8.24367904663086,
+      "totalMiB": 12.75,
+      "embedderMiB": 1.1068038940429688,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 799.030629125,
+      "footprintMiB": 27.29749298095703,
+      "usedMiB": 8.935699462890625,
+      "totalMiB": 12.75,
+      "embedderMiB": 1.1068038940429688,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 804.0883905420001,
+      "footprintMiB": 27.32874298095703,
+      "usedMiB": 9.565040588378906,
+      "totalMiB": 12.75,
+      "embedderMiB": 1.1068038940429688,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 809.142669417,
+      "footprintMiB": 27.32874298095703,
+      "usedMiB": 8.255809783935547,
+      "totalMiB": 12.75,
+      "embedderMiB": 1.1068038940429688,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 814.199343417,
+      "footprintMiB": 27.32874298095703,
+      "usedMiB": 9.75747299194336,
+      "totalMiB": 12.75,
+      "embedderMiB": 1.1068038940429688,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 819.2544567919999,
+      "footprintMiB": 27.31311798095703,
+      "usedMiB": 8.4482421875,
+      "totalMiB": 12.75,
+      "embedderMiB": 1.1068038940429688,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 824.3075760830001,
+      "footprintMiB": 27.35999298095703,
+      "usedMiB": 9.077239990234375,
+      "totalMiB": 12.75,
+      "embedderMiB": 1.1068038940429688,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 829.361284,
+      "footprintMiB": 27.48499298095703,
+      "usedMiB": 9.767887115478516,
+      "totalMiB": 12.75,
+      "embedderMiB": 1.1068038940429688,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 834.418579375,
+      "footprintMiB": 27.48499298095703,
+      "usedMiB": 8.458656311035156,
+      "totalMiB": 12.75,
+      "embedderMiB": 1.1068038940429688,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 839.4777159580001,
+      "footprintMiB": 27.50061798095703,
+      "usedMiB": 9.087654113769531,
+      "totalMiB": 12.75,
+      "embedderMiB": 1.1068038940429688,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 844.539790625,
+      "footprintMiB": 27.51624298095703,
+      "usedMiB": 9.778301239013672,
+      "totalMiB": 12.75,
+      "embedderMiB": 1.1068038940429688,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 849.593499167,
+      "footprintMiB": 27.51624298095703,
+      "usedMiB": 9.281803131103516,
+      "totalMiB": 12.75,
+      "embedderMiB": 1.1068038940429688,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 854.6493329580001,
+      "footprintMiB": 27.51624298095703,
+      "usedMiB": 8.005691528320312,
+      "totalMiB": 12.75,
+      "embedderMiB": 1.1068038940429688,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 859.704414458,
+      "footprintMiB": 27.53186798095703,
+      "usedMiB": 8.603286743164062,
+      "totalMiB": 12.75,
+      "embedderMiB": 1.1068038940429688,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 864.765471292,
+      "footprintMiB": 27.54749298095703,
+      "usedMiB": 9.292560577392578,
+      "totalMiB": 12.75,
+      "embedderMiB": 1.1068038940429688,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 869.820844333,
+      "footprintMiB": 27.54749298095703,
+      "usedMiB": 8.014732360839844,
+      "totalMiB": 12.75,
+      "embedderMiB": 1.1068038940429688,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 874.8783611250001,
+      "footprintMiB": 27.56311798095703,
+      "usedMiB": 8.612327575683594,
+      "totalMiB": 12.75,
+      "embedderMiB": 1.1068038940429688,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 879.932842083,
+      "footprintMiB": 27.56311798095703,
+      "usedMiB": 8.147346496582031,
+      "totalMiB": 12.75,
+      "embedderMiB": 1.1068038940429688,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 884.985729958,
+      "footprintMiB": 27.56311798095703,
+      "usedMiB": 8.806133270263672,
+      "totalMiB": 12.75,
+      "embedderMiB": 1.1068038940429688,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 890.0457277920001,
+      "footprintMiB": 27.37561798095703,
+      "usedMiB": 9.496780395507812,
+      "totalMiB": 12.75,
+      "embedderMiB": 1.2297821044921875,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 895.1015056670001,
+      "footprintMiB": 27.39124298095703,
+      "usedMiB": 8.157760620117188,
+      "totalMiB": 12.75,
+      "embedderMiB": 1.2297821044921875,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 900.153036708,
+      "footprintMiB": 27.39124298095703,
+      "usedMiB": 8.816547393798828,
+      "totalMiB": 12.75,
+      "embedderMiB": 1.2297821044921875,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 905.21254575,
+      "footprintMiB": 27.40686798095703,
+      "usedMiB": 9.508567810058594,
+      "totalMiB": 12.75,
+      "embedderMiB": 1.2297821044921875,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 910.270375917,
+      "footprintMiB": 27.40686798095703,
+      "usedMiB": 8.169891357421875,
+      "totalMiB": 12.75,
+      "embedderMiB": 1.2297821044921875,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 915.3260907920001,
+      "footprintMiB": 28.28186798095703,
+      "usedMiB": 9.639694213867188,
+      "totalMiB": 12.75,
+      "embedderMiB": 1.2297821044921875,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 920.375463833,
+      "footprintMiB": 28.35999298095703,
+      "usedMiB": 8.330463409423828,
+      "totalMiB": 12.75,
+      "embedderMiB": 1.2297821044921875,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 925.433670833,
+      "footprintMiB": 28.37561798095703,
+      "usedMiB": 9.021110534667969,
+      "totalMiB": 12.75,
+      "embedderMiB": 1.2297821044921875,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 930.4908192500001,
+      "footprintMiB": 28.39124298095703,
+      "usedMiB": 9.650108337402344,
+      "totalMiB": 12.75,
+      "embedderMiB": 1.2297821044921875,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 935.5421145,
+      "footprintMiB": 28.40686798095703,
+      "usedMiB": 8.340877532958984,
+      "totalMiB": 12.75,
+      "embedderMiB": 1.2297821044921875,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 940.598480583,
+      "footprintMiB": 28.42249298095703,
+      "usedMiB": 9.031524658203125,
+      "totalMiB": 12.75,
+      "embedderMiB": 1.2297821044921875,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 945.659717208,
+      "footprintMiB": 28.43811798095703,
+      "usedMiB": 9.6605224609375,
+      "totalMiB": 12.75,
+      "embedderMiB": 1.2297821044921875,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 950.717410333,
+      "footprintMiB": 28.43811798095703,
+      "usedMiB": 9.164024353027344,
+      "totalMiB": 12.75,
+      "embedderMiB": 1.2297821044921875,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 955.770741,
+      "footprintMiB": 28.48499298095703,
+      "usedMiB": 9.854671478271484,
+      "totalMiB": 12.75,
+      "embedderMiB": 1.2297821044921875,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 960.824217042,
+      "footprintMiB": 28.48499298095703,
+      "usedMiB": 8.60959243774414,
+      "totalMiB": 13,
+      "embedderMiB": 1.2297821044921875,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 965.879436542,
+      "footprintMiB": 28.48499298095703,
+      "usedMiB": 9.363361358642578,
+      "totalMiB": 13,
+      "embedderMiB": 1.2297821044921875,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 970.935261667,
+      "footprintMiB": 28.48499298095703,
+      "usedMiB": 8.085533142089844,
+      "totalMiB": 13,
+      "embedderMiB": 1.2297821044921875,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 975.987356375,
+      "footprintMiB": 28.56311798095703,
+      "usedMiB": 8.683128356933594,
+      "totalMiB": 13,
+      "embedderMiB": 1.2297821044921875,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 981.045440125,
+      "footprintMiB": 28.56311798095703,
+      "usedMiB": 9.684822082519531,
+      "totalMiB": 13,
+      "embedderMiB": 1.2297821044921875,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 986.102120292,
+      "footprintMiB": 28.57874298095703,
+      "usedMiB": 8.875560760498047,
+      "totalMiB": 13,
+      "embedderMiB": 1.2297821044921875,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 991.157897333,
+      "footprintMiB": 28.59436798095703,
+      "usedMiB": 9.566207885742188,
+      "totalMiB": 13,
+      "embedderMiB": 1.2297821044921875,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 996.2087895000001,
+      "footprintMiB": 28.59436798095703,
+      "usedMiB": 8.227188110351562,
+      "totalMiB": 13,
+      "embedderMiB": 1.2297821044921875,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1001.2633726250001,
+      "footprintMiB": 28.59436798095703,
+      "usedMiB": 8.885974884033203,
+      "totalMiB": 13,
+      "embedderMiB": 1.2297821044921875,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1006.3175856250001,
+      "footprintMiB": 28.60999298095703,
+      "usedMiB": 9.576622009277344,
+      "totalMiB": 13,
+      "embedderMiB": 1.2297821044921875,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1011.372602,
+      "footprintMiB": 28.62561798095703,
+      "usedMiB": 8.237602233886719,
+      "totalMiB": 13,
+      "embedderMiB": 1.2297821044921875,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1016.427655167,
+      "footprintMiB": 28.62561798095703,
+      "usedMiB": 8.89638900756836,
+      "totalMiB": 13,
+      "embedderMiB": 1.2297821044921875,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1021.486221125,
+      "footprintMiB": 28.62561798095703,
+      "usedMiB": 8.40023422241211,
+      "totalMiB": 13,
+      "embedderMiB": 1.2297821044921875,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1026.5450331670002,
+      "footprintMiB": 28.76624298095703,
+      "usedMiB": 9.09088134765625,
+      "totalMiB": 13,
+      "embedderMiB": 1.3527603149414062,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1031.5988525,
+      "footprintMiB": 30.23499298095703,
+      "usedMiB": 9.719879150390625,
+      "totalMiB": 13,
+      "embedderMiB": 1.3527603149414062,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1036.658471625,
+      "footprintMiB": 30.25061798095703,
+      "usedMiB": 8.41030502319336,
+      "totalMiB": 13,
+      "embedderMiB": 1.3527603149414062,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1041.71538125,
+      "footprintMiB": 30.26624298095703,
+      "usedMiB": 9.1009521484375,
+      "totalMiB": 13,
+      "embedderMiB": 1.3527603149414062,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1046.771421292,
+      "footprintMiB": 30.28186798095703,
+      "usedMiB": 9.729949951171875,
+      "totalMiB": 13,
+      "embedderMiB": 1.3527603149414062,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1051.8343493329999,
+      "footprintMiB": 30.01624298095703,
+      "usedMiB": 9.233963012695312,
+      "totalMiB": 13,
+      "embedderMiB": 1.3527603149414062,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1056.917490917,
+      "footprintMiB": 35.60999298095703,
+      "usedMiB": 9.92409896850586,
+      "totalMiB": 13,
+      "embedderMiB": 1.3527603149414062,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1061.977284875,
+      "footprintMiB": 35.60999298095703,
+      "usedMiB": 8.6148681640625,
+      "totalMiB": 13,
+      "embedderMiB": 1.3527603149414062,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1067.0363216249998,
+      "footprintMiB": 35.67249298095703,
+      "usedMiB": 9.2452392578125,
+      "totalMiB": 13,
+      "embedderMiB": 1.3527603149414062,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1072.090769042,
+      "footprintMiB": 35.67249298095703,
+      "usedMiB": 9.936229705810547,
+      "totalMiB": 13,
+      "embedderMiB": 1.3527603149414062,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1077.1485897499997,
+      "footprintMiB": 35.73499298095703,
+      "usedMiB": 9.43801498413086,
+      "totalMiB": 13,
+      "embedderMiB": 1.3527603149414062,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1082.207726292,
+      "footprintMiB": 36.75061798095703,
+      "usedMiB": 8.160186767578125,
+      "totalMiB": 13,
+      "embedderMiB": 1.3527603149414062,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1087.2665595,
+      "footprintMiB": 34.31311798095703,
+      "usedMiB": 8.757781982421875,
+      "totalMiB": 13,
+      "embedderMiB": 1.3527603149414062,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1092.3178922079999,
+      "footprintMiB": 34.35999298095703,
+      "usedMiB": 9.448429107666016,
+      "totalMiB": 13,
+      "embedderMiB": 1.3527603149414062,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1097.376082542,
+      "footprintMiB": 33.07874298095703,
+      "usedMiB": 8.170600891113281,
+      "totalMiB": 13,
+      "embedderMiB": 1.3527603149414062,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1102.431800167,
+      "footprintMiB": 33.07874298095703,
+      "usedMiB": 8.768196105957031,
+      "totalMiB": 13,
+      "embedderMiB": 1.3527603149414062,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1107.4863853749998,
+      "footprintMiB": 33.07874298095703,
+      "usedMiB": 9.458843231201172,
+      "totalMiB": 13,
+      "embedderMiB": 1.3527603149414062,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1112.538363042,
+      "footprintMiB": 33.09436798095703,
+      "usedMiB": 8.962345123291016,
+      "totalMiB": 13,
+      "embedderMiB": 1.3527603149414062,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1117.593599458,
+      "footprintMiB": 30.81311798095703,
+      "usedMiB": 9.652992248535156,
+      "totalMiB": 13,
+      "embedderMiB": 1.3527603149414062,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1122.649907625,
+      "footprintMiB": 30.82874298095703,
+      "usedMiB": 8.315345764160156,
+      "totalMiB": 13,
+      "embedderMiB": 1.3527603149414062,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1127.7013845,
+      "footprintMiB": 30.84436798095703,
+      "usedMiB": 8.974475860595703,
+      "totalMiB": 13,
+      "embedderMiB": 1.3527603149414062,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1132.7538110829998,
+      "footprintMiB": 30.84436798095703,
+      "usedMiB": 9.665122985839844,
+      "totalMiB": 13,
+      "embedderMiB": 1.3527603149414062,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1137.812967125,
+      "footprintMiB": 30.20374298095703,
+      "usedMiB": 8.326103210449219,
+      "totalMiB": 13,
+      "embedderMiB": 1.3527603149414062,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1142.868025417,
+      "footprintMiB": 30.21936798095703,
+      "usedMiB": 8.98488998413086,
+      "totalMiB": 13,
+      "embedderMiB": 1.3527603149414062,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1147.919173833,
+      "footprintMiB": 30.03186798095703,
+      "usedMiB": 8.486675262451172,
+      "totalMiB": 13,
+      "embedderMiB": 1.3527603149414062,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1152.9809443329998,
+      "footprintMiB": 30.03186798095703,
+      "usedMiB": 9.177322387695312,
+      "totalMiB": 13,
+      "embedderMiB": 1.3527603149414062,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1158.0409251669998,
+      "footprintMiB": 29.56311798095703,
+      "usedMiB": 9.806320190429688,
+      "totalMiB": 13,
+      "embedderMiB": 1.3527603149414062,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1163.0999709999999,
+      "footprintMiB": 29.59436798095703,
+      "usedMiB": 8.497089385986328,
+      "totalMiB": 13,
+      "embedderMiB": 1.475738525390625,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1168.158786083,
+      "footprintMiB": 29.59436798095703,
+      "usedMiB": 9.187736511230469,
+      "totalMiB": 13,
+      "embedderMiB": 1.475738525390625,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1173.215424042,
+      "footprintMiB": 29.59436798095703,
+      "usedMiB": 9.816734313964844,
+      "totalMiB": 13,
+      "embedderMiB": 1.475738525390625,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1178.26742425,
+      "footprintMiB": 28.46936798095703,
+      "usedMiB": 9.320236206054688,
+      "totalMiB": 13,
+      "embedderMiB": 1.475738525390625,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1183.321550667,
+      "footprintMiB": 28.46936798095703,
+      "usedMiB": 10.011226654052734,
+      "totalMiB": 13,
+      "embedderMiB": 1.475738525390625,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1188.385324083,
+      "footprintMiB": 28.29749298095703,
+      "usedMiB": 8.701995849609375,
+      "totalMiB": 13,
+      "embedderMiB": 1.475738525390625,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1193.4410679579998,
+      "footprintMiB": 28.31311798095703,
+      "usedMiB": 9.330650329589844,
+      "totalMiB": 13,
+      "embedderMiB": 1.475738525390625,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1198.495046542,
+      "footprintMiB": 28.20374298095703,
+      "usedMiB": 10.021297454833984,
+      "totalMiB": 13,
+      "embedderMiB": 1.475738525390625,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1203.554415542,
+      "footprintMiB": 28.20374298095703,
+      "usedMiB": 8.712066650390625,
+      "totalMiB": 13,
+      "embedderMiB": 1.475738525390625,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1208.60948,
+      "footprintMiB": 28.21936798095703,
+      "usedMiB": 8.246971130371094,
+      "totalMiB": 13,
+      "embedderMiB": 1.475738525390625,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1213.6684914169998,
+      "footprintMiB": 28.23499298095703,
+      "usedMiB": 8.844566345214844,
+      "totalMiB": 13,
+      "embedderMiB": 1.475738525390625,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1218.724610042,
+      "footprintMiB": 28.23499298095703,
+      "usedMiB": 9.535213470458984,
+      "totalMiB": 13,
+      "embedderMiB": 1.475738525390625,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1223.7863257499998,
+      "footprintMiB": 28.23499298095703,
+      "usedMiB": 8.25738525390625,
+      "totalMiB": 13,
+      "embedderMiB": 1.475738525390625,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1228.8407055,
+      "footprintMiB": 28.26624298095703,
+      "usedMiB": 8.85498046875,
+      "totalMiB": 13,
+      "embedderMiB": 1.475738525390625,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1233.900255583,
+      "footprintMiB": 30.54749298095703,
+      "usedMiB": 9.547344207763672,
+      "totalMiB": 13,
+      "embedderMiB": 1.475738525390625,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1238.953897083,
+      "footprintMiB": 30.57874298095703,
+      "usedMiB": 8.269515991210938,
+      "totalMiB": 13,
+      "embedderMiB": 1.475738525390625,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1244.013039833,
+      "footprintMiB": 40.70374298095703,
+      "usedMiB": 9.739776611328125,
+      "totalMiB": 13,
+      "embedderMiB": 1.475738525390625,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1249.0676394169998,
+      "footprintMiB": 46.56311798095703,
+      "usedMiB": 8.4007568359375,
+      "totalMiB": 13,
+      "embedderMiB": 1.475738525390625,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1254.1296250829998,
+      "footprintMiB": 47.59436798095703,
+      "usedMiB": 9.05954360961914,
+      "totalMiB": 13,
+      "embedderMiB": 1.475738525390625,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1259.1927463749998,
+      "footprintMiB": 47.68811798095703,
+      "usedMiB": 9.750190734863281,
+      "totalMiB": 13,
+      "embedderMiB": 1.475738525390625,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1264.25613925,
+      "footprintMiB": 47.70374298095703,
+      "usedMiB": 8.411170959472656,
+      "totalMiB": 13,
+      "embedderMiB": 1.475738525390625,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1269.3106035419999,
+      "footprintMiB": 47.76624298095703,
+      "usedMiB": 9.069957733154297,
+      "totalMiB": 13,
+      "embedderMiB": 1.475738525390625,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1274.367876542,
+      "footprintMiB": 47.76624298095703,
+      "usedMiB": 8.57345962524414,
+      "totalMiB": 13,
+      "embedderMiB": 1.475738525390625,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1279.425778833,
+      "footprintMiB": 47.79749298095703,
+      "usedMiB": 9.264106750488281,
+      "totalMiB": 13,
+      "embedderMiB": 1.475738525390625,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1284.4874685419998,
+      "footprintMiB": 47.79749298095703,
+      "usedMiB": 9.894821166992188,
+      "totalMiB": 13,
+      "embedderMiB": 1.475738525390625,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1289.545001,
+      "footprintMiB": 47.90686798095703,
+      "usedMiB": 8.585590362548828,
+      "totalMiB": 13,
+      "embedderMiB": 1.475738525390625,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1294.5974496249999,
+      "footprintMiB": 47.93811798095703,
+      "usedMiB": 9.276237487792969,
+      "totalMiB": 13,
+      "embedderMiB": 1.5987167358398438,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1299.6623124579999,
+      "footprintMiB": 47.96936798095703,
+      "usedMiB": 9.905235290527344,
+      "totalMiB": 13,
+      "embedderMiB": 1.5987167358398438,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1304.731704167,
+      "footprintMiB": 49.28186798095703,
+      "usedMiB": 9.407020568847656,
+      "totalMiB": 13,
+      "embedderMiB": 1.5987167358398438,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1309.7974468329999,
+      "footprintMiB": 49.31311798095703,
+      "usedMiB": 10.097667694091797,
+      "totalMiB": 13,
+      "embedderMiB": 1.5987167358398438,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1314.856081333,
+      "footprintMiB": 49.31311798095703,
+      "usedMiB": 8.788436889648438,
+      "totalMiB": 13,
+      "embedderMiB": 1.5987167358398438,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1319.913841875,
+      "footprintMiB": 49.32874298095703,
+      "usedMiB": 9.417434692382812,
+      "totalMiB": 13,
+      "embedderMiB": 1.5987167358398438,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1324.9730885,
+      "footprintMiB": 49.35999298095703,
+      "usedMiB": 10.108081817626953,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.5987167358398438,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1330.028993708,
+      "footprintMiB": 49.37561798095703,
+      "usedMiB": 8.798851013183594,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.5987167358398438,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1335.076527667,
+      "footprintMiB": 49.37561798095703,
+      "usedMiB": 8.333755493164062,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.5987167358398438,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1340.1313119579997,
+      "footprintMiB": 49.37561798095703,
+      "usedMiB": 8.931350708007812,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.5987167358398438,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1345.189386583,
+      "footprintMiB": 49.40686798095703,
+      "usedMiB": 9.621997833251953,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.5987167358398438,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1350.242506667,
+      "footprintMiB": 49.40686798095703,
+      "usedMiB": 8.344169616699219,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.5987167358398438,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1355.297292458,
+      "footprintMiB": 49.40686798095703,
+      "usedMiB": 8.941764831542969,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.5987167358398438,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1360.354545042,
+      "footprintMiB": 49.42249298095703,
+      "usedMiB": 9.63241195678711,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.5987167358398438,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1365.409106625,
+      "footprintMiB": 49.42249298095703,
+      "usedMiB": 8.354583740234375,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.5987167358398438,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1370.463546042,
+      "footprintMiB": 49.43811798095703,
+      "usedMiB": 9.826560974121094,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.5987167358398438,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1375.5240050829998,
+      "footprintMiB": 49.43811798095703,
+      "usedMiB": 8.487567901611328,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.5987167358398438,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1380.5826631669997,
+      "footprintMiB": 49.45374298095703,
+      "usedMiB": 9.14632797241211,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.5987167358398438,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1385.6461064579998,
+      "footprintMiB": 49.51624298095703,
+      "usedMiB": 9.83697509765625,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.5987167358398438,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1390.702520792,
+      "footprintMiB": 49.51624298095703,
+      "usedMiB": 8.499671936035156,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.5987167358398438,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1395.758268583,
+      "footprintMiB": 49.54749298095703,
+      "usedMiB": 9.158458709716797,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.5987167358398438,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1400.8098330829998,
+      "footprintMiB": 49.54749298095703,
+      "usedMiB": 8.66024398803711,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.5987167358398438,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1405.877840542,
+      "footprintMiB": 49.54749298095703,
+      "usedMiB": 9.35089111328125,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.5987167358398438,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1410.9425816249998,
+      "footprintMiB": 49.54749298095703,
+      "usedMiB": 9.979888916015625,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.5987167358398438,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1416.0010117919999,
+      "footprintMiB": 49.57874298095703,
+      "usedMiB": 8.670658111572266,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.5987167358398438,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1421.056956708,
+      "footprintMiB": 49.57874298095703,
+      "usedMiB": 9.361305236816406,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.5987167358398438,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1426.1127680829998,
+      "footprintMiB": 49.57874298095703,
+      "usedMiB": 9.990303039550781,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.5987167358398438,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1431.175897417,
+      "footprintMiB": 49.59436798095703,
+      "usedMiB": 9.493804931640625,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.7216949462890625,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1436.2325933749999,
+      "footprintMiB": 49.60999298095703,
+      "usedMiB": 10.184452056884766,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.7216949462890625,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1441.290072542,
+      "footprintMiB": 49.60999298095703,
+      "usedMiB": 8.876937866210938,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.7216949462890625,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1446.3445801249998,
+      "footprintMiB": 49.62561798095703,
+      "usedMiB": 9.505935668945312,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.7216949462890625,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1451.4018395,
+      "footprintMiB": 49.62561798095703,
+      "usedMiB": 10.196582794189453,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.7216949462890625,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1456.4572409579998,
+      "footprintMiB": 49.62561798095703,
+      "usedMiB": 8.887351989746094,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.7216949462890625,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1461.5153575,
+      "footprintMiB": 49.65686798095703,
+      "usedMiB": 9.516349792480469,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.7216949462890625,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1466.576818708,
+      "footprintMiB": 49.65686798095703,
+      "usedMiB": 9.018135070800781,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.7216949462890625,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1471.632860708,
+      "footprintMiB": 49.65686798095703,
+      "usedMiB": 9.708782196044922,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.7216949462890625,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1476.686922833,
+      "footprintMiB": 49.65686798095703,
+      "usedMiB": 8.430953979492188,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.7216949462890625,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1481.7468622079998,
+      "footprintMiB": 49.67249298095703,
+      "usedMiB": 9.028549194335938,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.7216949462890625,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1486.806260333,
+      "footprintMiB": 49.68811798095703,
+      "usedMiB": 9.719196319580078,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.7216949462890625,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1491.8585292079997,
+      "footprintMiB": 49.68811798095703,
+      "usedMiB": 8.442741394042969,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.7216949462890625,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1496.9105608749999,
+      "footprintMiB": 49.70374298095703,
+      "usedMiB": 9.913345336914062,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.7216949462890625,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1501.965278708,
+      "footprintMiB": 49.70374298095703,
+      "usedMiB": 8.574325561523438,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.7216949462890625,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1507.038818542,
+      "footprintMiB": 49.71936798095703,
+      "usedMiB": 9.233112335205078,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.7216949462890625,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1512.09890275,
+      "footprintMiB": 49.73499298095703,
+      "usedMiB": 9.923759460449219,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.7216949462890625,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1517.156128167,
+      "footprintMiB": 49.73499298095703,
+      "usedMiB": 8.584739685058594,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.7216949462890625,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1522.216557333,
+      "footprintMiB": 49.73499298095703,
+      "usedMiB": 9.243526458740234,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.7216949462890625,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1527.2736459999999,
+      "footprintMiB": 49.75061798095703,
+      "usedMiB": 8.747028350830078,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.7216949462890625,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1532.3265055419997,
+      "footprintMiB": 49.76624298095703,
+      "usedMiB": 9.437675476074219,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.7216949462890625,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1537.380364875,
+      "footprintMiB": 49.76624298095703,
+      "usedMiB": 10.066673278808594,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.7216949462890625,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1542.4338801249999,
+      "footprintMiB": 49.76624298095703,
+      "usedMiB": 8.757442474365234,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.7216949462890625,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1547.4922493749998,
+      "footprintMiB": 49.78186798095703,
+      "usedMiB": 9.449462890625,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.7216949462890625,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1552.558559458,
+      "footprintMiB": 49.78186798095703,
+      "usedMiB": 10.078804016113281,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.7216949462890625,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1557.609374125,
+      "footprintMiB": 49.79749298095703,
+      "usedMiB": 9.580589294433594,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.7216949462890625,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1562.6567632499998,
+      "footprintMiB": 49.79749298095703,
+      "usedMiB": 10.271236419677734,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.7216949462890625,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1567.7130661249998,
+      "footprintMiB": 49.81311798095703,
+      "usedMiB": 8.962005615234375,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.8446731567382812,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1572.7725906669998,
+      "footprintMiB": 49.81311798095703,
+      "usedMiB": 9.59100341796875,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.8446731567382812,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1577.8263716249999,
+      "footprintMiB": 49.82874298095703,
+      "usedMiB": 10.28165054321289,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.8446731567382812,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1582.8842592499998,
+      "footprintMiB": 49.84436798095703,
+      "usedMiB": 8.972419738769531,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.8446731567382812,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1587.9423240419999,
+      "footprintMiB": 49.84436798095703,
+      "usedMiB": 10.03860855102539,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.8446731567382812,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1592.9945772499998,
+      "footprintMiB": 41.28186798095703,
+      "usedMiB": 9.10491943359375,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.8446731567382812,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1598.0511314579999,
+      "footprintMiB": 41.29749298095703,
+      "usedMiB": 9.796939849853516,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.8446731567382812,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1603.103047375,
+      "footprintMiB": 41.31311798095703,
+      "usedMiB": 8.519111633300781,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.8446731567382812,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1608.155044292,
+      "footprintMiB": 41.31311798095703,
+      "usedMiB": 9.802509307861328,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.8446731567382812,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1613.256665042,
+      "footprintMiB": 41.32874298095703,
+      "usedMiB": 9.057655334472656,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.8446731567382812,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1618.309918042,
+      "footprintMiB": 35.68811798095703,
+      "usedMiB": 9.746673583984375,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.8446731567382812,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1623.3559243329998,
+      "footprintMiB": 35.68811798095703,
+      "usedMiB": 9.125747680664062,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.8446731567382812,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1628.40924575,
+      "footprintMiB": 35.68811798095703,
+      "usedMiB": 9.816394805908203,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.8446731567382812,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1633.472549167,
+      "footprintMiB": 35.73499298095703,
+      "usedMiB": 8.538566589355469,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.8446731567382812,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1638.532012042,
+      "footprintMiB": 35.73499298095703,
+      "usedMiB": 9.136161804199219,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.8446731567382812,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1643.591153917,
+      "footprintMiB": 35.75061798095703,
+      "usedMiB": 9.889842987060547,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.8446731567382812,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1648.6922561669999,
+      "footprintMiB": 35.79749298095703,
+      "usedMiB": 9.330310821533203,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.8446731567382812,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1653.7594818329999,
+      "footprintMiB": 35.79749298095703,
+      "usedMiB": 10.021644592285156,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.8446731567382812,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1658.811611958,
+      "footprintMiB": 35.79749298095703,
+      "usedMiB": 8.68265151977539,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.8446731567382812,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1663.869856583,
+      "footprintMiB": 35.79749298095703,
+      "usedMiB": 9.341411590576172,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.8446731567382812,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1668.927632583,
+      "footprintMiB": 35.92249298095703,
+      "usedMiB": 10.032058715820312,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.8446731567382812,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1673.979950917,
+      "footprintMiB": 35.92249298095703,
+      "usedMiB": 9.534873962402344,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.8446731567382812,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1679.041679083,
+      "footprintMiB": 35.92249298095703,
+      "usedMiB": 10.163871765136719,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.8446731567382812,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1684.1031377919999,
+      "footprintMiB": 35.93811798095703,
+      "usedMiB": 8.85464096069336,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.8446731567382812,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1689.1813473329998,
+      "footprintMiB": 35.93811798095703,
+      "usedMiB": 9.5452880859375,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.8446731567382812,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1694.2371054999999,
+      "footprintMiB": 35.93811798095703,
+      "usedMiB": 10.175140380859375,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.8446731567382812,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1699.293721,
+      "footprintMiB": 35.95374298095703,
+      "usedMiB": 8.866085052490234,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.9676513671875,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1704.3521953749998,
+      "footprintMiB": 35.95374298095703,
+      "usedMiB": 10.369121551513672,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.9676513671875,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1709.406227667,
+      "footprintMiB": 35.96936798095703,
+      "usedMiB": 9.059890747070312,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.9676513671875,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1714.4925374999998,
+      "footprintMiB": 35.98499298095703,
+      "usedMiB": 9.688201904296875,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.9676513671875,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1719.556299417,
+      "footprintMiB": 36.70374298095703,
+      "usedMiB": 10.378849029541016,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.9676513671875,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1724.6135810419999,
+      "footprintMiB": 36.78186798095703,
+      "usedMiB": 9.069618225097656,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.9676513671875,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1729.670476208,
+      "footprintMiB": 36.79749298095703,
+      "usedMiB": 9.698616027832031,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.9676513671875,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1734.7288467919998,
+      "footprintMiB": 36.81311798095703,
+      "usedMiB": 9.202117919921875,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.9676513671875,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1739.780453833,
+      "footprintMiB": 34.73499298095703,
+      "usedMiB": 9.892765045166016,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.9676513671875,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1744.835040042,
+      "footprintMiB": 34.73499298095703,
+      "usedMiB": 8.615280151367188,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.9676513671875,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1749.889708583,
+      "footprintMiB": 34.75061798095703,
+      "usedMiB": 9.21356201171875,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.9676513671875,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1754.9834648749998,
+      "footprintMiB": 34.75061798095703,
+      "usedMiB": 9.90420913696289,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.9676513671875,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1760.0465219999999,
+      "footprintMiB": 34.76624298095703,
+      "usedMiB": 8.627067565917969,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.9676513671875,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1765.105364208,
+      "footprintMiB": 34.76624298095703,
+      "usedMiB": 9.224662780761719,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.9676513671875,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1770.1536454999998,
+      "footprintMiB": 34.78186798095703,
+      "usedMiB": 8.758308410644531,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.9676513671875,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1775.20978425,
+      "footprintMiB": 34.78186798095703,
+      "usedMiB": 9.417095184326172,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.9676513671875,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1780.264088125,
+      "footprintMiB": 34.81311798095703,
+      "usedMiB": 10.107742309570312,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.9676513671875,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1785.3246096249998,
+      "footprintMiB": 34.89124298095703,
+      "usedMiB": 8.768722534179688,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.9676513671875,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1790.377047333,
+      "footprintMiB": 34.89124298095703,
+      "usedMiB": 9.427509307861328,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.9676513671875,
+      "backingMiB": 0
+    },
+    {
+      "seconds": 1795.4274257499999,
+      "footprintMiB": 34.95374298095703,
+      "usedMiB": 10.118156433105469,
+      "totalMiB": 13.5,
+      "embedderMiB": 1.9676513671875,
+      "backingMiB": 0
+    }
+  ],
+  "interpretation": "Heap decreases demonstrate reclamation without forced GC. Correlation does not attribute every native allocation. V8 totalSize is heap capacity, not physical memory; footprint minus usedSize is not a native-live-byte counter. No generic DOM GC or universal memory bound is established."
+}

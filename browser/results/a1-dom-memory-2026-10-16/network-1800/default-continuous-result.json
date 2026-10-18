@@ -1,0 +1,27 @@
+{
+  "config": {
+    "name": "default-continuous",
+    "capture": "default",
+    "reloadMs": 0
+  },
+  "status": "FAIL",
+  "errors": [
+    {
+      "message": "DURATION_OVERRUN"
+    },
+    {
+      "message": "OBSERVATION_GAP"
+    }
+  ],
+  "workerPid": 49751,
+  "seconds": 2725.8384087080003,
+  "leakedWorkerPids": [],
+  "checks": 3410,
+  "workerFootprint": {
+    "firstWindowMedianBytes": 36192904,
+    "lastWindowMedianBytes": 46219912,
+    "lastBytes": 46219912,
+    "maxBytes": 50479752
+  },
+  "workerCpuTimeWeightedPercent": 0.8238805341783341
+}

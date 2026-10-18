@@ -1,0 +1,8 @@
+TEST_FILTER="Local:" zig build -Dversion=1.1.0-agent-a1-memory4+44e378d test -freference-trace
+[0K
+finalized wrapper arena growth: 0 bytes / 10000 wrappers
+[32m.[0m[32m
+1 of 1 test passed[0m
+
+Slowest 1 test: 
+  4473.92ms	Local: finalized wrappers have bounded native identity storage

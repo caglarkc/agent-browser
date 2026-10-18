@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "upstreamCommit": "44e378d6113d40a6ef1e66ff8b27e1da34ef1647",
+  "archiveSha256": "cc2cfafcc8b9e39c738b10c6a701b8df54f978581f979f2e4ff157effaf15f0a",
+  "patchSha256": "a6655e03a2b9ce6d59660b0e5d7cfd9e8fbfcddbc87434a214f9f6641e78a4ec",
+  "sourceTreeSha256": "e2349e975084a09532cc503497ff8058128bfb18f2b5265faa51ae7a4fc22702",
+  "binarySha256": "5e2ba36fd099545d0b62f7207d534b75e8583a75147a14707f596f0fca29b7a1",
+  "buildMode": "ReleaseFast",
+  "snapshot": true,
+  "version": "1.1.0-agent-a1-memory2+44e378d",
+  "zig": "0.17.0",
+  "rust": "rustc 1.99.0 (b940084d7 2026-09-28)",
+  "platform": "darwin",
+  "arch": "arm64",
+  "builtAt": "2026-10-16T19:39:04.397Z"
+}

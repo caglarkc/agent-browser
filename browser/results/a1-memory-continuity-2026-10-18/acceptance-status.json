@@ -1,0 +1,12 @@
+{
+  "status": "FAIL",
+  "producerStatus": "PASS",
+  "recordedAt": "2026-10-18T10:22:01.385518+00:00",
+  "first30MedianMiB": 34.26624298095703,
+  "last30MedianMiB": 49.50061798095703,
+  "previous120MedianMiB": 31.32874298095703,
+  "last120MedianMiB": 48.57874298095703,
+  "lastMinusPrevious120MiB": 17.25,
+  "postWarmupSlopeMiBPerMinute": 0.045105875693501156,
+  "reason": "Window growth >12 MiB and late-window growth >2 MiB. Continuous producer PASS is NOT memory acceptance. Thresholds unchanged. Native fetched-body GC retention will be tested independently."
+}

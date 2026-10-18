@@ -1,0 +1,12 @@
+{
+  "status": "FAIL",
+  "producerStatus": "PASS",
+  "recordedAt": "2026-10-18T11:24:50.153825+00:00",
+  "reason": "Post-warmup memory slope exceeds unchanged 0.1 MiB/min gate. Four scoped ownership regressions pass but whole-process issue remains open.",
+  "postWarmupSlopeMiBPerMinute": 0.7034932354992773,
+  "first30MedianMiB": 29.46936798095703,
+  "last30MedianMiB": 34.89124298095703,
+  "peakMiB": 49.84436798095703,
+  "sampleGapMaxMs": 1595.1546249999665,
+  "additionalObservation": "native-vm-probe.json records read-only late VM-region snapshot; slope exceeded gate before it. No native GC/reload/debugger."
+}

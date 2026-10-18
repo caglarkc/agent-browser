@@ -1,0 +1,319 @@
+{
+  "recordedAt": "2026-10-16T20:05:40.706060+00:00",
+  "groups": [
+    {
+      "name": "node",
+      "filter": "Node:",
+      "exitCode": 0,
+      "passed": 22,
+      "total": 22,
+      "logFile": "native-node.txt",
+      "logSha256": "a92b1bc0946dbce2782c1bb30e7bfc2fa18d1806738b6d671b21bf5407df6f5f"
+    },
+    {
+      "name": "webapi-node",
+      "filter": "WebApi: Node",
+      "exitCode": 0,
+      "passed": 2,
+      "total": 2,
+      "logFile": "native-webapi-node.txt",
+      "logSha256": "6bd5c780ea7278434ece54ea322ead621821fdbcb0b73eccbe8f9a46247a549a"
+    },
+    {
+      "name": "registry",
+      "filter": "NodeRegistry:",
+      "exitCode": 0,
+      "passed": 4,
+      "total": 4,
+      "logFile": "native-registry.txt",
+      "logSha256": "88e09aae9ddc45470b4a86d9196aaaf614b40b0c1f54c1789fcc09829d1dce9c"
+    },
+    {
+      "name": "cdp",
+      "filter": "cdp",
+      "exitCode": 0,
+      "passed": 267,
+      "total": 267,
+      "logFile": "native-cdp.txt",
+      "logSha256": "12f691a40ebec4213673e7074ad4a8416974410690b1ff96c29a17d4482f68aa"
+    },
+    {
+      "name": "session",
+      "filter": "Session:",
+      "exitCode": 0,
+      "passed": 4,
+      "total": 4,
+      "logFile": "native-session.txt",
+      "logSha256": "ae997169f9cf0276c84785d29f7b9416ef0f15210a303a54f3512d002a2a6e4a"
+    },
+    {
+      "name": "frame",
+      "filter": "Frame:",
+      "exitCode": 0,
+      "passed": 22,
+      "total": 22,
+      "logFile": "native-frame.txt",
+      "logSha256": "a7d4b58ad9d0007df666b285c39d258eebdecb4c4e59960158b0bf45826a4fd2"
+    },
+    {
+      "name": "storage",
+      "filter": "WebApi: Storage",
+      "exitCode": 0,
+      "passed": 1,
+      "total": 1,
+      "logFile": "native-storage.txt",
+      "logSha256": "c29093f2273d8aac0153ffe1b87f11537310fdb12afb66d899230271a314ef1c"
+    },
+    {
+      "name": "fetch",
+      "filter": "WebApi: fetch",
+      "exitCode": 0,
+      "passed": 5,
+      "total": 5,
+      "logFile": "native-fetch.txt",
+      "logSha256": "efe07687fe67184499b6ecff2db08514e799fcf8e3a1a64c18c6ebe12dbb87e2"
+    },
+    {
+      "name": "cache",
+      "filter": "WebApi: Cache",
+      "exitCode": 0,
+      "passed": 3,
+      "total": 3,
+      "logFile": "native-cache.txt",
+      "logSha256": "0e83d1202a5923ae98a7e9578a5bc62ea78e441096925c7960b21af3fc1cd117"
+    },
+    {
+      "name": "cdata",
+      "filter": "WebApi: CData",
+      "exitCode": 0,
+      "passed": 2,
+      "total": 2,
+      "logFile": "native-cdata.txt",
+      "logSha256": "a9f37ed77207100f1d494208f47654cf1a97a53f2abdd0767c26e8a1e17454cc"
+    },
+    {
+      "name": "range",
+      "filter": "WebApi: Range",
+      "exitCode": 0,
+      "passed": 2,
+      "total": 2,
+      "logFile": "native-range.txt",
+      "logSha256": "fa1290bfc59f66ed8398c74cdee98ca418247f28137bc9caf58d02bc49ee7657"
+    },
+    {
+      "name": "staticrange",
+      "filter": "WebApi: StaticRange",
+      "exitCode": 0,
+      "passed": 1,
+      "total": 1,
+      "logFile": "native-staticrange.txt",
+      "logSha256": "0bb4dcdd3d31edb85503cb97f099dee2e07fe6a93e26930f743eb4d8fbe8c562"
+    },
+    {
+      "name": "observer",
+      "filter": "WebApi: MutationObserver",
+      "exitCode": 0,
+      "passed": 4,
+      "total": 4,
+      "logFile": "native-observer.txt",
+      "logSha256": "1830dce64fe9354f66c0b00c20d8a1b151b55d48689eec0cf1bfa19360de83bb"
+    },
+    {
+      "name": "xpath",
+      "filter": "WebApi: XPath",
+      "exitCode": 0,
+      "passed": 3,
+      "total": 3,
+      "logFile": "native-xpath.txt",
+      "logSha256": "9c131712809c2f33acc62d453e2c2d9432b54a6842ebe0adb95f9f033ff9a15a"
+    },
+    {
+      "name": "evaluator",
+      "filter": "Evaluator:",
+      "exitCode": 0,
+      "passed": 11,
+      "total": 11,
+      "logFile": "native-evaluator.txt",
+      "logSha256": "9bea741664c235a5d7de26a9ab0f212a42b60410d0d24d6b0061ef5c401f4741"
+    },
+    {
+      "name": "document",
+      "filter": "WebApi: Document",
+      "exitCode": 0,
+      "passed": 3,
+      "total": 3,
+      "logFile": "native-document.txt",
+      "logSha256": "76b756056e690a172212c8a56c731d3a816727aeb368114d9c2132204d0a20a3"
+    },
+    {
+      "name": "walker",
+      "filter": "TreeWalker:",
+      "exitCode": 0,
+      "passed": 1,
+      "total": 1,
+      "logFile": "native-walker.txt",
+      "logSha256": "bcef55c489e06c84715d77f9dae4850e4025fb1b016b50bcfc80deb9bea6f9ca"
+    },
+    {
+      "name": "childnodes",
+      "filter": "WebApi: RadioNodeList",
+      "exitCode": 0,
+      "passed": 1,
+      "total": 1,
+      "logFile": "native-childnodes.txt",
+      "logSha256": "5dc3732e0445f02e8d007bc4f257c8067a9927848ea38b16a3e581fe333a512d"
+    },
+    {
+      "name": "sanitizer",
+      "filter": "WebApi: Sanitizer",
+      "exitCode": 0,
+      "passed": 1,
+      "total": 1,
+      "logFile": "native-sanitizer.txt",
+      "logSha256": "44969218cbe1226e6362ccf32698a34ed47e59f4f092c39965bdd96e5fe1cee2"
+    },
+    {
+      "name": "headers",
+      "filter": "WebApi: Headers",
+      "exitCode": 0,
+      "passed": 1,
+      "total": 1,
+      "logFile": "native-headers.txt",
+      "logSha256": "26b49ea99a04b19e75a369e50d9223a97f0f7aae523812f04dec1a27271f7e67"
+    },
+    {
+      "name": "request",
+      "filter": "WebApi: Request",
+      "exitCode": 0,
+      "passed": 1,
+      "total": 1,
+      "logFile": "native-request.txt",
+      "logSha256": "c720fb64c379c2ee21c5b07af56abd8e298cc5a7acb1e5d1de7491be4cc8b4ee"
+    },
+    {
+      "name": "response",
+      "filter": "Response:",
+      "exitCode": 0,
+      "passed": 2,
+      "total": 2,
+      "logFile": "native-response.txt",
+      "logSha256": "238a488f5ad99665fc15bcd7b7b149ac98dac05b5b8076d29e0ae78ed1ed447a"
+    },
+    {
+      "name": "webapi-response",
+      "filter": "WebApi: Response",
+      "exitCode": 0,
+      "passed": 1,
+      "total": 1,
+      "logFile": "native-webapi-response.txt",
+      "logSha256": "1d3153c67f03ee94a0b7f49357d6e6f1e25c4417e636b1a5031edd660648eeee"
+    },
+    {
+      "name": "xhr",
+      "filter": "WebApi: XHR",
+      "exitCode": 0,
+      "passed": 3,
+      "total": 3,
+      "logFile": "native-xhr.txt",
+      "logSha256": "400c403c1a2f64c2c1dd0b1fbe4f0a09614dbd68844b6cbf78bb4253f759426d"
+    },
+    {
+      "name": "identity",
+      "filter": "Local:",
+      "exitCode": 0,
+      "passed": 1,
+      "total": 1,
+      "logFile": "native-identity.txt",
+      "logSha256": "6216c0288990f4da4434aa06f05802b886233e975e275a522fdd3ae0d37d3541"
+    },
+    {
+      "name": "env",
+      "filter": "Env:",
+      "exitCode": 0,
+      "passed": 8,
+      "total": 8,
+      "logFile": "native-env.txt",
+      "logSha256": "60beeb75c05790b95d6229803053180b242d82513c2541cc4cdd0a13c07812bd"
+    }
+  ],
+  "source": {
+    "schemaVersion": 1,
+    "upstream": "https://github.com/lightpanda-io/browser",
+    "commit": "44e378d6113d40a6ef1e66ff8b27e1da34ef1647",
+    "archiveSha256": "cc2cfafcc8b9e39c738b10c6a701b8df54f978581f979f2e4ff157effaf15f0a",
+    "patchSha256": "3920fc739a0776906340f044106e38210bb8d923e3092d1025f2a602382cbb24",
+    "patchedSourceHashes": {
+      "src/App.zig": "9a6ec53c3b94cb8ac9a192aa0c0212622cdc5d66c2db8f16bf62d5d349d8f110",
+      "src/NodeRegistry.zig": "109f196a9a01661a79d28ef165de405d527249dd8b1ddf05fcfbbc04e019500b",
+      "src/Notification.zig": "64267c1b5bb418a8234b8820e44ec560500590d555cdc2736f348c3fda63139a",
+      "src/browser/Browser.zig": "d0c127caf83a734da9f4495243df32c22003ba7d572b39a5885e80169532b573",
+      "src/browser/Frame.zig": "9e595c51dd103785ccf199b01df1dcf0044b2e60663d6cb7619fc5a3dfb3286e",
+      "src/browser/Page.zig": "3c8e2385547e093ac0c47f93ad40b39a1ba93d75c55ad3ae0ea12271dfcb4154",
+      "src/browser/Session.zig": "9c081ca48baf18eca8a047e5e26113807cea740040765ed665cebaf414f5fa7d",
+      "src/browser/js/Local.zig": "3090fb3e6afc76dc0133dfc120e927b9d48baf1b9c10db2c81c49616bb547b51",
+      "src/browser/js/js.zig": "54215d47371171ec7b1ff94d4943bd0d7f672526499baa774896bf592b4d72c1",
+      "src/browser/parser/Parser.zig": "47b2538d89757ff6df65bc53f5fb0d3b20adeb7bf0479ed5fe0f3b6accb15354",
+      "src/browser/webapi/CData.zig": "44e606359f65532f1177cdbba358f499ebacc8184d473c3f06f2f92bb5aad1ee",
+      "src/browser/webapi/Console.zig": "141363d7221a55abc289a24ca209c928426a68f321ffd599a5a3a3e2bb64a099",
+      "src/browser/webapi/DOMNodeIterator.zig": "ef7173b4aa1baa75fa5d6b89e41a6db90b2108c0840a88d6f1a82687e39c1fcb",
+      "src/browser/webapi/DOMTreeWalker.zig": "613abab6b77285a094851a55b707ac225330c0d80a76f43f46a84770ab69b6ef",
+      "src/browser/webapi/History.zig": "da435f24a326db087c4e028fa4a2411aa93aa26eca346d19b7c1af12376b2fab",
+      "src/browser/webapi/MutationObserver.zig": "b8d6112e0666f1cd648fac4f40c45423ae6c15011ba26620e81705c548bc3554",
+      "src/browser/webapi/Node.zig": "91ef255951c60ff16a7f8834c1c9e4529e97c95d3a333bc6d7c8fd45a306f30a",
+      "src/browser/webapi/Range.zig": "5575ed3d21698703b4941a3ff73a0c9f04343a13d160fac1ad487475fa5c2306",
+      "src/browser/webapi/Sanitizer.zig": "411a988557b315dba5e5227e29975d05d8539a56367be597469531118bb3d5cb",
+      "src/browser/webapi/StaticRange.zig": "64341c1df2be27b3357990504fa66e910ccfc18630f5742c0e6890dd41bf866f",
+      "src/browser/webapi/Window.zig": "fdd407d4a88003dc31e70b264ccf2c7443daaf8900948c36e06db4d1013e2569",
+      "src/browser/webapi/XPathExpression.zig": "a15c7840686d4c72c6f9cdccd6a12439d00e1df02634c69e92629298bc0bf1ae",
+      "src/browser/webapi/XPathResult.zig": "940024ada2f278e56ae5979030e8292ed37c489d58d16e2ead5d28da0ae1fc86",
+      "src/browser/webapi/cache/Cache.zig": "c4ca7fc12eda56c12fd3fd822536e09e38c0c79e8bb9b106e478c3d2087aaa51",
+      "src/browser/webapi/navigation/NavigationHistoryEntry.zig": "9355fc846a704d287153ad58923f83459fb1bd1f6d78aa3d1670d267f6322ba0",
+      "src/browser/webapi/net/Fetch.zig": "1df16229dfd83e2df5f10cd4df84ecbe81d856905918b2c4cccf93a673ffb5a4",
+      "src/browser/webapi/net/Headers.zig": "fd7251c6c3139dbbd0f78284159eb3d26350b832ffc5f75c7404057c1b0b11c0",
+      "src/browser/webapi/net/Request.zig": "1b8e139abbdcba3777227f4f4566c39994f58bd514fafe895fa1a680607b9c23",
+      "src/browser/webapi/net/Response.zig": "a586f232dee13e68439b0ad66eb01f51b2e2121228d274d54d1b3f1019768735",
+      "src/browser/webapi/net/XMLHttpRequest.zig": "3c771f61dade2860e3bc63d6bb50bb2a68210f6b706034976d0a8713f27e7203",
+      "src/browser/xpath/Evaluator.zig": "85f35006937b47e669f28f4de7bac2cce25fe659c004d9e6708d8a1c76fb7926",
+      "src/server/Driver.zig": "a946f62cc6ed03e04c557870494831d10e55668c74675c700ef75ec588f802d8",
+      "src/server/bidi/browsing_context.zig": "d989e86c8d83798e57f4c9cd1fd42d9dbd09fd9075f233c179239011c9f930a1",
+      "src/server/cdp/CDP.zig": "09c7cc3c511eaf316c33262b2e2d0fed1cd1d2848948780de53a8d043ec584bf",
+      "src/server/cdp/domains/browser.zig": "43424d0eef122f68e528657ac006d5df5ef6740c2a73035931df986b7d37032a",
+      "src/server/cdp/domains/network.zig": "b66321c4fb5f1836c03a5b0391eccc80bb05b493fae7fc3bf5573b2d364d0860",
+      "src/server/cdp/domains/page.zig": "6de881430c7439f1e50d8c37c807e588f4a7ed9669e6cb973446cc51d346dce0",
+      "src/server/cdp/domains/target.zig": "96748697a6e03e7337ae47dcc8e87bccf17e19c75dc6181c9e71e64bf4731075"
+    },
+    "zigVersion": "0.17.0",
+    "rustVersion": "1.99.0",
+    "version": "1.1.0-agent-a1-memory3+44e378d",
+    "license": "AGPL-3.0-or-later",
+    "prebuiltV8": {
+      "darwin-arm64": {
+        "path": ".lp-cache/prebuilt-v8/v0.5.9/libc_v8_15.5.35.13_macos_aarch64.a",
+        "sha256": "dc14027e53df891399522f6089296acfdf37207afaca1e49dd05c446d3fc475f"
+      }
+    },
+    "sourceTreeSha256": "7a71762578719107c5061577f44c64dde2df1f048bf5ecf73568f4e74962dd26",
+    "sourceFileCount": 1262
+  },
+  "buildMode": "Debug",
+  "passed": 376,
+  "total": 376,
+  "commandTemplate": "make test F=<filter> ZIGFLAGS=-Dversion=1.1.0-agent-a1-memory3+44e378d",
+  "note": "Native runner counts by positive nonempty filter. Three failing baseline allocation regressions and earlier incomplete iterations retained. Forced V8 GC only in wrapper ownership unit test, never in the resource interval.",
+  "releaseBuild": {
+    "schemaVersion": 1,
+    "upstreamCommit": "44e378d6113d40a6ef1e66ff8b27e1da34ef1647",
+    "archiveSha256": "cc2cfafcc8b9e39c738b10c6a701b8df54f978581f979f2e4ff157effaf15f0a",
+    "patchSha256": "3920fc739a0776906340f044106e38210bb8d923e3092d1025f2a602382cbb24",
+    "sourceTreeSha256": "7a71762578719107c5061577f44c64dde2df1f048bf5ecf73568f4e74962dd26",
+    "binarySha256": "9126db56dfc17a531918546a7e991f1017adaa6bdca674cb11ea936cbf8acd59",
+    "buildMode": "ReleaseFast",
+    "snapshot": true,
+    "version": "1.1.0-agent-a1-memory3+44e378d",
+    "zig": "0.17.0",
+    "rust": "rustc 1.99.0 (b940084d7 2026-09-28)",
+    "platform": "darwin",
+    "arch": "arm64",
+    "builtAt": "2026-10-16T20:14:15.678Z"
+  }
+}

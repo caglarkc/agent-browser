@@ -2,5 +2,19 @@
 *.patch -whitespace
 # Preserve native test/build output verbatim, including terminal spacing.
 browser/results/*/native/*.txt -whitespace
+# The same raw logs retained for earlier iterations within one investigation.
+browser/results/*/iterations/*/native/*.txt -whitespace
 # Matplotlib emits spaced multiline path coordinates in generated SVG files.
 browser/results/*/*.svg -whitespace
+
+# Verbatim final native recorder logs (including compiler/test color output).
+browser/results/*/native-final/*.txt -whitespace
+browser/results/*/iterations/*/native-final/*.txt -whitespace
+browser/results/*/iterations/*/interrupted-build.txt -whitespace
+# Exact macOS power-event excerpts retain original trailing spaces.
+browser/results/*/previous-sleep-evidence.txt -whitespace
+# Numeric OS inspection tables are preserved byte-for-byte.
+browser/results/*/native-vm-*.txt -whitespace
+browser/results/*/driver-*/*summary*.txt -whitespace
+# Failed assertion TAP spacing is diagnostic evidence, not source formatting.
+browser/results/*/integration-final/*.tap -whitespace

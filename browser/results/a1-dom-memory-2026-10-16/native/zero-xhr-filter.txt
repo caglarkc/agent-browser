@@ -1,0 +1,3 @@
+TEST_FILTER="WebApi: XMLHttpRequest" zig build -Dversion=1.1.0-agent-a1-memory3+44e378d test -freference-trace
+[0K[31m
+0 of 0 tests passed[0m

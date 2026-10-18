@@ -1,0 +1,25 @@
+[
+  {
+    "config": {
+      "name": "default-continuous",
+      "capture": "default",
+      "reloadMs": 0
+    },
+    "status": "FAIL",
+    "errors": [
+      {
+        "message": "INTERRUPTED"
+      }
+    ],
+    "workerPid": 26734,
+    "leakedWorkerPids": [],
+    "checks": 1540,
+    "workerFootprint": {
+      "firstWindowMedianBytes": 34292384,
+      "lastWindowMedianBytes": 45925048,
+      "lastBytes": 46678712,
+      "maxBytes": 48366264
+    },
+    "workerCpuTimeWeightedPercent": 1.46955950713423
+  }
+]

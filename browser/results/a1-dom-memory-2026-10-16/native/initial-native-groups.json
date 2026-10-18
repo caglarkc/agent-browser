@@ -1,0 +1,140 @@
+{
+  "recordedAt": "2026-10-16T19:26:11.068001+00:00",
+  "groups": [
+    {
+      "name": "node",
+      "filter": "Node:",
+      "exitCode": 0,
+      "passed": 22,
+      "total": 22,
+      "logFile": "native-node.txt",
+      "logSha256": "6e7e30f1071ea659d9f3415dacac4353f5fb76d12ad572cd1b4afddaf7904c6a"
+    },
+    {
+      "name": "webapi-node",
+      "filter": "WebApi: Node",
+      "exitCode": 0,
+      "passed": 2,
+      "total": 2,
+      "logFile": "native-webapi-node.txt",
+      "logSha256": "ab1a3e90e0bafd472c5aba0502329c8ec31e61c9f587e14688adb6421eeaf277"
+    },
+    {
+      "name": "registry",
+      "filter": "NodeRegistry:",
+      "exitCode": 0,
+      "passed": 4,
+      "total": 4,
+      "logFile": "native-registry.txt",
+      "logSha256": "7fd7c509b9bf3a801430ac33e22e520cd0013b140a9f32b2dba696766e5cc871"
+    },
+    {
+      "name": "cdp",
+      "filter": "cdp",
+      "exitCode": 0,
+      "passed": 267,
+      "total": 267,
+      "logFile": "native-cdp.txt",
+      "logSha256": "b20f56045a6451ff7dae302661c8cb3b60f971a0dd6d54f1ba0745842247a8d1"
+    },
+    {
+      "name": "session",
+      "filter": "Session:",
+      "exitCode": 0,
+      "passed": 4,
+      "total": 4,
+      "logFile": "native-session.txt",
+      "logSha256": "87b99af3e6f0a2aa231c94ad979c23b28588ee14c892291c48461d420f95f313"
+    },
+    {
+      "name": "frame",
+      "filter": "Frame:",
+      "exitCode": 0,
+      "passed": 22,
+      "total": 22,
+      "logFile": "native-frame.txt",
+      "logSha256": "8168cadbe617822f107585f12c1afafe0e0112d79dcec0ef7a318a9b6d043876"
+    },
+    {
+      "name": "storage",
+      "filter": "WebApi: Storage",
+      "exitCode": 0,
+      "passed": 1,
+      "total": 1,
+      "logFile": "native-storage.txt",
+      "logSha256": "75a1b7b2d5bfa6c8f6bf767a03633da4c3c7f248e8435bcd8266a436d6b4a325"
+    },
+    {
+      "name": "fetch",
+      "filter": "WebApi: fetch",
+      "exitCode": 0,
+      "passed": 5,
+      "total": 5,
+      "logFile": "native-fetch.txt",
+      "logSha256": "0037a3b9896f01117466bc33379058cb329a0de4696e0d0bd47fb606a861ef6d"
+    },
+    {
+      "name": "cache",
+      "filter": "WebApi: Cache",
+      "exitCode": 0,
+      "passed": 3,
+      "total": 3,
+      "logFile": "native-cache.txt",
+      "logSha256": "c6c61495f05165c092bd00dd163e21a10314d6d4c377ebc93c2e1234e7fd5956"
+    },
+    {
+      "name": "cdata",
+      "filter": "WebApi: CData",
+      "exitCode": 0,
+      "passed": 2,
+      "total": 2,
+      "logFile": "native-cdata.txt",
+      "logSha256": "33c65176662a2600b734c5fdc5e7d7d9d614ecf4c8408ae4fb177f4a8037d049"
+    },
+    {
+      "name": "range",
+      "filter": "WebApi: Range",
+      "exitCode": 0,
+      "passed": 2,
+      "total": 2,
+      "logFile": "native-range.txt",
+      "logSha256": "b5dc8c425e207f6160e818d16226b5befec1351875d7e99f517162bc4592a429"
+    },
+    {
+      "name": "staticrange",
+      "filter": "WebApi: StaticRange",
+      "exitCode": 0,
+      "passed": 1,
+      "total": 1,
+      "logFile": "native-staticrange.txt",
+      "logSha256": "78c792d80ea970b20c599a9d6a658920d45de59b518e4813bd06efdafd38d23f"
+    },
+    {
+      "name": "observer",
+      "filter": "WebApi: MutationObserver",
+      "exitCode": 0,
+      "passed": 4,
+      "total": 4,
+      "logFile": "native-observer.txt",
+      "logSha256": "8d57adb505870e1a660f0b392ef2b59b0d6690ba50d7463f9a4c093cc141d88b"
+    },
+    {
+      "name": "xpath",
+      "filter": "WebApi: XPath",
+      "exitCode": 0,
+      "passed": 3,
+      "total": 3,
+      "logFile": "native-xpath.txt",
+      "logSha256": "5cb3ecc05835e6c8b34d42b13c04bc3ac26a3af60715b6310c09ff625e60396f"
+    },
+    {
+      "name": "evaluator",
+      "filter": "Evaluator:",
+      "exitCode": 2,
+      "passed": null,
+      "total": null,
+      "logFile": "native-evaluator.txt",
+      "logSha256": "780be3b23b9556cb18442fddae47763659668a7755655cef309be452265fc3c5"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+TEST_FILTER="WebApi: Document" zig build -Dversion=1.1.0-agent-a1-memory2+44e378d test -freference-trace
+[0K[32m.[0m[32m.[0m[32m.[0m[32m
+3 of 3 tests passed[0m
+
+Slowest 3 tests: 
+  1480.66ms	WebApi: Document
+  12.74ms	WebApi: DocumentFragment
+  11.45ms	WebApi: Document.evaluate

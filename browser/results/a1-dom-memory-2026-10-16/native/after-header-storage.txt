@@ -1,0 +1,10 @@
+TEST_FILTER="private fetch headers" zig build -Dversion=1.1.0-agent-a1-memory3+44e378d test -freference-trace
+Using prebuilt V8: .lp-cache/prebuilt-v8/v0.5.9/libc_v8_15.5.35.13_macos_aarch64.a
+Lightpanda 1.1.0-agent-a1-memory3+44e378d
+[0K
+private response headers arena growth: 0 bytes / 5000 responses
+[32m.[0m[32m
+1 of 1 test passed[0m
+
+Slowest 1 test: 
+  36.37ms	Response: private fetch headers have bounded native storage

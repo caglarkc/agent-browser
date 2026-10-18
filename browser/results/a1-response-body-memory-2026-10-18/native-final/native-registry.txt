@@ -1,0 +1,9 @@
+TEST_FILTER="NodeRegistry:" zig build -Dversion=1.1.0-agent-a1-memory4+44e378d test -freference-trace
+[0K[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m
+4 of 4 tests passed[0m
+
+Slowest 4 tests: 
+  16.36ms	NodeRegistry: exported recyclable text retains native identity
+  6.54ms	NodeRegistry: register
+  5.62ms	NodeRegistry: resetFrame
+  3.73ms	NodeRegistry: reset never reuses an id

@@ -1,0 +1,11 @@
+{
+  "recordedAt": "2026-10-18T09:51:29.950615+00:00",
+  "priorRun": "../a1-dom-memory-2026-10-16/network-1800",
+  "classification": "INVALID_CONTINUITY_CLAMSHELL_SLEEP",
+  "gapMilliseconds": 1003389.4912500002,
+  "gapStartUtc": "2026-10-16T20:43:27.810000+00:00",
+  "gapEndUtc": "2026-10-16T21:00:11.198000+00:00",
+  "sampleCount": 1723,
+  "sleepEvidence": "previous-sleep-evidence.txt",
+  "interpretation": "OS Clamshell Sleep overlaps 1003 s observation gap. Original FAIL retained; not an engine memory regression acceptance. caffeinate cannot guarantee against physical lid closure; new raw gaps remain strict rejection conditions."
+}

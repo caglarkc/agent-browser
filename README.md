@@ -161,3 +161,5 @@ Built by [Ali Çağlar Koçer](https://github.com/caglarkc).
 A1’in RAM, CPU, I/O, thread/FD ve dayanıklılık incelemesi: [geniş kaynak raporu](docs/A1_RESOURCE_RESULTS.md). Takip [Fetch/CDP bellek düzeltmesi](docs/A1_MEMORY_FIX.md) ile aynı 120 s ağ koşulunda native tepe 736,25 →46,09 MiB’a indi; 600 s reload’suz yükte tepe 51,56 MiB. Daha küçük footprint artışı ve uzun vadeli toplam RAM sınırı açık takip konusudur.
 
 Ürünün neden değiştiğini ve hangi sorunların nasıl ele alındığını izlemek için [geliştirme sorunları ve düzeltme geçmişi](docs/DEVELOPMENT_HISTORY.md): lab, mimari kararlar, native motor, ölçüm hataları, kanıtlar ve açık işler tek indekste tutulur.
+
+18 Ekim A1 bellek takibi: [ayrıntılı rapor](docs/A1_DOM_MEMORY_FIX.md) dört scoped sahiplik düzeltmesi, 377/377 native ve 50/50 release testini kaydeder. Son 1.800 s koşu kesintisizdir; 71.727 istek/3.560 kontrol/0 kalan worker, 49,84 MiB native tepe. Ancak +0,7035 MiB/dakika eğim kapısı FAIL; A1 fiziksel bellek takibi açık, A2/JEV başlatılmadı. Native arena/V8 ve sürücü heap ayrımı sürüyor; genel RAM tavanı veya A7 kapasite kabulü çıkarılmaz.

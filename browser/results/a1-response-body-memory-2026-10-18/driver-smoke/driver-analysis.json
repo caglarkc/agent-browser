@@ -1,0 +1,60 @@
+{
+  "status": "OBSERVATIONS_VALIDATED",
+  "analyzedAt": "2026-10-18T11:24:28.713Z",
+  "seconds": 6.001662832999999,
+  "observations": 2,
+  "binary": {
+    "sha256": "495da1ec3cb1fe739b2f70c761df2e875a937b958cac0404f2190b72bb9867f9"
+  },
+  "ranges": {
+    "rssMiB": {
+      "first": 144.140625,
+      "last": 148.671875,
+      "min": 144.140625,
+      "max": 148.671875
+    },
+    "heapUsedMiB": {
+      "first": 16.070716857910156,
+      "last": 16.216758728027344,
+      "min": 16.070716857910156,
+      "max": 16.216758728027344
+    },
+    "heapTotalMiB": {
+      "first": 24.890625,
+      "last": 28.78125,
+      "min": 24.890625,
+      "max": 28.78125
+    },
+    "externalMiB": {
+      "first": 4.0371809005737305,
+      "last": 4.00026798248291,
+      "min": 4.00026798248291,
+      "max": 4.0371809005737305
+    },
+    "arrayBuffersMiB": {
+      "first": 0.25385379791259766,
+      "last": 0.2169027328491211,
+      "min": 0.2169027328491211,
+      "max": 0.25385379791259766
+    }
+  },
+  "driverFootprintPeakMiB": 112.31849670410156,
+  "pendingRequests": {
+    "first": 0,
+    "last": 0,
+    "max": 0,
+    "fixtureMaximumPending": 20,
+    "exceedsFixtureMaximum": false
+  },
+  "spontaneousHeapDrops": [],
+  "postMeasuredNodeGc": {
+    "beforeHeapUsedMiB": 19.3311767578125,
+    "afterHeapUsedMiB": 13.562187194824219,
+    "reclaimedHeapMiB": 5.768989562988281,
+    "beforeFootprintMiB": 112.34974670410156,
+    "afterFootprintMiB": 112.50601959228516,
+    "beforePending": 0,
+    "afterPending": 0
+  },
+  "note": "Separate auxiliary observer; does not accept native memory gates. Node-only GC occurs after the last measured sample while browser stays live. A heap decrease identifies collectible garbage, not proof that every byte or possible leak is attributed. RSS/footprint and V8 capacity/used memory are distinct."
+}

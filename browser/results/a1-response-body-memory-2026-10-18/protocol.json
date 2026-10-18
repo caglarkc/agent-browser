@@ -1,0 +1,30 @@
+{
+  "recordedAt": "2026-10-18T10:46:54.029470+00:00",
+  "workload": "Unchanged resource-fixture: 10 native tabs; 64KiB response/250ms/tab; max 2 pending; no reload; default CDP capture. Compare memory1, not the original 736 MiB engine.",
+  "schedule": [
+    {
+      "directory": "network-1800",
+      "cases": [
+        "default-continuous"
+      ],
+      "seconds": 1800
+    }
+  ],
+  "gates": {
+    "sampleGapMaxMs": 3000,
+    "durationOverrunMaxSeconds": 5,
+    "workerPeakMaxMiB": 80,
+    "lastMinusFirst30SecondMedianMaxMiB": 12,
+    "longRunLastMinusPrevious120SecondMedianMaxMiB": 2,
+    "progressChecksAllPass": true,
+    "leftoverWorkerCount": 0,
+    "postWarmupSlopeMaxMiBPerMinute": 0.1
+  },
+  "scope": "Predeclared local synthetic regression gates; no hard RAM cap, statistical independence or A7 acceptance. CPU measured, not thresholded. Any rejected run retained in full, no after-the-fact gate relaxation.",
+  "slopeWarmupSeconds": 300,
+  "updatedBeforeMeasurementsAt": "2026-10-18T10:46:54.029470+00:00",
+  "observer": "Same fixture/probe/dependencies and exact prior memory/continuity gates. Runtime.getHeapUsage every 5 s. Only latest observations in live RAM; JSONL archive reconstructed after last sample and worker teardown. caffeinate -dims; no forced GC or reload. Driver observation changed, reported separately; single local repetition, not A7 capacity acceptance.",
+  "expectedEngineVersion": "1.1.0-agent-a1-memory4+44e378d",
+  "expectedBinarySha256": "495da1ec3cb1fe739b2f70c761df2e875a937b958cac0404f2190b72bb9867f9",
+  "priorProtocolSha256": "72b989598b8172eefa4cac482b3de15546eb3b737c5b60695346d04edcb842db"
+}

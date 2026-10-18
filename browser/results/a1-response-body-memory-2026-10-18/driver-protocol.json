@@ -1,0 +1,10 @@
+{
+  "recordedAt": "2026-10-18T11:26:44.854115+00:00",
+  "scope": "Auxiliary numeric attribution; not a native memory acceptance run",
+  "seconds": 600,
+  "workload": "Same unchanged 10-tab network fixture, no reload or native forced GC",
+  "observer": "Existing native /metrics enabled only by scoped diagnostic spawn override; numeric Node heap/event counters; post-last-sample Node-only GC while browser live; post-window vmmap summary",
+  "binarySha256": "495da1ec3cb1fe739b2f70c761df2e875a937b958cac0404f2190b72bb9867f9",
+  "priorSmoke": "driver-smoke/driver-analysis.json",
+  "statusPolicy": "Producer continuity PASS does not close failed 1800 s memory gates; all results and source snapshots retained."
+}

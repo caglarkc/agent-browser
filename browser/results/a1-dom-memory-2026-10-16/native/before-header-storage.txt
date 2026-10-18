@@ -1,0 +1,26 @@
+TEST_FILTER="private fetch headers" zig build -Dversion=1.1.0-agent-a1-memory2+44e378d test -freference-trace
+[0K
+private response headers arena growth: 2045226 bytes / 5000 responses
+[31m
+================================================================================
+"Response: private fetch headers have bounded native storage" - TestUnexpectedResult[0m
+[31m================================================================================[0m
+(empty stack trace)
+[31m.[0m[31m
+0 of 1 test passed[0m
+
+Slowest 1 test: 
+  63.59ms	Response: private fetch headers have bounded native storage
+[31m
+Failed Test Summary: [0m
+[31m- Response: private fetch headers have bounded native storage[0m
+test
++- run test failure
+error: process exited with code 1
+failed command: ./.zig-cache/o/d93886cc54c715113ca224dbad5968d7/test
+
+Build Summary: 62/64 steps succeeded (1 failed)
+test transitive failure
++- run test failure
+
+make: *** [test] Error 1

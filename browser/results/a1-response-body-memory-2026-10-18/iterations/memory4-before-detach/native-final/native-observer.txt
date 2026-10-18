@@ -1,0 +1,9 @@
+TEST_FILTER="WebApi: MutationObserver" zig build -Dversion=1.1.0-agent-a1-memory4+44e378d test -freference-trace
+[0K[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m
+4 of 4 tests passed[0m
+
+Slowest 4 tests: 
+  1052.73ms	WebApi: MutationObserver
+  3.29ms	WebApi: MutationObserver requested termination unwinds delivery
+  2.32ms	WebApi: MutationObserver terminate requested between observers releases records
+  2.28ms	WebApi: MutationObserver terminated page tears down

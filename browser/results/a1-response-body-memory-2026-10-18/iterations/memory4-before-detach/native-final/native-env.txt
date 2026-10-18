@@ -1,0 +1,10 @@
+TEST_FILTER="Env:" zig build -Dversion=1.1.0-agent-a1-memory4+44e378d test -freference-trace
+[0K[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m
+8 of 8 tests passed[0m
+
+Slowest 5 tests: 
+  6.61ms	Env: Worker context 
+  2.52ms	Env: heap limit termination logs the running script once
+  2.51ms	Env: a heap limit reached during teardown does not arm a termination
+  2.06ms	Env: watchdog termination logs the stalled script once
+  1.94ms	Env: canceling a termination drops its pending stall report

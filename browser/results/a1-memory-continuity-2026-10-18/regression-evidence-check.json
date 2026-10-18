@@ -1,0 +1,18 @@
+{
+  "verifiedAt": "2026-10-18T10:05:51.007497+00:00",
+  "native": {
+    "manifest": "results/a1-dom-memory-2026-10-16/native/manifest.json",
+    "sha256": "f542959be57dd0a4c653fe4dc5f8ddbfde846293aea7472212c906975382427d",
+    "nonemptyGroups": 26,
+    "passed": 376,
+    "total": 376
+  },
+  "release": {
+    "manifest": "results/a1-dom-memory-2026-10-16/integration/test-manifest.json",
+    "sha256": "905d693c428c881b00b9d4722dbba91f48f10a5607e6d4ac8fd9aaae74ba4195",
+    "passed": 35,
+    "total": 35
+  },
+  "binarySha256": "9126db56dfc17a531918546a7e991f1017adaa6bdca674cb11ea936cbf8acd59",
+  "note": "Native group logs and release test source hashes independently checked. These tests used the same binary/source pin; no native/product code changed during current soak."
+}

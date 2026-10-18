@@ -1,0 +1,520 @@
+[
+  {
+    "config": {
+      "name": "default-continuous",
+      "capture": "default",
+      "reloadMs": 0
+    },
+    "status": "PASS",
+    "errors": [],
+    "workerPid": 26266,
+    "seconds": 6.001662832999999,
+    "network": {
+      "requests": 239,
+      "responseBodyBytes": 15663104
+    },
+    "gcProbe": {
+      "status": "NOT_REQUESTED",
+      "note": "No native GC; no forced GC during measurement. Optional Node-only post-window probe recorded separately."
+    },
+    "driverPostMeasuredGc": {
+      "status": "RECORDED",
+      "targetPid": 26246,
+      "workerPid": 26266,
+      "startedAt": 1792322534417,
+      "lastMeasuredAt": 1792322534393,
+      "before": {
+        "at": 1792322534394,
+        "memory": {
+          "rss": 156008448,
+          "heapTotal": 30965760,
+          "heapUsed": 20270208,
+          "external": 4340751,
+          "arrayBuffers": 373605
+        },
+        "heapStatistics": {
+          "total_heap_size": 30965760,
+          "total_heap_size_executable": 2359296,
+          "total_physical_size": 30965760,
+          "total_available_size": 4478867392,
+          "used_heap_size": 20270432,
+          "heap_size_limit": 4496293888,
+          "malloced_memory": 286768,
+          "peak_malloced_memory": 2936832,
+          "does_zap_garbage": 0,
+          "number_of_native_contexts": 1,
+          "number_of_detached_contexts": 0,
+          "total_global_handles_size": 24576,
+          "used_global_handles_size": 16768,
+          "external_memory": 4340751,
+          "total_allocated_bytes": 193517992
+        },
+        "networkEvents": {
+          "request": 315,
+          "requestfinished": 315,
+          "requestfailed": 0
+        },
+        "resources": {
+          "at": 1792322534417,
+          "monotonicMs": 10404.17325,
+          "elapsedMs": null,
+          "probeMs": 22.74187499999971,
+          "product": {
+            "pids": [
+              26246,
+              26266
+            ],
+            "processes": 2,
+            "footprintBytes": 149347096,
+            "rssBytes": 208896000,
+            "threads": 26,
+            "fds": 34,
+            "sockets": 12,
+            "lifetimePeakBytes": 149347096,
+            "cpuOneCorePercent": null,
+            "cpuMachinePercent": null,
+            "diskReadBytesDelta": null,
+            "diskWriteBytesDelta": null,
+            "logicalWriteBytesDelta": null,
+            "pageinsDelta": null,
+            "faultsDelta": null,
+            "contextSwitchesDelta": null,
+            "idleWakeupsDelta": null,
+            "interruptWakeupsDelta": null
+          },
+          "driver": {
+            "pids": [
+              26246
+            ],
+            "processes": 1,
+            "footprintBytes": 117807248,
+            "rssBytes": 156008448,
+            "threads": 12,
+            "fds": 20,
+            "sockets": 6,
+            "lifetimePeakBytes": 117807248,
+            "cpuOneCorePercent": null,
+            "cpuMachinePercent": null,
+            "diskReadBytesDelta": null,
+            "diskWriteBytesDelta": null,
+            "logicalWriteBytesDelta": null,
+            "pageinsDelta": null,
+            "faultsDelta": null,
+            "contextSwitchesDelta": null,
+            "idleWakeupsDelta": null,
+            "interruptWakeupsDelta": null
+          },
+          "workers": {
+            "pids": [
+              26266
+            ],
+            "processes": 1,
+            "footprintBytes": 31539848,
+            "rssBytes": 52887552,
+            "threads": 14,
+            "fds": 14,
+            "sockets": 6,
+            "lifetimePeakBytes": 31539848,
+            "cpuOneCorePercent": null,
+            "cpuMachinePercent": null,
+            "diskReadBytesDelta": null,
+            "diskWriteBytesDelta": null,
+            "logicalWriteBytesDelta": null,
+            "pageinsDelta": null,
+            "faultsDelta": null,
+            "contextSwitchesDelta": null,
+            "idleWakeupsDelta": null,
+            "interruptWakeupsDelta": null
+          },
+          "fixture": {
+            "pids": [
+              26264
+            ],
+            "processes": 1,
+            "footprintBytes": 27905192,
+            "rssBytes": 63750144,
+            "threads": 8,
+            "fds": 19,
+            "sockets": 5,
+            "lifetimePeakBytes": 27905192,
+            "cpuOneCorePercent": null,
+            "cpuMachinePercent": null,
+            "diskReadBytesDelta": null,
+            "diskWriteBytesDelta": null,
+            "logicalWriteBytesDelta": null,
+            "pageinsDelta": null,
+            "faultsDelta": null,
+            "contextSwitchesDelta": null,
+            "idleWakeupsDelta": null,
+            "interruptWakeupsDelta": null
+          },
+          "system": {
+            "timebaseNumer": 125,
+            "timebaseDenom": 3,
+            "pageSize": 16384,
+            "freeBytes": 374079488,
+            "inactiveBytes": 3798892544,
+            "compressorBytes": 5372116992,
+            "compressionsTotal": 28161610,
+            "swapins": 104156,
+            "swapouts": 320840,
+            "pageins": 3259499,
+            "pageouts": 41690,
+            "swapUsedBytes": 3303604224,
+            "cpuTicks": [
+              1748725,
+              626201,
+              12303533,
+              0
+            ],
+            "pressureLevel": 1,
+            "systemCpuBusyPercent": null,
+            "loadAverage": [
+              2.98681640625,
+              2.8125,
+              2.890625
+            ],
+            "thermalState": "UNAVAILABLE",
+            "powerWatts": null
+          },
+          "raw": {
+            "processes": {
+              "26246": {
+                "startId": "352906056833",
+                "footprintBytes": 117807248,
+                "rssBytes": 156008448,
+                "lifetimePeakBytes": 117807248,
+                "userNs": 1431710583,
+                "systemNs": 313829291,
+                "diskReadBytes": 221184,
+                "diskWriteBytes": 409600,
+                "logicalWriteBytes": 1101824,
+                "pageins": 98,
+                "idleWakeups": 39,
+                "interruptWakeups": 2152,
+                "threads": 12,
+                "faults": 10585,
+                "contextSwitches": 12664,
+                "fds": 20,
+                "sockets": 6
+              },
+              "26264": {
+                "startId": "352936916936",
+                "footprintBytes": 27905192,
+                "rssBytes": 63750144,
+                "lifetimePeakBytes": 27905192,
+                "userNs": 471220916,
+                "systemNs": 81074291,
+                "diskReadBytes": 0,
+                "diskWriteBytes": 0,
+                "logicalWriteBytes": 0,
+                "pageins": 78,
+                "idleWakeups": 5,
+                "interruptWakeups": 264,
+                "threads": 8,
+                "faults": 4136,
+                "contextSwitches": 2768,
+                "fds": 19,
+                "sockets": 5
+              },
+              "26266": {
+                "startId": "352965763217",
+                "footprintBytes": 31539848,
+                "rssBytes": 52887552,
+                "lifetimePeakBytes": 31539848,
+                "userNs": 328239750,
+                "systemNs": 123020958,
+                "diskReadBytes": 147456,
+                "diskWriteBytes": 0,
+                "logicalWriteBytes": 0,
+                "pageins": 24,
+                "idleWakeups": 58,
+                "interruptWakeups": 473,
+                "threads": 14,
+                "faults": 6959,
+                "contextSwitches": 2727,
+                "fds": 14,
+                "sockets": 6
+              }
+            },
+            "system": {
+              "timebaseNumer": 125,
+              "timebaseDenom": 3,
+              "pageSize": 16384,
+              "freeBytes": 374079488,
+              "inactiveBytes": 3798892544,
+              "compressorBytes": 5372116992,
+              "compressionsTotal": 28161610,
+              "swapins": 104156,
+              "swapouts": 320840,
+              "pageins": 3259499,
+              "pageouts": 41690,
+              "swapUsedBytes": 3303604224,
+              "cpuTicks": [
+                1748725,
+                626201,
+                12303533,
+                0
+              ],
+              "pressureLevel": 1
+            }
+          }
+        }
+      },
+      "after": {
+        "at": 1792322534672,
+        "memory": {
+          "rss": 156205056,
+          "heapTotal": 30965760,
+          "heapUsed": 14220984,
+          "external": 4108312,
+          "arrayBuffers": 141166
+        },
+        "heapStatistics": {
+          "total_heap_size": 30965760,
+          "total_heap_size_executable": 2097152,
+          "total_physical_size": 30965760,
+          "total_available_size": 4483555648,
+          "used_heap_size": 14221208,
+          "heap_size_limit": 4496293888,
+          "malloced_memory": 286768,
+          "peak_malloced_memory": 2936832,
+          "does_zap_garbage": 0,
+          "number_of_native_contexts": 1,
+          "number_of_detached_contexts": 0,
+          "total_global_handles_size": 24576,
+          "used_global_handles_size": 15456,
+          "external_memory": 4108312,
+          "total_allocated_bytes": 195808496
+        },
+        "networkEvents": {
+          "request": 326,
+          "requestfinished": 326,
+          "requestfailed": 0
+        },
+        "resources": {
+          "at": 1792322534703,
+          "monotonicMs": 10690.454292,
+          "elapsedMs": null,
+          "probeMs": 31.25958399999945,
+          "product": {
+            "pids": [
+              26246,
+              26266
+            ],
+            "processes": 2,
+            "footprintBytes": 149543728,
+            "rssBytes": 209125376,
+            "threads": 26,
+            "fds": 34,
+            "sockets": 12,
+            "lifetimePeakBytes": 149592880,
+            "cpuOneCorePercent": null,
+            "cpuMachinePercent": null,
+            "diskReadBytesDelta": null,
+            "diskWriteBytesDelta": null,
+            "logicalWriteBytesDelta": null,
+            "pageinsDelta": null,
+            "faultsDelta": null,
+            "contextSwitchesDelta": null,
+            "idleWakeupsDelta": null,
+            "interruptWakeupsDelta": null
+          },
+          "driver": {
+            "pids": [
+              26246
+            ],
+            "processes": 1,
+            "footprintBytes": 117971112,
+            "rssBytes": 156205056,
+            "threads": 12,
+            "fds": 20,
+            "sockets": 6,
+            "lifetimePeakBytes": 118020264,
+            "cpuOneCorePercent": null,
+            "cpuMachinePercent": null,
+            "diskReadBytesDelta": null,
+            "diskWriteBytesDelta": null,
+            "logicalWriteBytesDelta": null,
+            "pageinsDelta": null,
+            "faultsDelta": null,
+            "contextSwitchesDelta": null,
+            "idleWakeupsDelta": null,
+            "interruptWakeupsDelta": null
+          },
+          "workers": {
+            "pids": [
+              26266
+            ],
+            "processes": 1,
+            "footprintBytes": 31572616,
+            "rssBytes": 52920320,
+            "threads": 14,
+            "fds": 14,
+            "sockets": 6,
+            "lifetimePeakBytes": 31572616,
+            "cpuOneCorePercent": null,
+            "cpuMachinePercent": null,
+            "diskReadBytesDelta": null,
+            "diskWriteBytesDelta": null,
+            "logicalWriteBytesDelta": null,
+            "pageinsDelta": null,
+            "faultsDelta": null,
+            "contextSwitchesDelta": null,
+            "idleWakeupsDelta": null,
+            "interruptWakeupsDelta": null
+          },
+          "fixture": {
+            "pids": [
+              26264
+            ],
+            "processes": 1,
+            "footprintBytes": 27921576,
+            "rssBytes": 63766528,
+            "threads": 8,
+            "fds": 19,
+            "sockets": 5,
+            "lifetimePeakBytes": 27921576,
+            "cpuOneCorePercent": null,
+            "cpuMachinePercent": null,
+            "diskReadBytesDelta": null,
+            "diskWriteBytesDelta": null,
+            "logicalWriteBytesDelta": null,
+            "pageinsDelta": null,
+            "faultsDelta": null,
+            "contextSwitchesDelta": null,
+            "idleWakeupsDelta": null,
+            "interruptWakeupsDelta": null
+          },
+          "system": {
+            "timebaseNumer": 125,
+            "timebaseDenom": 3,
+            "pageSize": 16384,
+            "freeBytes": 367853568,
+            "inactiveBytes": 3803250688,
+            "compressorBytes": 5372051456,
+            "compressionsTotal": 28161610,
+            "swapins": 104156,
+            "swapouts": 320840,
+            "pageins": 3259505,
+            "pageouts": 41690,
+            "swapUsedBytes": 3303604224,
+            "cpuTicks": [
+              1748725,
+              626201,
+              12303533,
+              0
+            ],
+            "pressureLevel": 1,
+            "systemCpuBusyPercent": null,
+            "loadAverage": [
+              2.98681640625,
+              2.8125,
+              2.890625
+            ],
+            "thermalState": "UNAVAILABLE",
+            "powerWatts": null
+          },
+          "raw": {
+            "processes": {
+              "26246": {
+                "startId": "352906056833",
+                "footprintBytes": 117971112,
+                "rssBytes": 156205056,
+                "lifetimePeakBytes": 118020264,
+                "userNs": 1457155333,
+                "systemNs": 317066916,
+                "diskReadBytes": 221184,
+                "diskWriteBytes": 409600,
+                "logicalWriteBytes": 1101824,
+                "pageins": 98,
+                "idleWakeups": 41,
+                "interruptWakeups": 2177,
+                "threads": 12,
+                "faults": 10605,
+                "contextSwitches": 12772,
+                "fds": 20,
+                "sockets": 6
+              },
+              "26264": {
+                "startId": "352936916936",
+                "footprintBytes": 27921576,
+                "rssBytes": 63766528,
+                "lifetimePeakBytes": 27921576,
+                "userNs": 475527125,
+                "systemNs": 81723500,
+                "diskReadBytes": 0,
+                "diskWriteBytes": 0,
+                "logicalWriteBytes": 0,
+                "pageins": 78,
+                "idleWakeups": 5,
+                "interruptWakeups": 271,
+                "threads": 8,
+                "faults": 4137,
+                "contextSwitches": 2794,
+                "fds": 19,
+                "sockets": 5
+              },
+              "26266": {
+                "startId": "352965763217",
+                "footprintBytes": 31572616,
+                "rssBytes": 52920320,
+                "lifetimePeakBytes": 31572616,
+                "userNs": 331822583,
+                "systemNs": 124329208,
+                "diskReadBytes": 147456,
+                "diskWriteBytes": 0,
+                "logicalWriteBytes": 0,
+                "pageins": 24,
+                "idleWakeups": 62,
+                "interruptWakeups": 490,
+                "threads": 14,
+                "faults": 6961,
+                "contextSwitches": 2756,
+                "fds": 14,
+                "sockets": 6
+              }
+            },
+            "system": {
+              "timebaseNumer": 125,
+              "timebaseDenom": 3,
+              "pageSize": 16384,
+              "freeBytes": 367853568,
+              "inactiveBytes": 3803250688,
+              "compressorBytes": 5372051456,
+              "compressionsTotal": 28161610,
+              "swapins": 104156,
+              "swapouts": 320840,
+              "pageins": 3259505,
+              "pageouts": 41690,
+              "swapUsedBytes": 3303604224,
+              "cpuTicks": [
+                1748725,
+                626201,
+                12303533,
+                0
+              ],
+              "pressureLevel": 1
+            }
+          }
+        }
+      },
+      "note": "Node-only GC after measured interval/final sample, before worker teardown; raw measurement and native GC policy unchanged. Numeric diagnosis, not production optimization."
+    },
+    "vmSummary": {
+      "status": "RECORDED",
+      "at": 1792322535819,
+      "path": "worker-vm-summary.txt",
+      "note": "Post-window VM-region summary of native worker; after Node GC probe and before teardown. Not a measured resource sample."
+    },
+    "leakedWorkerPids": [],
+    "checks": 20,
+    "workerFootprint": {
+      "firstWindowMedianBytes": 30278280,
+      "lastWindowMedianBytes": 31376008,
+      "lastBytes": 31539848,
+      "maxBytes": 31539848
+    },
+    "workerCpuTimeWeightedPercent": 2.9234969483247055
+  }
+]

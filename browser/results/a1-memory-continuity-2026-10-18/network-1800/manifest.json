@@ -1,0 +1,40 @@
+{
+  "startedAt": "2026-10-18T09:50:39.035Z",
+  "smoke": false,
+  "seconds": 1800,
+  "schedule": [
+    {
+      "name": "default-continuous",
+      "capture": "default",
+      "reloadMs": 0
+    }
+  ],
+  "sources": {
+    "scripts/diagnose-heap-memory.mjs": "f213247b7d55fd5b58d90f43065c3265b4380863d3833e336602d0c04b946e31",
+    "scripts/resource-fixture.mjs": "b0e4aabd54763546a191494c0d1a70c6ba3b3551ed7fe7d3a28b55b5cc1cde7d",
+    "src/resources.mjs": "93522216be0b103694674aa3b7fab280770a4ce685db9f337867a13653101648",
+    "src/engine.mjs": "58406e4b01288aaafb2aa7a120047ec3f66236d79e9e8a8a6b98b0a2598cb3e2",
+    "src/errors.mjs": "142fffa7531939d1e9f3aa8b28548a81d7f9d51292199f08d68d2fed3192f7c3",
+    "native/resource-probe.c": "65b3b51a541ddbd000cd4dc726d3070d5e4afc0192ec774544bc9b0ec4ebd0c4",
+    "engine/manifest.json": "880eb89c343405e48119bdf3fff109d6ffdbfbfc994a37a580288ea355d9ce55",
+    "engine/source.json": "0376bf744ebeb4326cf1e2e065fd59d1b6c8598c9eb0f71a1f28e726f5761cff",
+    "engine/multitab.patch": "3920fc739a0776906340f044106e38210bb8d923e3092d1025f2a602382cbb24",
+    "package.json": "7909bc4d3d63a626c6bed2f214a7616ed1fa562a4f3db42a702ea0ac43de6bad",
+    "package-lock.json": "fa5be686f5d77625216b964e671766a29e254d54493c31a178742f51e257e4d9"
+  },
+  "machine": {
+    "platform": "darwin",
+    "arch": "arm64",
+    "node": "v25.8.2",
+    "cpu": "Apple M4",
+    "logicalCores": 10,
+    "ramBytes": 17179869184
+  },
+  "probeSha256": "61d2d30bb6cb7e9486e2a97663c6cdb9737b38fe604a76c697fb7853ca142418",
+  "binary": {
+    "sha256": "9126db56dfc17a531918546a7e991f1017adaa6bdca674cb11ea936cbf8acd59"
+  },
+  "commit": "db020403d5dae55f78b30601fccfe13fec6dcfe8",
+  "heapTelemetry": "Runtime.getHeapUsage every 5 s on first existing native Page; same worker Isolate. Observer overhead separate from workload. No GC/reload. Live JSONL checkpoints preserve evidence across interruption.",
+  "methodology": "Separate post-matrix engine diagnostic: one fresh native worker and fixture per condition, ten native pages. Same verified engine, Puppeteer, fixture and resource sampler. Default vs zero Network capture budgets, with/without 30 s reload. No capture override in default cases; worker behavior is pinned by the recorded engine source/patch. Optional --seconds and --case select a longer run without changing workload logic. Shared diagnostic Node survives conditions; compare worker metrics, not driver memory as fresh-process equivalents."
+}

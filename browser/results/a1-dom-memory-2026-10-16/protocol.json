@@ -1,0 +1,26 @@
+{
+  "recordedAt": "2026-10-16T19:23:46.340611+00:00",
+  "workload": "Unchanged resource-fixture: 10 native tabs; 64KiB response/250ms/tab; max 2 pending; no reload; default CDP capture. Compare memory1, not the original 736 MiB engine.",
+  "schedule": [
+    {
+      "directory": "network-1800",
+      "cases": [
+        "default-continuous"
+      ],
+      "seconds": 1800
+    }
+  ],
+  "gates": {
+    "sampleGapMaxMs": 3000,
+    "durationOverrunMaxSeconds": 5,
+    "workerPeakMaxMiB": 80,
+    "lastMinusFirst30SecondMedianMaxMiB": 12,
+    "longRunLastMinusPrevious120SecondMedianMaxMiB": 2,
+    "progressChecksAllPass": true,
+    "leftoverWorkerCount": 0,
+    "postWarmupSlopeMaxMiBPerMinute": 0.1
+  },
+  "scope": "Predeclared local synthetic regression gates; no hard RAM cap, statistical independence or A7 acceptance. CPU measured, not thresholded. Any rejected run retained in full, no after-the-fact gate relaxation.",
+  "slopeWarmupSeconds": 300,
+  "updatedBeforeMeasurementsAt": "2026-10-16T19:35:45.179878+00:00"
+}

@@ -1,0 +1,10 @@
+TEST_FILTER="Evaluator:" zig build -Dversion=1.1.0-agent-a1-memory4+44e378d test -freference-trace
+[0K[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m
+11 of 11 tests passed[0m
+
+Slowest 5 tests: 
+  2.00ms	Evaluator: scalar comparison via parsed expressions
+  2.00ms	Evaluator: short-circuit and/or
+  1.62ms	Evaluator: scalar arithmetic via parsed expressions
+  0.72ms	Evaluator: position() and last() reflect context
+  0.60ms	Evaluator: searchAll on scalar expression returns empty (decision #3)

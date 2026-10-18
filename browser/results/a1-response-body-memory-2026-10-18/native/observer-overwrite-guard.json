@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "checkedAt": "2026-10-18T10:40:18.954Z",
+  "cases": [
+    {
+      "name": "existing-run",
+      "rejected": true,
+      "exitCode": 1
+    },
+    {
+      "name": "partial-no-manifest",
+      "rejected": true,
+      "exitCode": 1
+    }
+  ],
+  "note": "Both runs rejected before starting workers; existing manifest and partial evidence unchanged."
+}

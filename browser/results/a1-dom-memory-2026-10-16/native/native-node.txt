@@ -1,0 +1,12 @@
+TEST_FILTER="Node:" zig build -Dversion=1.1.0-agent-a1-memory3+44e378d test -freference-trace
+[0K[32m.[0m
+textContent native arena growth: 0 bytes / 5000 replacements
+[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m
+22 of 22 tests passed[0m
+
+Slowest 5 tests: 
+  68.69ms	Node: repeated unobserved textContent has bounded native storage
+  34.70ms	Node: recyclable text JS identity and cloned strings
+  20.68ms	Node: recyclable text observer records retain old nodes
+  20.09ms	AXNode: writer prunes hidden and resolves labels
+  17.76ms	AXNode: writer maps password input to textbox

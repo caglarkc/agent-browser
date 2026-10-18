@@ -1,0 +1,10 @@
+TEST_FILTER="WebApi: fetch" zig build -Dversion=1.1.0-agent-a1-memory2+44e378d test -freference-trace
+[0K[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m
+5 of 5 tests passed[0m
+
+Slowest 5 tests: 
+  115.60ms	WebApi: fetch
+  59.58ms	WebApi: fetch response survives resolver root release
+  15.46ms	WebApi: fetch releases settled resolver roots
+  11.09ms	WebApi: fetch pending resolver roots are safe on page shutdown
+  6.02ms	WebApi: fetch releases rejected and aborted resolver roots

@@ -1,0 +1,8 @@
+TEST_FILTER="WebApi: XPath" zig build -Dversion=1.1.0-agent-a1-memory4+44e378d test -freference-trace
+[0K[32m.[0m[32m.[0m[32m.[0m[32m
+3 of 3 tests passed[0m
+
+Slowest 3 tests: 
+  826.42ms	WebApi: XPathEvaluator + XPathExpression
+  195.55ms	WebApi: XPath conformance
+  19.06ms	WebApi: XPathResult

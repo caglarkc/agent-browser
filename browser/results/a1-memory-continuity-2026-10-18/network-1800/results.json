@@ -1,0 +1,30 @@
+[
+  {
+    "config": {
+      "name": "default-continuous",
+      "capture": "default",
+      "reloadMs": 0
+    },
+    "status": "PASS",
+    "errors": [],
+    "workerPid": 66380,
+    "seconds": 1800.001325,
+    "network": {
+      "requests": 71671,
+      "responseBodyBytes": 4697030656
+    },
+    "gcProbe": {
+      "status": "NOT_REQUESTED",
+      "note": "No forced GC during or after this diagnostic."
+    },
+    "leakedWorkerPids": [],
+    "checks": 3560,
+    "workerFootprint": {
+      "firstWindowMedianBytes": 35930760,
+      "lastWindowMedianBytes": 51905160,
+      "lastBytes": 52036232,
+      "maxBytes": 52036232
+    },
+    "workerCpuTimeWeightedPercent": 1.2791166534114868
+  }
+]

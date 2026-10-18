@@ -1,0 +1,34 @@
+TEST_FILTER="Response: consumed fetched bodies" zig build -Dversion=1.1.0-agent-a1-memory3+44e378d test -freference-trace
+[0K[31m================================================================================
+panic running "Response: consumed fetched bodies release native payload storage"
+[0m================================================================================
+thread 377698 panic: attempt to use null value
+/Users/caglarkc/Desktop/GitHub/agent-browser-runtime/browser/engine-work/source/src/browser/webapi/net/Response.zig:450:32: 0x107f7d8e3 in consumeAs (test)
+    const local = exec.js.local.?;
+                               ^
+/Users/caglarkc/Desktop/GitHub/agent-browser-runtime/browser/engine-work/source/src/browser/webapi/net/Response.zig:423:26: 0x107f9551f in getText (test)
+    return self.consumeAs(.text, exec);
+                         ^
+/Users/caglarkc/Desktop/GitHub/agent-browser-runtime/browser/engine-work/source/src/browser/webapi/net/Response.zig:743:33: 0x109670d1f in test.Response: consumed fetched bodies release native payload storage (test)
+        _ = try response.getText(exec);
+                                ^
+/Users/caglarkc/Desktop/GitHub/agent-browser-runtime/browser/engine-work/source/src/test_runner.zig:169:32: 0x1070a5833 in run (test)
+            var result = t.func();
+                               ^
+/Users/caglarkc/Desktop/GitHub/agent-browser-runtime/browser/engine-work/source/src/test_runner.zig:60:19: 0x1070a7b97 in main (test)
+    try runner.run(std.testing.io_instance.io());
+                  ^
+/Users/caglarkc/Desktop/GitHub/agent-browser-runtime/browser/engine-work/tools/zig-aarch64-macos-0.17.0/lib/std/start.zig:827:30: 0x1070a8213 in callMain (test)
+    return wrapMain(root.main(.{
+                             ^
+???:?:?: 0x18f56c4e3 in start (/usr/lib/dyld)
+test
++- run test failure
+error: process terminated with signal ABRT
+failed command: ./.zig-cache/o/351f8e3a71603a33c42d79f60bd93dc4/test
+
+Build Summary: 62/64 steps succeeded (1 failed)
+test transitive failure
++- run test failure
+
+make: *** [test] Error 1

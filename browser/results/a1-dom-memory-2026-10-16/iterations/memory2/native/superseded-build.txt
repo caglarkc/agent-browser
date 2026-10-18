@@ -1,0 +1,9 @@
+
+> agent-browser-core@0.1.0-a1 engine:build
+> node scripts/build-engine.mjs
+
+[32mV8 ready: .lp-cache/prebuilt-v8/v0.5.9/libc_v8_15.5.35.13_macos_aarch64.a[0m
+[36mBuilding v8 snapshot (release safe)...[0m
+Using prebuilt V8: .lp-cache/prebuilt-v8/v0.5.9/libc_v8_15.5.35.13_macos_aarch64.a
+Lightpanda 1.1.0-agent-a1-memory2+44e378d
+make: *** [build-v8-snapshot] Terminated: 15

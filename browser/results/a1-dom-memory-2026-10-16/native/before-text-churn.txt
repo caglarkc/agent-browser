@@ -1,0 +1,26 @@
+TEST_FILTER="repeated unobserved textContent" zig build -Dversion=1.1.0-agent-a1-memory1+44e378d test -freference-trace
+[0K
+textContent native arena growth: 1249840 bytes / 5000 replacements
+[31m
+================================================================================
+"Node: repeated unobserved textContent has bounded native storage" - TestUnexpectedResult[0m
+[31m================================================================================[0m
+(empty stack trace)
+[31m.[0m[31m
+0 of 1 test passed[0m
+
+Slowest 1 test: 
+  42.05ms	Node: repeated unobserved textContent has bounded native storage
+[31m
+Failed Test Summary: [0m
+[31m- Node: repeated unobserved textContent has bounded native storage[0m
+test
++- run test failure
+error: process exited with code 1
+failed command: ./.zig-cache/o/97814f2dbbb50f0d9d13ee26af560569/test
+
+Build Summary: 62/64 steps succeeded (1 failed)
+test transitive failure
++- run test failure
+
+make: *** [test] Error 1

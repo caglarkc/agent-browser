@@ -1,0 +1,8 @@
+TEST_FILTER="WebApi: XHR" zig build -Dversion=1.1.0-agent-a1-memory4+44e378d test -freference-trace
+[0K[32m.[0m[32m.[0m[32m.[0m[32m
+3 of 3 tests passed[0m
+
+Slowest 3 tests: 
+  254.74ms	WebApi: XHR
+  163.64ms	WebApi: XHR listeners are dropped when the XHR is freed
+  18.23ms	WebApi: XHR in worker

@@ -1,0 +1,221 @@
+TAP version 13
+# Subtest: machine CLI uses explicit methods and EOF closes its worker
+ok 1 - machine CLI uses explicit methods and EOF closes its worker
+  ---
+  duration_ms: 1389.330167
+  type: 'test'
+  ...
+# Subtest: text replacement preserves independent DOM retention paths in the release engine
+    # Subtest: identity
+    ok 1 - identity
+      ---
+      duration_ms: 20.720334
+      type: 'test'
+      ...
+    # Subtest: observer
+    ok 2 - observer
+      ---
+      duration_ms: 13.3145
+      type: 'test'
+      ...
+    # Subtest: xpathSnapshot
+    ok 3 - xpathSnapshot
+      ---
+      duration_ms: 7.801375
+      type: 'test'
+      ...
+    # Subtest: compiledXPathSnapshot
+    ok 4 - compiledXPathSnapshot
+      ---
+      duration_ms: 7.254042
+      type: 'test'
+      ...
+    # Subtest: xpathString
+    ok 5 - xpathString
+      ---
+      duration_ms: 6.932792
+      type: 'test'
+      ...
+    # Subtest: rangeOffsets
+    ok 6 - rangeOffsets
+      ---
+      duration_ms: 7.150125
+      type: 'test'
+      ...
+    # Subtest: staticRange
+    ok 7 - staticRange
+      ---
+      duration_ms: 6.765958
+      type: 'test'
+      ...
+    # Subtest: walker
+    ok 8 - walker
+      ---
+      duration_ms: 6.811125
+      type: 'test'
+      ...
+    # Subtest: liveChildNodes
+    ok 9 - liveChildNodes
+      ---
+      duration_ms: 7.451042
+      type: 'test'
+      ...
+    # Subtest: CDP XPath search retains text before node IDs are requested
+    ok 10 - CDP XPath search retains text before node IDs are requested
+      ---
+      duration_ms: 8.519458
+      type: 'test'
+      ...
+    1..10
+ok 2 - text replacement preserves independent DOM retention paths in the release engine
+  ---
+  duration_ms: 284.714083
+  type: 'test'
+  ...
+# Subtest: response, request and iterator headers survive their original owners
+ok 3 - response, request and iterator headers survive their original owners
+  ---
+  duration_ms: 212.810916
+  type: 'test'
+  ...
+# Subtest: soak rejects frozen JS and wrong tabs; reload explicitly starts a fresh counter baseline
+ok 4 - soak rejects frozen JS and wrong tabs; reload explicitly starts a fresh counter baseline
+  ---
+  duration_ms: 1.177209
+  type: 'test'
+  ...
+# Subtest: profile bindings, positive limits and engine environment are bounded
+ok 5 - profile bindings, positive limits and engine environment are bounded
+  ---
+  duration_ms: 2.163292
+  type: 'test'
+  ...
+# Subtest: real Lightpanda page: JS, independent epoch and native back/forward/reload
+ok 6 - real Lightpanda page: JS, independent epoch and native back/forward/reload
+  ---
+  duration_ms: 225.617292
+  type: 'test'
+  ...
+# Subtest: native same-profile tabs share cookies/localStorage, isolate sessionStorage and history
+ok 7 - native same-profile tabs share cookies/localStorage, isolate sessionStorage and history
+  ---
+  duration_ms: 204.400666
+  type: 'test'
+  ...
+# Subtest: raw pinned-engine probe reproduces TargetAlreadyLoaded without host policy
+ok 8 - raw pinned-engine probe reproduces TargetAlreadyLoaded without host policy
+  ---
+  duration_ms: 203.888209
+  type: 'test'
+  ...
+# Subtest: two profile workers have distinct PIDs and no cookie/local/session storage leakage
+ok 9 - two profile workers have distinct PIDs and no cookie/local/session storage leakage
+  ---
+  duration_ms: 404.929292
+  type: 'test'
+  ...
+# Subtest: cross-host profile lock survives collision, releases only after worker exit
+ok 10 - cross-host profile lock survives collision, releases only after worker exit
+  ---
+  duration_ms: 359.40825
+  type: 'test'
+  ...
+# Subtest: worker kill marks its tab lost, preserves other profile and invalidates old IDs
+ok 11 - worker kill marks its tab lost, preserves other profile and invalidates old IDs
+  ---
+  duration_ms: 590.322
+  type: 'test'
+  ...
+# Subtest: worker and tab quotas reserve admission under concurrent creation; events are bounded
+ok 12 - worker and tab quotas reserve admission under concurrent creation; events are bounded
+  ---
+  duration_ms: 197.707084
+  type: 'test'
+  ...
+# Subtest: failed startup releases owned profile lock and closed host rejects new work
+ok 13 - failed startup releases owned profile lock and closed host rejects new work
+  ---
+  duration_ms: 190.143416
+  type: 'test'
+  ...
+# Subtest: closing during worker startup joins pending work and leaves no engine process
+ok 14 - closing during worker startup joins pending work and leaves no engine process
+  ---
+  duration_ms: 184.418209
+  type: 'test'
+  ...
+# Subtest: global tab reservation also applies across different profile queues
+ok 15 - global tab reservation also applies across different profile queues
+  ---
+  duration_ms: 373.187958
+  type: 'test'
+  ...
+# Subtest: memory union counts a shared driver once and unavailable footprint is null
+ok 16 - memory union counts a shared driver once and unavailable footprint is null
+  ---
+  duration_ms: 23.433375
+  type: 'test'
+  ...
+# Subtest: memory distributions keep maxima and never turn missing values into zero
+ok 17 - memory distributions keep maxima and never turn missing values into zero
+  ---
+  duration_ms: 1.285959
+  type: 'test'
+  ...
+# Subtest: ten native targets coexist with independent DOM, network events and ticking JS
+ok 18 - ten native targets coexist with independent DOM, network events and ticking JS
+  ---
+  duration_ms: 452.669125
+  type: 'test'
+  ...
+# Subtest: live native storage is shared only by origin/profile, sessionStorage belongs to the tab
+ok 19 - live native storage is shared only by origin/profile, sessionStorage belongs to the tab
+  ---
+  duration_ms: 226.985375
+  type: 'test'
+  ...
+# Subtest: opener sessionStorage is a snapshot; noopener starts without it
+ok 20 - opener sessionStorage is a snapshot; noopener starts without it
+  ---
+  duration_ms: 305.514417
+  type: 'test'
+  ...
+# Subtest: T01 corpus: 10 state variants × 3 repetitions across three real tabs
+ok 21 - T01 corpus: 10 state variants × 3 repetitions across three real tabs
+  ---
+  duration_ms: 876.21725
+  type: 'test'
+  ...
+# Subtest: resource tree union deduplicates overlapping roots and excludes fixture/sampler siblings
+ok 22 - resource tree union deduplicates overlapping roots and excludes fixture/sampler siblings
+  ---
+  duration_ms: 2.106792
+  type: 'test'
+  ...
+# Subtest: CPU uses cumulative nanosecond deltas, elapsed wall time and explicit core normalization
+ok 23 - CPU uses cumulative nanosecond deltas, elapsed wall time and explicit core normalization
+  ---
+  duration_ms: 0.337291
+  type: 'test'
+  ...
+# Subtest: PID reuse, missing counters, warmup and counter resets do not manufacture zero usage
+ok 24 - PID reuse, missing counters, warmup and counter resets do not manufacture zero usage
+  ---
+  duration_ms: 0.124541
+  type: 'test'
+  ...
+# Subtest: native probe observes current process with a stable identity and increasing CPU counters
+ok 25 - native probe observes current process with a stable identity and increasing CPU counters
+  ---
+  duration_ms: 96.812375
+  type: 'test'
+  ...
+1..25
+# tests 35
+# suites 0
+# pass 35
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 7937.689417

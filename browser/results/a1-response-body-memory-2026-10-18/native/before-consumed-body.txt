@@ -1,0 +1,26 @@
+TEST_FILTER="Response: consumed fetched bodies" zig build -Dversion=1.1.0-agent-a1-memory3+44e378d test -freference-trace
+[0K
+consumed native response storage: 12663404 bytes / 128 retained responses with 64 KiB bodies
+[31m
+================================================================================
+"Response: consumed fetched bodies release native payload storage" - TestUnexpectedResult[0m
+[31m================================================================================[0m
+(empty stack trace)
+[31m.[0m[31m
+0 of 1 test passed[0m
+
+Slowest 1 test: 
+  56.87ms	Response: consumed fetched bodies release native payload storage
+[31m
+Failed Test Summary: [0m
+[31m- Response: consumed fetched bodies release native payload storage[0m
+test
++- run test failure
+error: process exited with code 1
+failed command: ./.zig-cache/o/b9e2604e8c5ce3a66f7e69e62bd63cbe/test
+
+Build Summary: 62/64 steps succeeded (1 failed)
+test transitive failure
++- run test failure
+
+make: *** [test] Error 1

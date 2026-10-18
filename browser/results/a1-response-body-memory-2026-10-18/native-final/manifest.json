@@ -1,0 +1,501 @@
+{
+  "status": "PASS",
+  "recordedAt": "2026-10-18T10:36:02.049012+00:00",
+  "source": {
+    "schemaVersion": 1,
+    "upstream": "https://github.com/lightpanda-io/browser",
+    "commit": "44e378d6113d40a6ef1e66ff8b27e1da34ef1647",
+    "archiveSha256": "cc2cfafcc8b9e39c738b10c6a701b8df54f978581f979f2e4ff157effaf15f0a",
+    "patchSha256": "ad74c7ff1da06b577d34613c03be7ecb0344afcf7ad78fd2b887a986130a24ba",
+    "patchedSourceHashes": {
+      "src/App.zig": "9a6ec53c3b94cb8ac9a192aa0c0212622cdc5d66c2db8f16bf62d5d349d8f110",
+      "src/NodeRegistry.zig": "109f196a9a01661a79d28ef165de405d527249dd8b1ddf05fcfbbc04e019500b",
+      "src/Notification.zig": "64267c1b5bb418a8234b8820e44ec560500590d555cdc2736f348c3fda63139a",
+      "src/browser/Browser.zig": "d0c127caf83a734da9f4495243df32c22003ba7d572b39a5885e80169532b573",
+      "src/browser/Frame.zig": "9e595c51dd103785ccf199b01df1dcf0044b2e60663d6cb7619fc5a3dfb3286e",
+      "src/browser/Page.zig": "3c8e2385547e093ac0c47f93ad40b39a1ba93d75c55ad3ae0ea12271dfcb4154",
+      "src/browser/Session.zig": "9c081ca48baf18eca8a047e5e26113807cea740040765ed665cebaf414f5fa7d",
+      "src/browser/js/Local.zig": "3090fb3e6afc76dc0133dfc120e927b9d48baf1b9c10db2c81c49616bb547b51",
+      "src/browser/js/js.zig": "54215d47371171ec7b1ff94d4943bd0d7f672526499baa774896bf592b4d72c1",
+      "src/browser/parser/Parser.zig": "47b2538d89757ff6df65bc53f5fb0d3b20adeb7bf0479ed5fe0f3b6accb15354",
+      "src/browser/webapi/CData.zig": "44e606359f65532f1177cdbba358f499ebacc8184d473c3f06f2f92bb5aad1ee",
+      "src/browser/webapi/Console.zig": "141363d7221a55abc289a24ca209c928426a68f321ffd599a5a3a3e2bb64a099",
+      "src/browser/webapi/DOMNodeIterator.zig": "ef7173b4aa1baa75fa5d6b89e41a6db90b2108c0840a88d6f1a82687e39c1fcb",
+      "src/browser/webapi/DOMTreeWalker.zig": "613abab6b77285a094851a55b707ac225330c0d80a76f43f46a84770ab69b6ef",
+      "src/browser/webapi/History.zig": "da435f24a326db087c4e028fa4a2411aa93aa26eca346d19b7c1af12376b2fab",
+      "src/browser/webapi/MutationObserver.zig": "b8d6112e0666f1cd648fac4f40c45423ae6c15011ba26620e81705c548bc3554",
+      "src/browser/webapi/Node.zig": "91ef255951c60ff16a7f8834c1c9e4529e97c95d3a333bc6d7c8fd45a306f30a",
+      "src/browser/webapi/Range.zig": "5575ed3d21698703b4941a3ff73a0c9f04343a13d160fac1ad487475fa5c2306",
+      "src/browser/webapi/Sanitizer.zig": "411a988557b315dba5e5227e29975d05d8539a56367be597469531118bb3d5cb",
+      "src/browser/webapi/StaticRange.zig": "64341c1df2be27b3357990504fa66e910ccfc18630f5742c0e6890dd41bf866f",
+      "src/browser/webapi/Window.zig": "fdd407d4a88003dc31e70b264ccf2c7443daaf8900948c36e06db4d1013e2569",
+      "src/browser/webapi/XPathExpression.zig": "a15c7840686d4c72c6f9cdccd6a12439d00e1df02634c69e92629298bc0bf1ae",
+      "src/browser/webapi/XPathResult.zig": "940024ada2f278e56ae5979030e8292ed37c489d58d16e2ead5d28da0ae1fc86",
+      "src/browser/webapi/cache/Cache.zig": "c4ca7fc12eda56c12fd3fd822536e09e38c0c79e8bb9b106e478c3d2087aaa51",
+      "src/browser/webapi/navigation/NavigationHistoryEntry.zig": "9355fc846a704d287153ad58923f83459fb1bd1f6d78aa3d1670d267f6322ba0",
+      "src/browser/webapi/net/Fetch.zig": "546a6b94510d56cae42b632c88dd556092e883e3458d3fc0418ecd8ce1762a2a",
+      "src/browser/webapi/net/Headers.zig": "fd7251c6c3139dbbd0f78284159eb3d26350b832ffc5f75c7404057c1b0b11c0",
+      "src/browser/webapi/net/Request.zig": "1b8e139abbdcba3777227f4f4566c39994f58bd514fafe895fa1a680607b9c23",
+      "src/browser/webapi/net/Response.zig": "8d76b6adba3d11432bc97d4180ff4dcf9b9a35862cbf6b6da4f79e5dedc7a713",
+      "src/browser/webapi/net/XMLHttpRequest.zig": "3c771f61dade2860e3bc63d6bb50bb2a68210f6b706034976d0a8713f27e7203",
+      "src/browser/xpath/Evaluator.zig": "85f35006937b47e669f28f4de7bac2cce25fe659c004d9e6708d8a1c76fb7926",
+      "src/server/Driver.zig": "a946f62cc6ed03e04c557870494831d10e55668c74675c700ef75ec588f802d8",
+      "src/server/bidi/browsing_context.zig": "d989e86c8d83798e57f4c9cd1fd42d9dbd09fd9075f233c179239011c9f930a1",
+      "src/server/cdp/CDP.zig": "09c7cc3c511eaf316c33262b2e2d0fed1cd1d2848948780de53a8d043ec584bf",
+      "src/server/cdp/domains/browser.zig": "43424d0eef122f68e528657ac006d5df5ef6740c2a73035931df986b7d37032a",
+      "src/server/cdp/domains/network.zig": "b66321c4fb5f1836c03a5b0391eccc80bb05b493fae7fc3bf5573b2d364d0860",
+      "src/server/cdp/domains/page.zig": "6de881430c7439f1e50d8c37c807e588f4a7ed9669e6cb973446cc51d346dce0",
+      "src/server/cdp/domains/target.zig": "96748697a6e03e7337ae47dcc8e87bccf17e19c75dc6181c9e71e64bf4731075"
+    },
+    "zigVersion": "0.17.0",
+    "rustVersion": "1.99.0",
+    "version": "1.1.0-agent-a1-memory4+44e378d",
+    "license": "AGPL-3.0-or-later",
+    "prebuiltV8": {
+      "darwin-arm64": {
+        "path": ".lp-cache/prebuilt-v8/v0.5.9/libc_v8_15.5.35.13_macos_aarch64.a",
+        "sha256": "dc14027e53df891399522f6089296acfdf37207afaca1e49dd05c446d3fc475f"
+      }
+    },
+    "sourceTreeSha256": "bf0cc8cb59acf26061eaae2b16c2e7db66b0b57d190363a53d3cc89a76b4b3e8",
+    "sourceFileCount": 1262
+  },
+  "buildMode": "Debug",
+  "toolSha256": "f27ea75e04cf113497b4e597a06c7f1fccd3a2adb10f2779a9917e8ca288eb34",
+  "groups": [
+    {
+      "name": "node",
+      "filter": "Node:",
+      "command": [
+        "make",
+        "test",
+        "F=Node:",
+        "ZIGFLAGS=-Dversion=1.1.0-agent-a1-memory4+44e378d"
+      ],
+      "exitCode": 0,
+      "passed": 22,
+      "total": 22,
+      "accepted": true,
+      "logFile": "native-node.txt",
+      "logSha256": "7ad6079ae6fa63e91e7d23fcbed3d72922053c6e257cc30373ba28f53c0c5d65"
+    },
+    {
+      "name": "webapi-node",
+      "filter": "WebApi: Node",
+      "command": [
+        "make",
+        "test",
+        "F=WebApi: Node",
+        "ZIGFLAGS=-Dversion=1.1.0-agent-a1-memory4+44e378d"
+      ],
+      "exitCode": 0,
+      "passed": 2,
+      "total": 2,
+      "accepted": true,
+      "logFile": "native-webapi-node.txt",
+      "logSha256": "cf53ac93a060120da75b30a1a1f0cbb8eb613998023efcc9f4f2e90f637774c3"
+    },
+    {
+      "name": "registry",
+      "filter": "NodeRegistry:",
+      "command": [
+        "make",
+        "test",
+        "F=NodeRegistry:",
+        "ZIGFLAGS=-Dversion=1.1.0-agent-a1-memory4+44e378d"
+      ],
+      "exitCode": 0,
+      "passed": 4,
+      "total": 4,
+      "accepted": true,
+      "logFile": "native-registry.txt",
+      "logSha256": "852c1dfc13a844ea185ff2a7eab81d00b6f8aa3576131565a37f625b57583cf3"
+    },
+    {
+      "name": "cdp",
+      "filter": "cdp",
+      "command": [
+        "make",
+        "test",
+        "F=cdp",
+        "ZIGFLAGS=-Dversion=1.1.0-agent-a1-memory4+44e378d"
+      ],
+      "exitCode": 0,
+      "passed": 267,
+      "total": 267,
+      "accepted": true,
+      "logFile": "native-cdp.txt",
+      "logSha256": "c9c2cb0fe37e341ccd11e3aee06879fa425d3040f94ed290942ee9d48d4b3599"
+    },
+    {
+      "name": "session",
+      "filter": "Session:",
+      "command": [
+        "make",
+        "test",
+        "F=Session:",
+        "ZIGFLAGS=-Dversion=1.1.0-agent-a1-memory4+44e378d"
+      ],
+      "exitCode": 0,
+      "passed": 4,
+      "total": 4,
+      "accepted": true,
+      "logFile": "native-session.txt",
+      "logSha256": "1affbe92d7d32ff109264a21488b5f7e29db703be1aeda56a82f1dd676399e85"
+    },
+    {
+      "name": "frame",
+      "filter": "Frame:",
+      "command": [
+        "make",
+        "test",
+        "F=Frame:",
+        "ZIGFLAGS=-Dversion=1.1.0-agent-a1-memory4+44e378d"
+      ],
+      "exitCode": 0,
+      "passed": 22,
+      "total": 22,
+      "accepted": true,
+      "logFile": "native-frame.txt",
+      "logSha256": "f27d76a182d186349bfe9e7b9bff729fe616d97f2ad6849c3b67f01c0eadb3e8"
+    },
+    {
+      "name": "storage",
+      "filter": "WebApi: Storage",
+      "command": [
+        "make",
+        "test",
+        "F=WebApi: Storage",
+        "ZIGFLAGS=-Dversion=1.1.0-agent-a1-memory4+44e378d"
+      ],
+      "exitCode": 0,
+      "passed": 1,
+      "total": 1,
+      "accepted": true,
+      "logFile": "native-storage.txt",
+      "logSha256": "4cd51e4fd8b3552f796b1d8b9cf42b6097e3a48501bdd5e411618aaed65fce7d"
+    },
+    {
+      "name": "fetch",
+      "filter": "WebApi: fetch",
+      "command": [
+        "make",
+        "test",
+        "F=WebApi: fetch",
+        "ZIGFLAGS=-Dversion=1.1.0-agent-a1-memory4+44e378d"
+      ],
+      "exitCode": 0,
+      "passed": 5,
+      "total": 5,
+      "accepted": true,
+      "logFile": "native-fetch.txt",
+      "logSha256": "a99b24a7424d18dc32b363bf8295bc8bb6c766466d3aec5c40638bb6d7b28652"
+    },
+    {
+      "name": "cache",
+      "filter": "WebApi: Cache",
+      "command": [
+        "make",
+        "test",
+        "F=WebApi: Cache",
+        "ZIGFLAGS=-Dversion=1.1.0-agent-a1-memory4+44e378d"
+      ],
+      "exitCode": 0,
+      "passed": 3,
+      "total": 3,
+      "accepted": true,
+      "logFile": "native-cache.txt",
+      "logSha256": "402afb1ea48c9ca60e8a1f04902694f4c44175f987c3155aedf3b422511e8162"
+    },
+    {
+      "name": "cdata",
+      "filter": "WebApi: CData",
+      "command": [
+        "make",
+        "test",
+        "F=WebApi: CData",
+        "ZIGFLAGS=-Dversion=1.1.0-agent-a1-memory4+44e378d"
+      ],
+      "exitCode": 0,
+      "passed": 2,
+      "total": 2,
+      "accepted": true,
+      "logFile": "native-cdata.txt",
+      "logSha256": "a0671ef19f81cab130b18bd90202a4904d9e91338461e27b2b48a5863894ec44"
+    },
+    {
+      "name": "range",
+      "filter": "WebApi: Range",
+      "command": [
+        "make",
+        "test",
+        "F=WebApi: Range",
+        "ZIGFLAGS=-Dversion=1.1.0-agent-a1-memory4+44e378d"
+      ],
+      "exitCode": 0,
+      "passed": 2,
+      "total": 2,
+      "accepted": true,
+      "logFile": "native-range.txt",
+      "logSha256": "ef5f1c984772873bd0a5723ebcd2468149075e1196b0141158a7915417a15f9e"
+    },
+    {
+      "name": "staticrange",
+      "filter": "WebApi: StaticRange",
+      "command": [
+        "make",
+        "test",
+        "F=WebApi: StaticRange",
+        "ZIGFLAGS=-Dversion=1.1.0-agent-a1-memory4+44e378d"
+      ],
+      "exitCode": 0,
+      "passed": 1,
+      "total": 1,
+      "accepted": true,
+      "logFile": "native-staticrange.txt",
+      "logSha256": "4f4b886519595d60651a754110c92b0c04f5119ad0bac56960a458e34528cb92"
+    },
+    {
+      "name": "observer",
+      "filter": "WebApi: MutationObserver",
+      "command": [
+        "make",
+        "test",
+        "F=WebApi: MutationObserver",
+        "ZIGFLAGS=-Dversion=1.1.0-agent-a1-memory4+44e378d"
+      ],
+      "exitCode": 0,
+      "passed": 4,
+      "total": 4,
+      "accepted": true,
+      "logFile": "native-observer.txt",
+      "logSha256": "e8a3e908f29a1b5cd3c17c3af34456d1dbba964b4dacc93237c8b893dba72ce9"
+    },
+    {
+      "name": "xpath",
+      "filter": "WebApi: XPath",
+      "command": [
+        "make",
+        "test",
+        "F=WebApi: XPath",
+        "ZIGFLAGS=-Dversion=1.1.0-agent-a1-memory4+44e378d"
+      ],
+      "exitCode": 0,
+      "passed": 3,
+      "total": 3,
+      "accepted": true,
+      "logFile": "native-xpath.txt",
+      "logSha256": "9b2baf26d22ce1f25cb5476c3d37b46af45e6829dc02e4f701a7c1a9e18895c6"
+    },
+    {
+      "name": "evaluator",
+      "filter": "Evaluator:",
+      "command": [
+        "make",
+        "test",
+        "F=Evaluator:",
+        "ZIGFLAGS=-Dversion=1.1.0-agent-a1-memory4+44e378d"
+      ],
+      "exitCode": 0,
+      "passed": 11,
+      "total": 11,
+      "accepted": true,
+      "logFile": "native-evaluator.txt",
+      "logSha256": "7acf21d2178638a6627dd54e9dfc02dbb1b9dab3b369ce24ba056ea622ea92b4"
+    },
+    {
+      "name": "document",
+      "filter": "WebApi: Document",
+      "command": [
+        "make",
+        "test",
+        "F=WebApi: Document",
+        "ZIGFLAGS=-Dversion=1.1.0-agent-a1-memory4+44e378d"
+      ],
+      "exitCode": 0,
+      "passed": 3,
+      "total": 3,
+      "accepted": true,
+      "logFile": "native-document.txt",
+      "logSha256": "69268e75a052502b4b4081158405d5e7a2d0c22ca8ccd2f2ca6b0b2a1d4ecc01"
+    },
+    {
+      "name": "walker",
+      "filter": "TreeWalker:",
+      "command": [
+        "make",
+        "test",
+        "F=TreeWalker:",
+        "ZIGFLAGS=-Dversion=1.1.0-agent-a1-memory4+44e378d"
+      ],
+      "exitCode": 0,
+      "passed": 1,
+      "total": 1,
+      "accepted": true,
+      "logFile": "native-walker.txt",
+      "logSha256": "d28fd07b92b8b339c479885dce682ea352850c5c0d6a107dfb4292dd3d99c638"
+    },
+    {
+      "name": "childnodes",
+      "filter": "WebApi: RadioNodeList",
+      "command": [
+        "make",
+        "test",
+        "F=WebApi: RadioNodeList",
+        "ZIGFLAGS=-Dversion=1.1.0-agent-a1-memory4+44e378d"
+      ],
+      "exitCode": 0,
+      "passed": 1,
+      "total": 1,
+      "accepted": true,
+      "logFile": "native-childnodes.txt",
+      "logSha256": "c66fc0b62677e7b6230045bda9916e991a9b54b10533177142adc2d8f3f7c0c6"
+    },
+    {
+      "name": "sanitizer",
+      "filter": "WebApi: Sanitizer",
+      "command": [
+        "make",
+        "test",
+        "F=WebApi: Sanitizer",
+        "ZIGFLAGS=-Dversion=1.1.0-agent-a1-memory4+44e378d"
+      ],
+      "exitCode": 0,
+      "passed": 1,
+      "total": 1,
+      "accepted": true,
+      "logFile": "native-sanitizer.txt",
+      "logSha256": "6a53585efaec53e3c00255369b920148fd484ecaa1050d22add2f40f6fed595c"
+    },
+    {
+      "name": "headers",
+      "filter": "WebApi: Headers",
+      "command": [
+        "make",
+        "test",
+        "F=WebApi: Headers",
+        "ZIGFLAGS=-Dversion=1.1.0-agent-a1-memory4+44e378d"
+      ],
+      "exitCode": 0,
+      "passed": 1,
+      "total": 1,
+      "accepted": true,
+      "logFile": "native-headers.txt",
+      "logSha256": "12402b653c1ef7cde0563320df547a820979c3bb120086dc8e5d110b52410bd2"
+    },
+    {
+      "name": "request",
+      "filter": "WebApi: Request",
+      "command": [
+        "make",
+        "test",
+        "F=WebApi: Request",
+        "ZIGFLAGS=-Dversion=1.1.0-agent-a1-memory4+44e378d"
+      ],
+      "exitCode": 0,
+      "passed": 1,
+      "total": 1,
+      "accepted": true,
+      "logFile": "native-request.txt",
+      "logSha256": "8dcfa94185c79fcb174b65e5729bab54790524ccb01dd438563167a57b2960f9"
+    },
+    {
+      "name": "response",
+      "filter": "Response:",
+      "command": [
+        "make",
+        "test",
+        "F=Response:",
+        "ZIGFLAGS=-Dversion=1.1.0-agent-a1-memory4+44e378d"
+      ],
+      "exitCode": 0,
+      "passed": 3,
+      "total": 3,
+      "accepted": true,
+      "logFile": "native-response.txt",
+      "logSha256": "9a5a711f40a3ed396dacbe50f32d3d4437db824da42efff9cbbbd3b47778646a"
+    },
+    {
+      "name": "webapi-response",
+      "filter": "WebApi: Response",
+      "command": [
+        "make",
+        "test",
+        "F=WebApi: Response",
+        "ZIGFLAGS=-Dversion=1.1.0-agent-a1-memory4+44e378d"
+      ],
+      "exitCode": 0,
+      "passed": 1,
+      "total": 1,
+      "accepted": true,
+      "logFile": "native-webapi-response.txt",
+      "logSha256": "0c708e88ad1253b5ce72f3c12c4341740972e8e87be2133e0035861ecd1b3c1e"
+    },
+    {
+      "name": "xhr",
+      "filter": "WebApi: XHR",
+      "command": [
+        "make",
+        "test",
+        "F=WebApi: XHR",
+        "ZIGFLAGS=-Dversion=1.1.0-agent-a1-memory4+44e378d"
+      ],
+      "exitCode": 0,
+      "passed": 3,
+      "total": 3,
+      "accepted": true,
+      "logFile": "native-xhr.txt",
+      "logSha256": "2c08af2bcc06fefc477e7003c488a7c3b2a4057d4b22ddea6740636908663ebe"
+    },
+    {
+      "name": "identity",
+      "filter": "Local:",
+      "command": [
+        "make",
+        "test",
+        "F=Local:",
+        "ZIGFLAGS=-Dversion=1.1.0-agent-a1-memory4+44e378d"
+      ],
+      "exitCode": 0,
+      "passed": 1,
+      "total": 1,
+      "accepted": true,
+      "logFile": "native-identity.txt",
+      "logSha256": "35b02a74f6c22dc6b5a18f6b828783c24e0c9c1171d9729be2b594176850ccc8"
+    },
+    {
+      "name": "env",
+      "filter": "Env:",
+      "command": [
+        "make",
+        "test",
+        "F=Env:",
+        "ZIGFLAGS=-Dversion=1.1.0-agent-a1-memory4+44e378d"
+      ],
+      "exitCode": 0,
+      "passed": 8,
+      "total": 8,
+      "accepted": true,
+      "logFile": "native-env.txt",
+      "logSha256": "2fc61090f2c5c8b82a5bce78bcbf5ee8bf97319a9f193d1351637505913a4b82"
+    }
+  ],
+  "passed": 377,
+  "total": 377,
+  "releaseBuild": {
+    "schemaVersion": 1,
+    "upstreamCommit": "44e378d6113d40a6ef1e66ff8b27e1da34ef1647",
+    "archiveSha256": "cc2cfafcc8b9e39c738b10c6a701b8df54f978581f979f2e4ff157effaf15f0a",
+    "patchSha256": "ad74c7ff1da06b577d34613c03be7ecb0344afcf7ad78fd2b887a986130a24ba",
+    "sourceTreeSha256": "bf0cc8cb59acf26061eaae2b16c2e7db66b0b57d190363a53d3cc89a76b4b3e8",
+    "binarySha256": "495da1ec3cb1fe739b2f70c761df2e875a937b958cac0404f2190b72bb9867f9",
+    "buildMode": "ReleaseFast",
+    "snapshot": true,
+    "version": "1.1.0-agent-a1-memory4+44e378d",
+    "zig": "0.17.0",
+    "rust": "rustc 1.99.0 (b940084d7 2026-09-28)",
+    "platform": "darwin",
+    "arch": "arm64",
+    "builtAt": "2026-10-18T10:45:30.696Z"
+  }
+}

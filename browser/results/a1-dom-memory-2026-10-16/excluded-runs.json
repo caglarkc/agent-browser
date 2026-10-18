@@ -1,0 +1,32 @@
+[
+  {
+    "recordedAt": "2026-10-16T19:55:02.775690+00:00",
+    "directory": "excluded/memory2-partial",
+    "classification": "INTENTIONAL_DIAGNOSTIC_INTERRUPTION_NOT_ACCEPTANCE",
+    "reason": "Source review found a second unbounded ownership path: response Headers and copied entries allocated in Page arena. Interrupt after ~13 minutes, retain full partial samples/checks and test it independently before final 1800 s run. No passing long-soak claim. Gates not relaxed.",
+    "observedSeconds": 775.760167292,
+    "result": {
+      "config": {
+        "name": "default-continuous",
+        "capture": "default",
+        "reloadMs": 0
+      },
+      "status": "FAIL",
+      "errors": [
+        {
+          "message": "INTERRUPTED"
+        }
+      ],
+      "workerPid": 26734,
+      "leakedWorkerPids": [],
+      "checks": 1540,
+      "workerFootprint": {
+        "firstWindowMedianBytes": 34292384,
+        "lastWindowMedianBytes": 45925048,
+        "lastBytes": 46678712,
+        "maxBytes": 48366264
+      },
+      "workerCpuTimeWeightedPercent": 1.46955950713423
+    }
+  }
+]

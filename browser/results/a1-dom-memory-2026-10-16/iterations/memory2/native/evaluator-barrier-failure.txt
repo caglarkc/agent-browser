@@ -1,0 +1,34 @@
+TEST_FILTER="Evaluator:" zig build -Dversion=1.1.0-agent-a1-memory2+44e378d test -freference-trace
+[0K[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0mSegmentation fault at address 0x1078
+/Users/caglarkc/Desktop/GitHub/agent-browser-runtime/browser/engine-work/source/src/browser/webapi/Node.zig:772:31: 0x103893cb8 in getDocument (test)
+    return frame.documents.get(self._owner);
+                              ^
+/Users/caglarkc/Desktop/GitHub/agent-browser-runtime/browser/engine-work/source/src/browser/xpath/Evaluator.zig:66:29: 0x10397fed3 in evaluate (test)
+    context_node.getDocument(frame)._page.preserve_detached_text = true;
+                            ^
+/Users/caglarkc/Desktop/GitHub/agent-browser-runtime/browser/engine-work/source/src/browser/xpath/Evaluator.zig:83:32: 0x103aabed3 in searchAll (test)
+    return switch (try evaluate(arena, expr, root, frame)) {
+                               ^
+/Users/caglarkc/Desktop/GitHub/agent-browser-runtime/browser/engine-work/source/src/browser/xpath/Evaluator.zig:980:36: 0x1056e5e1b in test.Evaluator: searchAll on scalar expression returns empty (decision #3) (test)
+        const nodes = try searchAll(a, @ptrFromInt(0x2000), expr, @ptrFromInt(0x1000));
+                                   ^
+/Users/caglarkc/Desktop/GitHub/agent-browser-runtime/browser/engine-work/source/src/test_runner.zig:169:32: 0x103525833 in run (test)
+            var result = t.func();
+                               ^
+/Users/caglarkc/Desktop/GitHub/agent-browser-runtime/browser/engine-work/source/src/test_runner.zig:60:19: 0x103527b97 in main (test)
+    try runner.run(std.testing.io_instance.io());
+                  ^
+/Users/caglarkc/Desktop/GitHub/agent-browser-runtime/browser/engine-work/tools/zig-aarch64-macos-0.17.0/lib/std/start.zig:827:30: 0x103528213 in callMain (test)
+    return wrapMain(root.main(.{
+                             ^
+???:?:?: 0x18f56c4e3 in start (/usr/lib/dyld)
+test
++- run test failure
+error: process terminated with signal ABRT
+failed command: ./.zig-cache/o/32af3fbc1fb0f1ff70de0d4af8f30226/test
+
+Build Summary: 62/64 steps succeeded (1 failed)
+test transitive failure
++- run test failure
+
+make: *** [test] Error 1

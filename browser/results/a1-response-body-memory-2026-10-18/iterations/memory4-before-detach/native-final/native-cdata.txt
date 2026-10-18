@@ -1,0 +1,7 @@
+TEST_FILTER="WebApi: CData" zig build -Dversion=1.1.0-agent-a1-memory4+44e378d test -freference-trace
+[0K[32m.[0m[32m.[0m[32m
+2 of 2 tests passed[0m
+
+Slowest 2 tests: 
+  43.68ms	WebApi: CData
+  0.12ms	WebApi: CData.render

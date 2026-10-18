@@ -108,3 +108,37 @@ node scripts/verify-memory-fix.mjs artifacts/memory-check results/a1-resources-2
 The verifier checks workload/probe identity, timing, progress, cleanup and the pre-recorded memory gates. Use a new output directory per experiment. A rejected run must be retained and explained, not silently overwritten. On platforms without `caffeinate`, use an equivalent sleep inhibitor; the resource probe currently requires macOS.
 
 For native Debug regressions, run `make test F=cdp` and the `WebApi: fetch`, `WebApi: Cache`, `Session:`, `Frame:` and `WebApi: Storage` filters in the patched source tree with the pinned version/toolchains. The failing baseline reproduction and exact settled-root test excerpt are preserved in the new evidence. Optional standalone chart generation uses `python scripts/plot-memory-fix.py <memory-evidence> <baseline-network>` with matplotlib.
+
+
+### A1 DOM lifetime follow-up
+
+[DOM memory investigation](../docs/A1_DOM_MEMORY_FIX.md) follows memory1's residual growth. Build the current pinned engine/probe, create a fresh output directory, and copy `results/a1-dom-memory-2026-10-16/protocol.json` there **before** collecting data. Set a new `recordedAt` timestamp without changing its gates:
+
+```sh
+caffeinate -i node scripts/diagnose-network-memory.mjs artifacts/dom-memory-check/network-1800 --case=default-continuous --seconds=1800
+node scripts/verify-dom-memory.mjs artifacts/dom-memory-check results/a1-memory-fix-2026-10-16/network-600
+python scripts/plot-dom-memory.py artifacts/dom-memory-check results/a1-memory-fix-2026-10-16/network-600
+```
+
+Record the native Debug groups from the pinned local source into a fresh directory:
+
+```sh
+python scripts/record-native-memory.py artifacts/dom-native-check
+```
+
+The recorder verifies the entire source tree against the pinned archive/patch and rejects empty filters. It uses the bundled macOS/arm64 tool paths used for this evidence. The memory investigation also preserves the incomplete memory2 iteration and its failed long-run claim separately.
+
+This verifier deliberately requires the published memory1 baseline. Native Debug filters and source identities are recorded in `results/a1-dom-memory-2026-10-16/native/manifest.json`. The recycling path covers private unexposed text in ordinary containers; retained JS/CDP identities and observer/range/XPath/shadow cases keep conservative lifetimes. It is not general DOM garbage collection or a whole-process cap. Matplotlib is an optional offline plotting dependency.
+
+### Kesintisiz bellek ölçümü ve heap tanısı
+
+18 Ekim takibi, aynı fixture/probe üzerinde V8 heap sayaçlarını ayrı okur; insan arayüzü veya A2/JEV özelliği eklemez. Çıktı dizini yeni olmalıdır; eski kanıt üzerine yazılmaz.
+
+```sh
+caffeinate -dims node scripts/diagnose-heap-memory.mjs results/NEW/network-1800 --case=default-continuous --seconds=1800
+node scripts/verify-dom-memory.mjs results/NEW results/a1-memory-fix-2026-10-16/network-600
+node scripts/analyze-heap-memory.mjs results/NEW
+node scripts/check-dom-memory-verifier.mjs results/NEW results/a1-memory-fix-2026-10-16/network-600
+```
+
+`results/NEW/protocol.json` koşu başlamadan kaydedilmeli; [örnek protokol](results/a1-response-body-memory-2026-10-18/protocol.json) mevcut eşikleri gösterir. `Runtime.getHeapUsage` mevcut worker Isolate’ını ölçer; JS heap kapasitesi physical footprint ile aynı ölçü değildir. Sampler, heap ve sekme kontrolü checkpoint’leri JSONL olarak anlık yazılır. Canlı gözlem yalnız son kayıtları RAM’de tutar; tam JSON arşivi son sample/worker kapanışından sonra yeniden okunur. Offline analiz RAM’i ölçülen worker/driver aralığından ayrıdır. GC/reload istenmez. `caffeinate`, kapak kapanmasına karşı mutlak garanti sağlamaz: süre/örnekleme boşluğu bulunan koşu yine FAIL sayılır. Sonuç ve sınırlar [bellek raporunda](../docs/A1_DOM_MEMORY_FIX.md), eski kesintinin neden ve kanıtı [DEV-047](../docs/DEVELOPMENT_HISTORY.md#dev-047--uzun-testteki-boşluk-motor-arızası-değil-clamshell-sleep) kaydındadır.
