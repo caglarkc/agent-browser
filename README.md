@@ -148,6 +148,12 @@ CI runs the browser-independent contract and metric checks without a JEV key; th
 
 The reports retain their original Turkish text. Published evidence normalizes local machine paths and omits screenshots and full webpage observation bodies; new runs retain their complete local artifacts. Recorded source snapshots preserve the tested implementations.
 
+### A1 core and memory follow-ups
+
+- **Extended resource diagnostics:** [A1 resource report](docs/A1_RESOURCE_RESULTS.md) covers RAM, CPU, I/O, thread/FD, and endurance measurements. With the follow-up [Fetch/CDP memory fix](docs/A1_MEMORY_FIX.md), the native peak under the same 120 s network workload dropped from 736.25 MiB to 46.09 MiB, and peaked at 51.56 MiB over a 600 s reload-free run. Smaller footprint growth and a long-term total RAM cap remain open follow-up items.
+- **October 18 DOM/header/wrapper/body memory follow-up:** The [detailed report](docs/A1_DOM_MEMORY_FIX.md) records four scoped ownership fixes, 377/377 native tests, and 50/50 release tests. The latest 1,800 s continuous run completed 71,727 requests, 3,560 progress checks, and 0 leftover workers with a 49.84 MiB native peak. However, the +0.7035 MiB/min slope gate failed (`<= 0.1` MiB/min threshold); A1 physical memory tracking remains open and A2/JEV has not started. Separating native arena/V8 and driver heap continues, and no general RAM cap or A7 capacity acceptance is claimed.
+- **Change log and issue index:** [Development issues and fix history](docs/DEVELOPMENT_HISTORY.md) tracks why the project changed across the lab, architecture decisions, native engine, measurement errors, evidence, and open work.
+
 ## Roadmap
 
 The [browser requirements](docs/BROWSER_REQUIREMENTS.md) define an agent-only browser with profiles, tabs, logins, site blocking and access for multiple agents. Human interaction is limited to a private-input extension invoked by an agent when sensitive information is needed; it provides no page viewing, navigation or tab control. The [implementation plan](docs/BROWSER_PLAN.md) builds these around the Lightpanda engine, with structured observations, reliable DOM actions and agent CLI/API access. Model adapters are browser clients. The four failed GitHub/OpenStreetMap scenarios and the full live task set remain compatibility checks. Chromium remains a comparison baseline. The historical **60-session / 500 MB** figure is a later design target, **not an achieved benchmark**.
@@ -157,9 +163,3 @@ The [browser requirements](docs/BROWSER_REQUIREMENTS.md) define an agent-only br
 [MIT](LICENSE) for this repository's original code and documentation. Lightpanda, Puppeteer and the hosted JEV service are separate upstream dependencies with their own licenses and terms. Browser binaries are downloaded separately and are not bundled here.
 
 Built by [Ali Çağlar Koçer](https://github.com/caglarkc).
-
-A1’in RAM, CPU, I/O, thread/FD ve dayanıklılık incelemesi: [geniş kaynak raporu](docs/A1_RESOURCE_RESULTS.md). Takip [Fetch/CDP bellek düzeltmesi](docs/A1_MEMORY_FIX.md) ile aynı 120 s ağ koşulunda native tepe 736,25 →46,09 MiB’a indi; 600 s reload’suz yükte tepe 51,56 MiB. Daha küçük footprint artışı ve uzun vadeli toplam RAM sınırı açık takip konusudur.
-
-Ürünün neden değiştiğini ve hangi sorunların nasıl ele alındığını izlemek için [geliştirme sorunları ve düzeltme geçmişi](docs/DEVELOPMENT_HISTORY.md): lab, mimari kararlar, native motor, ölçüm hataları, kanıtlar ve açık işler tek indekste tutulur.
-
-18 Ekim A1 bellek takibi: [ayrıntılı rapor](docs/A1_DOM_MEMORY_FIX.md) dört scoped sahiplik düzeltmesi, 377/377 native ve 50/50 release testini kaydeder. Son 1.800 s koşu kesintisizdir; 71.727 istek/3.560 kontrol/0 kalan worker, 49,84 MiB native tepe. Ancak +0,7035 MiB/dakika eğim kapısı FAIL; A1 fiziksel bellek takibi açık, A2/JEV başlatılmadı. Native arena/V8 ve sürücü heap ayrımı sürüyor; genel RAM tavanı veya A7 kapasite kabulü çıkarılmaz.
